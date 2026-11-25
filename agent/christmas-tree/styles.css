@@ -59,7 +59,9 @@ body {
   background: var(--panel);
 }
 
-h1 { margin: 0 0 1.6rem; font-size: clamp(1.4rem, 4vw, 1.8rem); }
+h1 { margin: 0; font-size: clamp(1.4rem, 4vw, 1.8rem); }
+.model-reference { margin: 0.45rem 0 1.45rem; font-size: 0.82rem; }
+.model-reference a { color: var(--muted); text-underline-offset: 0.18em; }
 h2 { margin: 0; font-size: 1.05rem; }
 
 .controls {

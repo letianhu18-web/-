@@ -4,39 +4,41 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>手势控制颗粒圣诞树</title>
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=3" />
+    <script src="script.js?v=3" defer></script>
   </head>
   <body>
     <main class="layout">
-      <section class="scene-panel">
-        <canvas id="treeCanvas" aria-label="粒子圣诞树"></canvas>
+      <section class="scene-panel" aria-label="圣诞树预览">
+        <canvas id="treeCanvas" aria-label="绿色粒子组成的圣诞树"></canvas>
+        <p class="scene-tip">滚轮缩放 · 在树上上下拖动</p>
+        <p id="sceneError" class="scene-error" role="status" hidden>此浏览器无法绘制圣诞树。</p>
+        <noscript><p class="scene-error">请开启 JavaScript 来显示圣诞树。</p></noscript>
       </section>
 
       <aside class="control-panel">
         <h1>手势控制颗粒圣诞树</h1>
-        <p>
-          允许摄像头权限后，张开或并拢拇指与食指，树会随着手指间距实时放大/缩小。没有摄像头时，也可以用鼠标滚轮或在树上上下拖动来缩放。
-        </p>
+        <section class="controls" aria-labelledby="zoomHeading">
+          <div class="section-heading">
+            <h2 id="zoomHeading"><label for="zoom">缩放</label></h2>
+            <output id="scaleText" for="zoom" aria-live="off">1.00×</output>
+          </div>
+          <div class="zoom-row">
+            <button id="zoomOut" type="button" aria-label="缩小">−</button>
+            <input id="zoom" type="range" min="0.65" max="1.80" step="0.01" value="1" />
+            <button id="zoomIn" type="button" aria-label="放大">+</button>
+          </div>
+          <button id="zoomReset" class="secondary" type="button">恢复原始大小</button>
+        </section>
 
-        <div class="status-row">
-          <span>状态：</span>
-          <strong id="statusText">等待初始化...</strong>
-        </div>
-        <div class="status-row">
-          <span>当前缩放：</span>
-          <strong id="scaleText">1.00x</strong>
-        </div>
-
-        <video id="inputVideo" autoplay playsinline muted></video>
-        <p class="tips">
-          提示：把手放在光线充足区域，保证拇指和食指都在画面里。
-        </p>
+        <section class="controls gesture-controls" aria-labelledby="cameraHeading">
+          <h2 id="cameraHeading">手势控制</h2>
+          <p id="cameraHelp">将一只手放进画面。张开拇指和食指放大，捏近缩小。</p>
+          <button id="cameraToggle" class="primary" type="button" aria-describedby="cameraHelp">开启摄像头</button>
+          <p id="statusText" class="status" role="status" aria-atomic="true">摄像头已关闭。可以手动缩放。</p>
+          <video id="inputVideo" aria-label="摄像头预览" autoplay playsinline muted hidden></video>
+        </section>
       </aside>
     </main>
-
-    <script src="https://cdn.jsdelivr.net/npm/three@0.159.0/build/three.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
-    <script src="script.js?v=2"></script>
   </body>
 </html>

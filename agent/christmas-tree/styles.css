@@ -28,7 +28,7 @@ body {
   position: relative;
   min-height: min(100vh, 480px);
   overflow: hidden;
-  background: radial-gradient(ellipse at 50% 55%, #19352b, #0c1d18 55%, #081512 85%);
+  background: radial-gradient(ellipse at 50% 73%, #373528 0%, #162b23 36%, #0a1a16 66%, #081512 100%);
 }
 
 #treeCanvas {

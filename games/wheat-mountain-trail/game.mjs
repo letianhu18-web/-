@@ -52,6 +52,7 @@ function finish(won=false){
     const rule=document.createElement('p');rule.textContent=achievement.rule;
     item.append(kind,name,rule);return item;
   }));
+  rankingRun.result={score:points.total,distancePoints:points.distance,distance:Math.floor(run.distance),buns:run.buns,achievements:points.achievements,won:!!run.won,seconds:Math.round(run.time*10)/10};
   showRankingResult(rankingRun);setMode(won?'won':'over');updateHUD();$('result-body').scrollTop=0;$('result-title').focus({preventScroll:true});
 }
 function updateHUD(){

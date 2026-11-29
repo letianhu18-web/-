@@ -41,6 +41,9 @@ jobs:
           mkdir -p _site/merge-merz
           cp games/merge-merz/index.html games/merge-merz/preview.webp _site/merge-merz/
           cp -a games/merge-merz/assets games/merge-merz/scripts games/merge-merz/styles _site/merge-merz/
+          mkdir -p _site/wheat-mountain-trail
+          cp -a games/wheat-mountain-trail/. _site/wheat-mountain-trail/
+          rm -f _site/wheat-mountain-trail/README.md
           mkdir -p _site/mothers-day-flower-garden _site/christmas-tree
           cp agent/mothers-day-flower-garden/{index.html,script.js,styles.css} _site/mothers-day-flower-garden/
           cp agent/christmas-tree/{index.html,script.js,styles.css} _site/christmas-tree/

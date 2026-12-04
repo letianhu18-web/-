@@ -2,44 +2,124 @@
 <html lang="zh-CN">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#030304" />
     <title>手势控制颗粒圣诞树</title>
-    <link rel="stylesheet" href="styles.css?v=4.1" />
-    <script src="script.js?v=4" defer></script>
+    <link rel="stylesheet" href="styles.css?v=5" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./vendor/three/three.module.min.js",
+          "three/addons/": "./vendor/three/addons/"
+        }
+      }
+    </script>
+    <script type="module" src="script.js?v=5"></script>
   </head>
-  <body>
-    <main class="layout">
-      <section class="scene-panel" aria-label="圣诞树预览">
-        <canvas id="treeCanvas" aria-label="装饰有彩球、灯串和小树屋的立体圣诞树"></canvas>
-        <p class="scene-tip">滚轮缩放 · 在树上上下拖动</p>
-        <p id="sceneError" class="scene-error" role="status" hidden>此浏览器无法绘制圣诞树。</p>
-        <noscript><p class="scene-error">请开启 JavaScript 来显示圣诞树。</p></noscript>
+  <body class="panel-open">
+    <canvas id="scene" aria-label="由金色光点、红色彩球和照片组成的 3D 粒子圣诞树"></canvas>
+    <p id="greeting" class="greeting" aria-hidden="true">Merry Christmas</p>
+    <p id="sceneError" class="scene-error" role="alert" hidden>此浏览器无法使用 WebGL，圣诞树无法绘制。</p>
+    <noscript><p class="scene-error">请开启 JavaScript 来显示圣诞树。</p></noscript>
+
+    <div class="top-actions ui">
+      <button id="fullscreenBtn" type="button" class="chip">⛶ 全屏显示</button>
+      <button id="hideUiBtn" type="button" class="chip">◐ 隐藏界面</button>
+    </div>
+    <button id="showUiBtn" type="button" class="chip show-ui" hidden>显示界面</button>
+
+    <aside id="panel" class="panel ui" aria-label="设置面板">
+      <section class="card" aria-labelledby="sceneHeading">
+        <h2 id="sceneHeading">场景定制</h2>
+        <label class="field">
+          <span>祝福文字</span>
+          <input id="greetText" data-key="text" type="text" maxlength="40" autocomplete="off" />
+        </label>
+        <label class="field">
+          <span>字体风格</span>
+          <select id="fontStyle" data-key="font">
+            <option value="classic">古典衬线</option>
+            <option value="script">优雅花体</option>
+            <option value="modern">现代简约</option>
+          </select>
+        </label>
+        <div class="field">
+          <span id="textSizeLabel">大小 &amp; 颜色</span>
+          <div class="inline">
+            <input data-key="textSize" type="range" min="0.5" max="1.8" step="0.05" aria-labelledby="textSizeLabel" />
+            <input data-key="textColor" type="color" aria-label="文字颜色" />
+          </div>
+        </div>
+
+        <h3>背景音乐</h3>
+        <div class="inline">
+          <button id="musicToggle" type="button" class="btn">▶ 播放</button>
+          <button id="musicUpload" type="button" class="btn">♫ 换音乐</button>
+        </div>
+        <label class="field compact">
+          <span>音量调节</span>
+          <input data-key="volume" type="range" min="0" max="1" step="0.05" />
+        </label>
+        <p id="musicName" class="hint">默认：八音盒《Jingle Bells》</p>
+
+        <h3>粒子控制</h3>
+        <label class="field compact"><span>装饰密度（树）</span><input data-key="density" type="range" min="0.4" max="1.6" step="0.1" /></label>
+        <label class="field compact"><span>星尘密度（光点）</span><input data-key="dust" type="range" min="0" max="2" step="0.1" /></label>
+        <label class="field compact"><span>雪花数量</span><input data-key="snowCount" type="range" min="0" max="2" step="0.1" /></label>
+        <label class="field compact"><span>雪花大小</span><input data-key="snowSize" type="range" min="0.4" max="2.2" step="0.1" /></label>
+        <label class="field compact"><span>下落速度</span><input data-key="snowSpeed" type="range" min="0.2" max="2.5" step="0.1" /></label>
+        <button id="resetBtn" type="button" class="btn wide">↺ 重置场景</button>
       </section>
 
-      <aside class="control-panel">
-        <h1>手势控制颗粒圣诞树</h1>
-        <p class="model-reference"><a href="https://www.meet-in-shanghai.net/cn/guide/lets-take-a-look-at-shanghais-fancy-christmas-trees-761354/">造型参考 · 上海静安嘉里中心 2021 年圣诞树</a></p>
-        <section class="controls" aria-labelledby="zoomHeading">
-          <div class="section-heading">
-            <h2 id="zoomHeading"><label for="zoom">缩放</label></h2>
-            <output id="scaleText" for="zoom" aria-live="off">1.00×</output>
-          </div>
-          <div class="zoom-row">
-            <button id="zoomOut" type="button" aria-label="缩小">−</button>
-            <input id="zoom" type="range" min="0.65" max="1.80" step="0.01" value="1" />
-            <button id="zoomIn" type="button" aria-label="放大">+</button>
-          </div>
-          <button id="zoomReset" class="secondary" type="button">恢复原始大小</button>
-        </section>
+      <section class="card" aria-labelledby="controlHeading">
+        <h2 id="controlHeading">交互中控</h2>
+        <h3>形态切换</h3>
+        <div class="grid-2">
+          <button type="button" class="btn" data-action="tree" aria-pressed="true">聚合 <kbd>Space</kbd></button>
+          <button type="button" class="btn" data-action="scatter" aria-pressed="false">散开 <kbd>Z</kbd></button>
+          <button type="button" class="btn span-2" data-action="grab" aria-pressed="false">抓取照片 <kbd>X</kbd></button>
+        </div>
+        <label class="field compact"><span>旋转速度</span><input data-key="spin" type="range" min="0" max="3" step="0.1" /></label>
+        <label class="field compact"><span>镜头远近</span><input id="zoom" data-key="zoom" type="range" min="0.6" max="1.8" step="0.01" /></label>
+        <div class="dpad" role="group" aria-label="视角方向">
+          <button type="button" class="btn" data-dir="up" aria-label="视角向上">▲</button>
+          <button type="button" class="btn" data-dir="left" aria-label="向左旋转">◀</button>
+          <button type="button" class="btn" data-dir="center" aria-label="视角复位">●</button>
+          <button type="button" class="btn" data-dir="right" aria-label="向右旋转">▶</button>
+          <button type="button" class="btn" data-dir="down" aria-label="视角向下">▼</button>
+        </div>
+        <div class="grid-2">
+          <button id="photoUpload" type="button" class="btn">＋ 上传照片</button>
+          <button id="photoClear" type="button" class="btn">▣ 清空照片</button>
+        </div>
 
-        <section class="controls gesture-controls" aria-labelledby="cameraHeading">
-          <h2 id="cameraHeading">手势控制</h2>
-          <p id="cameraHelp">将一只手放进画面。张开拇指和食指放大，捏近缩小。</p>
-          <button id="cameraToggle" class="primary" type="button" aria-describedby="cameraHelp">开启摄像头</button>
-          <p id="statusText" class="status" role="status" aria-atomic="true">摄像头已关闭。可以手动缩放。</p>
-          <video id="inputVideo" aria-label="摄像头预览" autoplay playsinline muted hidden></video>
-        </section>
-      </aside>
-    </main>
+        <h3>手势控制</h3>
+        <ul class="gesture-list">
+          <li><b>✊ 握拳</b>粒子聚合成圣诞树</li>
+          <li><b>🖐 张开手掌</b>散开成星河，左右移动手掌可旋转</li>
+          <li><b>👌 捏合</b>抓取照片，再捏一次换下一张</li>
+        </ul>
+        <button id="cameraToggle" type="button" class="btn primary wide">开启摄像头</button>
+      </section>
+    </aside>
+
+    <figure id="camBox" class="cam ui" hidden>
+      <video id="camVideo" aria-label="摄像头预览" autoplay playsinline muted></video>
+      <canvas id="camOverlay" aria-hidden="true"></canvas>
+    </figure>
+
+    <p id="status" class="status ui" role="status" aria-live="polite"></p>
+
+    <nav class="dock ui" aria-label="快捷操作">
+      <button type="button" data-action="tree" aria-pressed="true"><span aria-hidden="true">❄</span>聚合</button>
+      <button type="button" data-action="scatter" aria-pressed="false"><span aria-hidden="true">✦</span>散开</button>
+      <button type="button" data-action="grab" aria-pressed="false"><span aria-hidden="true">▣</span>抓图</button>
+      <button type="button" id="dockCamera" aria-pressed="false"><span aria-hidden="true">◉</span>镜头</button>
+      <button type="button" id="dockSettings" aria-pressed="true" aria-controls="panel"><span aria-hidden="true">⚙</span>设置</button>
+    </nav>
+
+    <input id="photoInput" type="file" accept="image/*" multiple hidden />
+    <input id="musicInput" type="file" accept="audio/*" hidden />
+    <audio id="customAudio" loop preload="auto"></audio>
   </body>
 </html>

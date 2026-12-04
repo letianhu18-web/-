@@ -46,7 +46,7 @@ jobs:
           rm -f _site/wheat-mountain-trail/README.md
           mkdir -p _site/mothers-day-flower-garden _site/christmas-tree
           cp agent/mothers-day-flower-garden/{index.html,script.js,styles.css} _site/mothers-day-flower-garden/
-          cp agent/christmas-tree/{index.html,script.js,styles.css} _site/christmas-tree/
+          cp -a agent/christmas-tree/. _site/christmas-tree/
           touch _site/.nojekyll
       - name: Package static site
         uses: actions/upload-pages-artifact@v3

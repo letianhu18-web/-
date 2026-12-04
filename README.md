@@ -21,7 +21,7 @@
 
 | 项目 | 说明 | 代码 |
 |---|---|---|
-| 手势控制颗粒圣诞树 | 使用摄像头识别拇指与食指距离，实时控制 3D 粒子圣诞树缩放 | [christmas-tree](./agent/christmas-tree/) |
+| 手势控制颗粒圣诞树 | 金色 3D 粒子圣诞树：握拳聚合、张开手掌散开成星河、捏合抓取照片；可上传照片、换音乐、调粒子和雪花 | [christmas-tree](./agent/christmas-tree/) |
 | 母亲节互动花园 | 包含花瓣动画、祝福文字和互动花园效果 | [mothers-day-flower-garden](./agent/mothers-day-flower-garden/) |
 
 ## 在线入口

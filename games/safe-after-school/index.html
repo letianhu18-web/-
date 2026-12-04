@@ -515,7 +515,7 @@ const PHASES=[
 ];
 const LATE={id:'late',kind:'s',ti:'鐘響了',tx:'鐘聲響了，你還沒走到。',ch:[{l:'跑過去，跟學生道歉',p:.15,z:'老師遲到，讓孩子自己待在教室。'},{l:'若無其事地走進去',p:.3,z:'老師上課遲到。'}]};
 function newRun(day){
-  S={day:day||1,t:450,used:new Set(),skips:[],dead:false,won:false,ph:-1,phT:0,arrived:false,late:false,left:0,dest:null,paperT:9,doorCool:{}};
+  hud.ph=null;S={day:day||1,t:450,used:new Set(),skips:[],dead:false,won:false,ph:-1,phT:0,arrived:false,late:false,left:0,dest:null,paperT:9,doorCool:{}};
 }
 const exitOpen=()=>S&&S.ph===10;
 let P,NPCS,running=false,paused=false,userPaused=false,last=0,grace=0,keys={},joy=null,camX=0,camY=0,zoom=1,dpr=1,cvW=0,cvH=0,walkT=0,staticCv=null,toastT=null,bannerT=null,hintShown=0;
@@ -640,8 +640,8 @@ function hud(){
   $('who').textContent=`第 ${S.day} 天・${ph.n}`;
   $('skips').textContent=S.skips.length;
   $('goal').textContent=ph.free?'下課：自由走動，鐘響前小心別被叫住。':(S.arrived?`${ph.n}中`:`目標：走到 ${destName()}`);
-  $('flow').innerHTML=PHASES.map((p,i)=>`<span class="${i<S.ph?'done':i===S.ph?'now':''}">${p.n}</span>`).join('');
-  const flow=$('flow'),cur=flow.querySelector('.now');if(cur)flow.scrollLeft=Math.max(0,cur.offsetLeft-flow.offsetLeft-(flow.clientWidth-cur.offsetWidth)/2);
+  if(hud.ph!==S.ph){hud.ph=S.ph;const flow=$('flow');flow.innerHTML=PHASES.map((p,i)=>`<span class="${i<S.ph?'done':i===S.ph?'now':''}">${p.n}</span>`).join('');
+  const cur=flow.querySelector('.now');if(cur)flow.scrollLeft=Math.max(0,cur.offsetLeft-flow.offsetLeft-(flow.clientWidth-cur.offsetWidth)/2)}
   $('dayProgress').style.width=`${((S.ph+1)/PHASES.length)*100}%`;
 }
 function openCase(c,locName,after){
@@ -819,7 +819,7 @@ function draw(){
     const jx=joy.x-joy.ox,jy=joy.y-joy.oy,L=Math.hypot(jx,jy),k=L>42?42/L:1;g.fillStyle='rgba(255,255,255,.65)';g.beginPath();g.arc(joy.ox+jx*k,joy.oy+jy*k,16,0,7);g.fill()}
 }
 
-function frame(ts){if(!running)return;const dt=Math.min(.05,(ts-last)/1000||0);last=ts;if(!paused)update(dt);draw();if(running)frameId=requestAnimationFrame(frame)}
+function frame(ts){if(!running)return;const dt=Math.max(0,Math.min(.05,(ts-last)/1000||0));last=ts;if(!paused)update(dt);draw();if(running)frameId=requestAnimationFrame(frame)}
 function bindInput(){
   const cv=$('cv');
   cv.tabIndex=0;cv.addEventListener('pointerdown',e=>{if(paused||joy)return;cv.setPointerCapture(e.pointerId);const r=cv.getBoundingClientRect();joy={id:e.pointerId,ox:e.clientX-r.left,oy:e.clientY-r.top,x:e.clientX-r.left,y:e.clientY-r.top}});

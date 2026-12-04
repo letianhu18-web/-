@@ -46,11 +46,11 @@
         var code = event.keyCode;
         var key;
 
-        if (code >= 37 && code <= 40) event.preventDefault();
+        if ((code >= 37 && code <= 40) || code === 32) event.preventDefault();
 
         switch(code) {
         case 32:
-            key = 'SPACE'; break;
+            key = 'JUMP'; break; // Space also jumps (and no longer scrolls the page)
         case 37:
             key = 'LEFT'; break;
         case 38:

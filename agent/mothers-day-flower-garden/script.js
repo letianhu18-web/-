@@ -213,7 +213,8 @@ window.addEventListener("resize", () => {
 });
 
 document.addEventListener("pointerdown", (event) => {
-  if (event.target.closest("button") || event.target.closest(".message-panel") || event.target.closest(".bouquet")) {
+  // Tapping an existing flower makes it dance (its click handler) instead of planting another on top.
+  if (event.target.closest("button, .message-panel, .bouquet, .flower")) {
     return;
   }
   isPointerDrawing = true;

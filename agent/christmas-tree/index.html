@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#030304" />
     <title>手势控制颗粒圣诞树</title>
-    <link rel="stylesheet" href="styles.css?v=5" />
+    <link rel="stylesheet" href="styles.css?v=6" />
     <script type="importmap">
       {
         "imports": {
@@ -14,7 +14,7 @@
         }
       }
     </script>
-    <script type="module" src="script.js?v=5"></script>
+    <script type="module" src="script.js?v=6"></script>
   </head>
   <body class="panel-open">
     <canvas id="scene" aria-label="由金色光点、红色彩球和照片组成的 3D 粒子圣诞树"></canvas>
@@ -68,6 +68,17 @@
         <label class="field compact"><span>雪花数量</span><input data-key="snowCount" type="range" min="0" max="2" step="0.1" /></label>
         <label class="field compact"><span>雪花大小</span><input data-key="snowSize" type="range" min="0.4" max="2.2" step="0.1" /></label>
         <label class="field compact"><span>下落速度</span><input data-key="snowSpeed" type="range" min="0.2" max="2.5" step="0.1" /></label>
+
+        <h3>装饰元素</h3>
+        <div class="toggles">
+          <label class="toggle"><input type="checkbox" data-key="lights" /><span>彩色灯串</span></label>
+          <label class="toggle"><input type="checkbox" data-key="gifts" /><span>礼物与雪地</span></label>
+          <label class="toggle"><input type="checkbox" data-key="ribbon" /><span>金色缎带</span></label>
+          <label class="toggle"><input type="checkbox" data-key="meteors" /><span>流星</span></label>
+          <label class="toggle"><input type="checkbox" data-key="aurora" /><span>极光</span></label>
+          <label class="toggle"><input type="checkbox" data-key="fireworks" /><span>聚合放烟花</span></label>
+        </div>
+        <p class="hint">树上还有糖果拐杖、铃铛、小星星和雪花挂饰，数量跟随「装饰密度」。</p>
         <button id="resetBtn" type="button" class="btn wide">↺ 重置场景</button>
       </section>
 
@@ -77,7 +88,8 @@
         <div class="grid-2">
           <button type="button" class="btn" data-action="tree" aria-pressed="true">聚合 <kbd>Space</kbd></button>
           <button type="button" class="btn" data-action="scatter" aria-pressed="false">散开 <kbd>Z</kbd></button>
-          <button type="button" class="btn span-2" data-action="grab" aria-pressed="false">抓取照片 <kbd>X</kbd></button>
+          <button type="button" class="btn" data-action="grab" aria-pressed="false">抓取照片 <kbd>X</kbd></button>
+          <button id="fireworksBtn" type="button" class="btn">✺ 放烟花 <kbd>B</kbd></button>
         </div>
         <label class="field compact"><span>旋转速度</span><input data-key="spin" type="range" min="0" max="3" step="0.1" /></label>
         <label class="field compact"><span>镜头远近</span><input id="zoom" data-key="zoom" type="range" min="0.6" max="1.8" step="0.01" /></label>

@@ -188,6 +188,18 @@ input[type="color"] {
 }
 .hint { margin: 0.35rem 0 0; font-size: 0.74rem; color: var(--muted); }
 
+.toggles { display: grid; grid-template-columns: 1fr 1fr; gap: 0.35rem 0.5rem; }
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 32px;
+  font-size: 0.8rem;
+  color: var(--text);
+  cursor: pointer;
+}
+.toggle input { width: 17px; height: 17px; margin: 0; accent-color: var(--gold); cursor: pointer; }
+
 .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.45rem; margin-top: 0.45rem; }
 .span-2 { grid-column: span 2; }
 

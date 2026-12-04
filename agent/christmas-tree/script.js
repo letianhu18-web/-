@@ -475,7 +475,10 @@ async function runTracking(session) {
 
   try {
     session.pending = session.hands.send({ image: video });
-    await withDeadline(session.pending);
+    // The first send also downloads and compiles the WASM model (several MB),
+    // which can take well over 15 s on a slow phone connection.
+    await withDeadline(session.pending, session.warm ? 15000 : 60000);
+    session.warm = true;
     session.pending = null;
     schedule();
   } catch {

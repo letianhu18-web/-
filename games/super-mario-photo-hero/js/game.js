@@ -132,15 +132,28 @@ function init() {
 
 var gameTime = 0;
 
+// The engine's physics move things a fixed amount per update (tuned for 60 fps),
+// so run updates on a fixed 60 Hz clock. Otherwise 120/144 Hz screens play at
+// 2-2.4x speed, and a long pause (hidden tab) would apply one huge time step.
+var STEP = 1 / 60;
+var MAX_STEPS = 5;
+var accumulator = 0;
+
 //set up the game loop
 function main() {
   var now = Date.now();
-  var dt = (now - lastTime) / 1000.0;
+  accumulator += Math.max(0, Math.min((now - lastTime) / 1000.0, 0.25));
+  lastTime = now;
 
-  update(dt);
+  var steps = 0;
+  while (accumulator >= STEP && steps < MAX_STEPS) {
+    update(STEP);
+    accumulator -= STEP;
+    steps++;
+  }
+  if (steps === MAX_STEPS) accumulator = 0;
   render();
 
-  lastTime = now;
   requestAnimFrame(main);
 }
 

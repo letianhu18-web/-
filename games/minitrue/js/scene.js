@@ -72,7 +72,7 @@ function drawPoster(dx,dy,red){const {g,c}=posterTex.userData,W=c.width,H=c.heig
  g.fillStyle='#141414';[[30,370,30,60],[64,340,22,90],[92,380,40,50],[140,352,26,78],[172,392,60,38],[238,330,24,100],[268,360,40,70],[312,318,22,112],[338,372,30,58]].forEach(([x,y,w,h])=>g.fillRect(x,y,w,h));
  g.fillStyle='#ead9b0';[396,408,420].forEach((y,i)=>g.fillRect(24+i*40,y,150-i*30,3));
  g.fillStyle='#141414';g.fillRect(0,430,W,56);
- g.fillStyle='#ead9b0';g.font='900 38px "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif';g.textAlign='center';g.fillText('老大哥在看着你',W/2,472);
+ g.fillStyle='#ead9b0';g.font='900 38px "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif';g.textAlign='center';g.fillText('老大哥在看着你',W/2,472,W-30);
  g.fillStyle='#141414';g.font='800 11px sans-serif';g.textAlign='left';g.fillText('MINITRUE  ·  NO. 1984',18,24);g.textAlign='right';g.fillText('WAR IS PEACE',W-18,24);
  posterTex.needsUpdate=true}
 let pdx=0,pdy=0;drawPoster(0,0,false);
@@ -101,7 +101,7 @@ function drawBB(dx,dy,red){const {g,c}=bbTex.userData,W=c.width,H=c.height;
  g.strokeStyle='#0b0b0b';g.lineWidth=4;g.beginPath();g.moveTo(ex-36,ey+1);g.quadraticCurveTo(ex,ey-26,ex+36,ey-3);g.stroke();
  // caption band
  g.fillStyle='#0b0b0b';g.fillRect(0,H-58,W,58);g.fillStyle='#c8161d';g.fillRect(24,H-56,W-48,2);
- g.fillStyle='#e6e1d2';g.font='900 32px "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif';g.textAlign='center';g.fillText('老大哥在看着你',W/2,H-18);
+ g.fillStyle='#e6e1d2';g.font='900 32px "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif';g.textAlign='center';g.fillText('老大哥在看着你',W/2,H-18,W-30);
  bbTex.needsUpdate=true}
 drawBB(0,0,false);
 plane(1.15,1.45,lam(0xffffff,{map:bbTex}),-.75,1.72,-5.98);
@@ -112,10 +112,10 @@ const OX=1.25;
 box(1.5,1.75,.35,lam(0x26292b),OX,1.62,-5.82);
 const winTex=cvTex(300,340,(g,w,h)=>{g.fillStyle='#26292b';g.fillRect(0,0,w,h);g.fillStyle='#3a3e41';g.fillRect(8,8,w-16,58);g.fillStyle='#d4202a';g.fillRect(8,62,w-16,6);
  g.fillStyle='#fff';g.font='500 44px sans-serif';g.fillText('4',22,52);g.fillStyle='#d4202a';g.fillRect(56,18,4,40);
- g.fillStyle='#fff';g.font='900 26px "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif';g.fillText('审查业务',70,40);g.font='800 12px sans-serif';g.fillText('CENSOR SERVICE',71,58);
+ g.fillStyle='#fff';g.font='900 26px "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif';g.fillText('审查业务',70,40,w-80);g.font='800 12px sans-serif';g.fillText('CENSOR SERVICE',71,58);
  const gr=g.createLinearGradient(0,120,w,h);gr.addColorStop(0,'#dfe8e3');gr.addColorStop(1,'#c7d3cd');g.fillStyle=gr;g.fillRect(16,124,w-32,170);
  g.strokeStyle='#d4202a';g.lineWidth=6;g.beginPath();g.arc(70,196,24,0,7);g.stroke();g.fillStyle='#d4202a';g.beginPath();g.ellipse(70,196,16,9,0,0,7);g.fill();
- g.fillStyle='#3a3d40';g.font='900 34px sans-serif';g.fillText('MINITRUE',104,208);g.font='800 16px "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif';g.fillText('真  理  部',150,250);
+ g.fillStyle='#3a3d40';g.font='900 34px sans-serif';g.fillText('MINITRUE',104,208);g.font='800 16px "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif';g.fillText('真  理  部',150,250,w-160);
  g.fillStyle='#0b0c0d';g.fillRect(12,h-34,w-24,26)});
 plane(1.5,1.7,lam(0xffffff,{map:winTex}),OX,1.62,-5.64);
 const ledTex=cvTex(512,48,()=>{});
@@ -162,7 +162,7 @@ box(2.6,.9,.06,lam(0x222120),0,.5,1.23);
 
 // ---------- right-wall slogans
 function banner(txt,w,h,bg,fg,size){return cvTex(w,h,(g)=>{g.fillStyle=bg;g.fillRect(0,0,w,h);g.fillStyle='#f3d27a';g.fillRect(0,4,w,3);g.fillRect(0,h-7,w,3);g.fillStyle=fg;g.font=`900 ${size}px "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif`;g.textAlign='center';g.textBaseline='middle';g.fillText(txt,w/2,h/2+2)})}
-const vt=cvTex(90,360,(g,w,h)=>{g.fillStyle='#ece3cc';g.fillRect(0,0,w,h);g.strokeStyle='#b5121a';g.lineWidth=5;g.strokeRect(6,6,w-12,h-12);g.fillStyle='#b5121a';g.font='900 46px "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif';g.textAlign='center';[...'老大哥爱你'].forEach((c,i)=>g.fillText(c,w/2,62+i*62))});
+const vt=cvTex(90,360,(g,w,h)=>{g.fillStyle='#ece3cc';g.fillRect(0,0,w,h);g.strokeStyle='#b5121a';g.lineWidth=5;g.strokeRect(6,6,w-12,h-12);g.fillStyle='#b5121a';g.font='900 46px "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif';g.textAlign='center';if(window.KoscherI18n&&KoscherI18n.lang!=='zh'){const ws=KoscherI18n.translate('老大哥爱你').split(' ');g.font='900 17px sans-serif';const y0=h/2-(ws.length-1)*26;ws.forEach((x,i)=>g.fillText(x,w/2,y0+i*52,w-20))}else [...'老大哥爱你'].forEach((c,i)=>g.fillText(c,w/2,62+i*62))});
 plane(.32,1.25,lam(0xffffff,{map:vt}),2.18,1.75,-2.05,-Math.PI/2);
 
 // ---------- memory hole: a weathered pipe with a flat intake
@@ -188,7 +188,7 @@ const lip=new T.Mesh(new T.BoxGeometry(.44,.035,.14),PMD);lip.position.set(0,.0,
 const rim=new T.Group();[[0,.065,.42,.02],[0,-.065,.42,.02]].forEach(([x,y,w,hh])=>{const m=new T.Mesh(new T.BoxGeometry(w,hh,.02),PMD);m.position.set(x,y,.08);rim.add(m)});[[-.2],[.2]].forEach(([x])=>{const m=new T.Mesh(new T.BoxGeometry(.02,.15,.02),PMD);m.position.set(x,0,.08);rim.add(m)});hood.add(rim);
 const holeTex=cvTex(256,96,(g,w,h)=>{g.fillStyle='#050505';g.fillRect(0,0,w,h);g.strokeStyle='#3a3a36';g.lineWidth=3;for(let x=10;x<w;x+=14){g.beginPath();g.moveTo(x,0);g.lineTo(x,h);g.stroke()}});
 const mouth=new T.Mesh(new T.PlaneGeometry(.38,.11),new T.MeshBasicMaterial({map:holeTex}));mouth.position.set(0,0,.075);hood.add(mouth);
-const tagTex=cvTex(256,64,(g,w,h)=>{g.fillStyle='#d9cfae';g.fillRect(0,0,w,h);g.fillStyle='#8a1a1a';g.font='900 34px "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif';g.textAlign='center';g.fillText('记 忆 洞',w/2,45)});
+const tagTex=cvTex(256,64,(g,w,h)=>{g.fillStyle='#d9cfae';g.fillRect(0,0,w,h);g.fillStyle='#8a1a1a';g.font='900 34px "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif';g.textAlign='center';g.fillText('记 忆 洞',w/2,45,w-16)});
 const tag=new T.Mesh(new T.PlaneGeometry(.22,.055),lam(0xffffff,{map:tagTex}));tag.position.set(0,.11,.06);hood.add(tag);
 hood.position.copy(tip).add(new T.Vector3(-.05,-.02,.08));hood.rotation.set(-.25,-.6,0);
 mh.add(hood);
@@ -281,7 +281,7 @@ const formTex=(seal)=>cvTex(200,260,(g,w,h)=>{g.fillStyle='#e9e1c9';g.fillRect(0
 // pen holder
 {const g=new T.Group();g.add(new T.Mesh(new T.CylinderGeometry(.04,.04,.1,10),lam(0x2a2a2a)).translateY(.05));[0x1d4ed8,0xc8161d,0x111111].forEach((c,i)=>{const p=new T.Mesh(new T.CylinderGeometry(.006,.006,.16,5),lam(c));p.position.set((i-1)*.018,.12,(i%2)*.01);p.rotation.z=(i-1)*.15;g.add(p)});g.position.set(.82,deskY,.48);scene.add(g)}
 // nameplate
-{const t=cvTex(256,64,(g,w,h)=>{g.fillStyle='#2a2a2a';g.fillRect(0,0,w,h);g.fillStyle='#e9c46a';g.font='900 30px "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif';g.textAlign='center';g.fillText('审查员 · 第4号',w/2,42)});
+{const t=cvTex(256,64,(g,w,h)=>{g.fillStyle='#2a2a2a';g.fillRect(0,0,w,h);g.fillStyle='#e9c46a';g.font='900 30px "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif';g.textAlign='center';g.fillText('审查员 · 第4号',w/2,42,w-16)});
  const m=new T.Mesh(new T.BoxGeometry(.34,.07,.02),[lam(0x222222),lam(0x222222),lam(0x222222),lam(0x222222),lam(0xffffff,{map:t}),lam(0x222222)]);m.position.set(.02,deskY+.035,.86);m.rotation.set(-.35,-.22,0,'YXZ');scene.add(m)}
 
 // ---------- stamp + button
@@ -289,7 +289,7 @@ const RED=lam(0xd4202a),DRED=lam(0x8f1218);
 const stamp=new T.Group();
 {const woodTex=cvTex(128,128,(g,w,h)=>{g.fillStyle='#8a2a12';g.fillRect(0,0,w,h);for(let i=0;i<40;i++){g.strokeStyle=`rgba(${R()<.6?'50,10,4':'200,90,50'},${.15+R()*.25})`;g.lineWidth=1+R()*2;g.beginPath();const y=R()*h;g.moveTo(0,y);for(let x=0;x<=w;x+=16)g.lineTo(x,y+Math.sin(x*.08+i)*4);g.stroke()}const rg=g.createLinearGradient(0,0,w,0);rg.addColorStop(0,'rgba(255,170,120,.0)');rg.addColorStop(.35,'rgba(255,170,120,.25)');rg.addColorStop(.5,'rgba(255,170,120,0)');g.fillStyle=rg;g.fillRect(0,0,w,h)});
  const W=lam(0xffffff,{map:woodTex}),WD=lam(0x6a1e0c);
- const labTex=cvTex(256,64,(g,w,h)=>{g.fillStyle='#8a8f8c';g.fillRect(0,0,w,h);g.fillStyle='#b08a5a';g.fillRect(0,h-12,w,6);g.fillStyle='#efe9dc';g.fillRect(4,8,w-8,h-26);g.fillStyle='#141414';g.font='900 30px "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif';g.textAlign='center';g.textBaseline='middle';g.fillText('违  禁',w/2,27)});
+ const labTex=cvTex(256,64,(g,w,h)=>{g.fillStyle='#8a8f8c';g.fillRect(0,0,w,h);g.fillStyle='#b08a5a';g.fillRect(0,h-12,w,6);g.fillStyle='#efe9dc';g.fillRect(4,8,w-8,h-26);g.fillStyle='#141414';g.font='900 30px "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif';g.textAlign='center';g.textBaseline='middle';g.fillText('违  禁',w/2,27,w-16)});
  const block=new T.Mesh(new T.BoxGeometry(.2,.065,.1),[W,W,W,W,lam(0xffffff,{map:labTex}),W]);block.position.y=.045;
  const rub=new T.Mesh(new T.BoxGeometry(.2,.012,.1),lam(0x222222));rub.position.y=.006;
  const neck=new T.Mesh(new T.CylinderGeometry(.028,.034,.11,12),W);neck.position.y=.13;
@@ -300,7 +300,7 @@ const stamp=new T.Group();
 const STAMP0=new T.Vector3(.36,1.015,.6);stamp.position.copy(STAMP0);stamp.scale.setScalar(1);scene.add(stamp);
 const button=new T.Group();
 const well=new T.Mesh(new T.BoxGeometry(.14,.004,.14),lam(0x0c0c0c));well.position.set(-.03,.002,.02);button.add(well);
-const keyTex=cvTex(128,128,(g,w,h)=>{g.fillStyle='#1c1c1a';g.fillRect(0,0,w,h);g.fillStyle='#2a2a27';g.fillRect(6,6,w-12,h-12);g.fillStyle='#eae4d4';g.font='900 34px "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif';g.textAlign='center';g.textBaseline='middle';g.fillText('放',w/2,h/2-18);g.fillText('行',w/2,h/2+20)});
+const keyTex=cvTex(128,128,(g,w,h)=>{g.fillStyle='#1c1c1a';g.fillRect(0,0,w,h);g.fillStyle='#2a2a27';g.fillRect(6,6,w-12,h-12);g.fillStyle='#eae4d4';g.font='900 34px "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif';g.textAlign='center';g.textBaseline='middle';if(window.KoscherI18n&&KoscherI18n.lang!=='zh'){g.font='900 24px sans-serif';g.fillText('放行',w/2,h/2,w-20)}else{g.fillText('放',w/2,h/2-18);g.fillText('行',w/2,h/2+20)}});
 const KM=lam(0x1c1c1a);
 const pkey=new T.Mesh(new T.BoxGeometry(.12,.04,.12),[KM,KM,lam(0xffffff,{map:keyTex}),KM,KM,KM]);pkey.position.set(-.03,.02,.02);button.add(pkey);
 const bez=new T.Mesh(new T.CylinderGeometry(.026,.026,.016,16),lam(0x111111));bez.position.set(.1,.006,-.03);button.add(bez);

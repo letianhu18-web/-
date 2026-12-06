@@ -47,7 +47,7 @@ async function finish(){state='idle';clearPapers();
    requestAnimationFrame(loop);
    
    $('shBtn').onclick=async()=>{const b=$('shBtn'),url=location.origin+'/';
-    const txt='我在真理部审查科被评为「'+$('rank').textContent+'」：审查'+idx+'份，误杀'+kills+'次，放走'+leaks+'次。你能比我更忠诚吗？\n'+url;
+    const txt=TR('我在真理部审查科被评为「'+$('rank').textContent+'」：审查'+idx+'份，误杀'+kills+'次，放走'+leaks+'次。你能比我更忠诚吗？')+'\n'+url;
     try{if(navigator.share){await navigator.share({text:txt});return}}catch(e){if(e&&e.name==='AbortError')return}
     try{await navigator.clipboard.writeText(txt);b.textContent='已复制，去粘贴吧'}catch(_){b.textContent='请截图分享'}
     setTimeout(()=>{b.textContent='分享成绩'},2000)};
@@ -62,8 +62,8 @@ async function finish(){state='idle';clearPapers();
     if(typeof html2canvas==='undefined'){b.textContent='请直接截图';setTimeout(()=>{b.textContent='保存鉴定书'},2000);return}
     try{const cv=await html2canvas($('cert'),{scale:2,backgroundColor:'#0d0d0d',useCORS:true,logging:false});
      const blob=await new Promise(r=>cv.toBlob(r,'image/png'));
-     const f=new File([blob],'真理部鉴定书.png',{type:'image/png'});
+     const fname=TR('真理部鉴定书')+'.png',f=new File([blob],fname,{type:'image/png'});
      if(/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)&&navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f]});b.textContent='保存鉴定书';return}catch(e){if(e&&e.name==='AbortError'){b.textContent='保存鉴定书';return}}}
-     const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='真理部鉴定书.png';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+     const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=fname;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
      b.textContent='已保存'}catch(e){b.textContent='请直接截图'}
     setTimeout(()=>{b.textContent='保存鉴定书'},2000)};

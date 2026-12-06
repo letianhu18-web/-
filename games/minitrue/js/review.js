@@ -9,7 +9,7 @@
 
  // 把句子画出来：违禁词用红底标出，多点的字加删除线
  function marked(q,ex){
-  if(q.blank)return '<mark>（一张白纸）</mark>';
+  if(q.blank)return '<mark>'+esc(TR('（一张白纸）'))+'</mark>';
   const R=q.k.length?ranges(q).filter(g=>g.s>=0):[],X=new Set(ex||[]);let h='';
   for(let i=0;i<q.t.length;i++){const ch=esc(q.t[i]);
    if(R.some(g=>i>=g.s&&i<=g.e))h+='<mark>'+ch+'</mark>';else if(X.has(i))h+='<s>'+ch+'</s>';else h+=ch}
@@ -17,9 +17,11 @@
  // 违禁词的文字说明：单字拆开的合成一个词（如 习、近、平 → 习近平）
  function answerText(q){
   const ps=q.k.filter(w=>!String(w).startsWith('?')).map(w=>vars(w)[0]);
-  if(ps.length&&ps.every(p=>p.length===1))return '「'+ps.join('')+'」（拆散藏在句子里）';
-  return ps.map(p=>'「'+p+'」').join('、')}
- function extraText(q,ex){return '「'+ex.map(i=>q.t[i]).join('')+'」'}
+  if(ps.length&&ps.every(p=>p.length===1))return Q(ps.join(''))+'（拆散藏在句子里）';
+  return ps.map(Q).join(LANG==='zh'?'、':', ')}
+ function extraText(q,ex){return Q(ex.map(i=>q.t[i]).join(''))}
+ // 引号：中文「」，德语„“，英语“”
+ function Q(s){return LANG==='de'?'„'+s+'“':LANG==='en'?'“'+s+'”':'「'+s+'」'}
  
  function note(x){
   const q=x.q;
@@ -46,12 +48,12 @@
   if(!wrong.length)h+='<div class="rv-ok">本轮零差错，无需复核。</div>';
   else wrong.forEach(x=>{
    const tag=x.r==='kill'?'<span class="rv-tag kill">误杀</span>':'<span class="rv-tag leak">'+(x.t?'超时漏网':'漏网')+'</span>';
-   h+='<div class="rv-it">'+tag+'<span class="rv-t">'+marked(x.q,x.ex)+'</span><div class="rv-n">'+esc(note(x))+'</div></div>'});
+   h+='<div class="rv-it">'+tag+'<span class="rv-t" data-i18n-skip>'+marked(x.q,x.ex)+'</span><div class="rv-n">'+esc(note(x))+'</div></div>'});
   const dirty=LOG.filter(x=>x.q.k.length);
   if(dirty.length){
   
    h+='<div class="hot"><div class="rv-h">本轮最夯</div><div class="rv-n">选出最让你捧腹的句子（每轮一票）</div>';
-   dirty.forEach((x,i)=>{h+='<button class="hot-b" data-i="'+i+'">'+marked(x.q)+'</button>'});
+   dirty.forEach((x,i)=>{h+='<button class="hot-b" data-i18n-skip data-i="'+i+'">'+marked(x.q)+'</button>'});
    h+='</div>'}
   box.innerHTML=h;box.hidden=false;
   box.querySelectorAll('.hot-b').forEach(b=>b.addEventListener('click',()=>{

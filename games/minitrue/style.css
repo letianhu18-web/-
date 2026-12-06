@@ -166,3 +166,8 @@ a.house:hover,a.house:focus-visible{border-color:#e03a40;outline:none}
 .combo span{font:800 10px/1.3 "Noto Sans SC","PingFang SC","Microsoft YaHei";letter-spacing:.15em;padding-left:.15em}
 .combo.gold{color:#b8860b;border-color:#b8860b}
 .combo.slam{animation:slam .3s cubic-bezier(.3,1.6,.5,1)}
+/* German and English versions: longer words in the headers, no Chinese first-line indent */
+html:not([lang^=zh]) .redhead{font-size:clamp(17px,5vw,24px);letter-spacing:.04em;padding-left:.04em}
+html:not([lang^=zh]) .c-head{font-size:clamp(20px,6vw,28px);letter-spacing:.06em;padding-left:.06em}
+html:not([lang^=zh]) .c-sub{letter-spacing:.06em}
+html:not([lang^=zh]) .txt{text-indent:0;letter-spacing:.01em}

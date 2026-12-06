@@ -1,9 +1,9 @@
 // ---------- paper
 function drawPaperOn(tex,stamped){const {g,c}=tex.userData,w=c.width,h=c.height;g.fillStyle='#ece3cc';g.fillRect(0,0,w,h);
- g.fillStyle='#c8161d';g.font='900 30px "Noto Serif SC","Songti SC","SimSun","Noto Sans SC","PingFang SC","Microsoft YaHei",serif';g.textAlign='center';g.fillText('真理部文件',w/2,40);g.fillRect(20,56,w-40,3);
+ g.fillStyle='#c8161d';g.font='900 30px "Noto Serif SC","Songti SC","SimSun","Noto Sans SC","PingFang SC","Microsoft YaHei",serif';g.textAlign='center';g.fillText('真理部文件',w/2,40,w-30);g.fillRect(20,56,w-40,3);
  g.fillStyle='#55504488';for(let i=0;i<5;i++)g.fillRect(28,76+i*20,(i===4?.5:1)*(w-56)-Math.random()*20,7);
  g.strokeStyle='#00000018';g.beginPath();g.moveTo(0,h/2);g.lineTo(w,h/2);g.stroke();
- if(stamped){g.save();g.translate(w/2+20,h/2+24);g.rotate(-.18);g.strokeStyle='#d4202a';g.lineWidth=6;g.strokeRect(-56,-24,112,48);g.fillStyle='#d4202a';g.font='900 28px "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif';g.fillText('违禁',0,10);g.restore()}
+ if(stamped){g.save();g.translate(w/2+20,h/2+24);g.rotate(-.18);g.strokeStyle='#d4202a';g.lineWidth=6;g.strokeRect(-56,-24,112,48);g.fillStyle='#d4202a';g.font='900 28px "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif';g.fillText('违禁',0,10,104);g.restore()}
  tex.needsUpdate=true}
 let state='idle';
 let tStop=.6;{let best=9;for(let i=0;i<=200;i++){const p=curve.getPointAt(i/200),d=Math.hypot(p.x-.05,p.z+.48);if(d<best){best=d;tStop=i/200}}}
@@ -26,7 +26,10 @@ let shake=0,alarmT=0;
 
 // ---------- game
 // 题库只用本地 data/questions.js，不再从任何服务器下载
-let BANK=QUESTIONS.map(([t,k,c,d,w])=>({t,k,c,d,w}));
+// 德语、英语版用 data/questions-i18n.js 里各自的原创题库，不读中文 CSV
+const LANG=(window.KoscherI18n&&KoscherI18n.lang)||'zh';
+const TR=s=>window.KoscherI18n?KoscherI18n.translate(s):s;
+let BANK=((LANG!=='zh'&&typeof QUESTIONS_I18N!=='undefined'&&QUESTIONS_I18N[LANG])||QUESTIONS).map(([t,k,c,d,w])=>({t,k,c,d,w,blank:t==='（白纸）'}));
 // 题库：读同一网站上的 data/questions.csv（静态文件，不经过 Supabase）；读不到就继续用 questions.js
 // CSV 第一行是列名，至少要有 t,k,c,d,w；可选 status（只用 test 和 live）和 author。k 里多个词用逗号分隔，同一词的版本用 | 分隔
 function parseCSV(s){s=s.replace(/^\uFEFF/,'');const rows=[];let row=[],f='',q=false;
@@ -39,6 +42,7 @@ function parseCSV(s){s=s.replace(/^\uFEFF/,'');const rows=[];let row=[],f='',q=f
  if(f||row.length){row.push(f);rows.push(row)}
  return rows.filter(r=>r.some(x=>x.trim()))}
 (async()=>{try{
+ if(LANG!=='zh')return;
  const r=await fetch('data/questions.csv',{cache:'no-cache'});if(!r.ok)return;
  const rows=parseCSV(await r.text());if(rows.length<2)return;
  const H=rows[0].map(h=>h.trim().toLowerCase()),col=n=>H.indexOf(n);
@@ -104,7 +108,7 @@ function ranges(q){if(q.blank)return [];const lo=q.t.toLowerCase();return q.k.ma
  return{s:Math.min(...f.map(x=>x.s)),e:Math.max(...f.map(x=>x.e)),ms:mn.s,me:mn.e,opt}})}
 function paintDoc(marks){const t=cur.blank?'':cur.t;let h='',i=0;
  const ch=j=>`<span class="c${sel.has(j)?' sel':''}" data-i="${j}">${t[j].replace(/[<>&]/g,'')}</span>`;
- while(i<t.length){const m=marks.find(m=>m.s===i);if(m){let inner='';for(let j=m.s;j<=m.e;j++)inner+=ch(j);h+=`<span class="g">${inner}<span class="stp ${m.cls||''}">${m.lab||'违禁'}</span></span>`;i=m.e+1}else{h+=ch(i);i++}}
+ while(i<t.length){const m=marks.find(m=>m.s===i);if(m){let inner='';for(let j=m.s;j<=m.e;j++)inner+=ch(j);h+=`<span class="g">${inner}<span class="stp ${m.cls||''}">${TR(m.lab||'违禁')}</span></span>`;i=m.e+1}else{h+=ch(i);i++}}
  $('txt').innerHTML=h}
 function runs(set){const a=[...set].sort((x,y)=>x-y),r=[];for(const i of a){const l=r[r.length-1];if(l&&l.e===i-1)l.e=i;else r.push({s:i,e:i})}return r}
 function openDoc(){if(typeof showCombo==='function')showCombo();cur=deck[idx];cur.R=ranges(cur);sel=new Set();paintDoc([]);$('no').textContent=String(1000+Math.random()*8999|0);

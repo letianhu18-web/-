@@ -74,3 +74,9 @@ https://truth-office.vercel.app （Vercel，推送到 main 自动更新）
 双击 `启动游戏.bat`（需要装 Python），浏览器会自动打开 http://localhost:8000 。关掉黑色窗口就停止。
 
 也可以在仓库目录手动运行 `python -m http.server 8000`。
+
+## 德语、英语版（2026-12-06）
+
+- 界面、结局、鉴定书按 `i18n/de.tsv`、`i18n/en.tsv` 翻译；运行时拼接的句子在 `i18n/extra.tsv`。
+- 文件上的句子不翻译：德语、英语各有一套原创藏字题库 `data/questions-i18n.js`（格式同 `questions.js`）。改完跑 `npm test`，会检查每个违禁词都在句子里、只出现一次、清白题里没有别的违禁词。
+- 德语、英语版不读 `questions.csv`，也不显示中文供稿人。

@@ -26,8 +26,9 @@ function mask(name){
   name=String(name);if(!MASK)return name;BAD=BAD||badWords();
   const l=name.toLowerCase(),lo=l.length===name.length?l:name,hit=new Array(name.length).fill(false);
   for(const w of BAD){let i=lo.indexOf(w);while(i>=0){for(let k=i;k<i+w.length;k++)hit[k]=true;i=lo.indexOf(w,i+1)}}
-  if(MASK_WHOLE&&hit.some(Boolean))return '口'.repeat(name.length);
-  let out='';for(let i=0;i<name.length;i++)out+=hit[i]?'口':name[i];return out;
+  const X=(typeof LANG==='undefined'||LANG==='zh')?'口':'■';
+  if(MASK_WHOLE&&hit.some(Boolean))return X.repeat(name.length);
+  let out='';for(let i=0;i<name.length;i++)out+=hit[i]?X:name[i];return out;
 }
 
 function boardRound(e){
@@ -87,7 +88,7 @@ async function submitScore(){
 function row(r,rank,me){
   const li=document.createElement('li');if(me)li.className='me';
   if(rank>=100)li.style.gridTemplateColumns='46px 1fr auto';
-  li.innerHTML='<i></i><b></b><span></span><em></em>';
+  li.innerHTML='<i></i><b data-i18n-skip></b><span></span><em></em>';
   li.children[0].textContent=rank;li.children[1].textContent=mask(r.name);
   li.children[2].textContent=`${r.ok}/10 · ${r.secs}秒`;li.children[3].textContent=(ENDINGS[r.ending]||{}).title||'';
   return li;

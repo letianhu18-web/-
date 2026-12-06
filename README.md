@@ -26,6 +26,8 @@
 
 ## 在线入口
 
+**[打开游戏大厅（全部游戏一个入口）](https://letianhu18-web.github.io/-/)**
+
 [打开《合成大默茨》最新版](https://letianhu18-web.github.io/-/merge-merz/)
 
 [打开《手势控制颗粒圣诞树》](https://letianhu18-web.github.io/-/christmas-tree/)
@@ -35,6 +37,14 @@
 [打开《十里山路·扛麦挑战》](https://wheat-mountain-trail-random.huheinz.chatgpt.site)
 
 [打开《超级马里奥·真人主角版》](https://mario-photo-hero.huheinz.chatgpt.site)
+
+## 游戏大厅网站
+
+- 首页源码在 [portal/index.html](./portal/index.html)。新增游戏时，在文件里的 `ITEMS` 清单加一项即可。
+- 哪个网址对应哪个文件夹，只在 [scripts/build-site.sh](./scripts/build-site.sh) 里登记；GitHub Actions 用它生成网站。
+- 本地预览：`bash scripts/build-site.sh`，再运行 `python3 -m http.server -d _site`。
+- 检查：`node scripts/check-site.mjs`，会用真实浏览器打开大厅和每个站内游戏，发现缺文件、请求失败或脚本报错就失败。
+- 奶蛙奶茶铺的地址从网站根路径改为 `/-/naiwa-tea/`；同一网站下浏览器存档不受影响。
 
 ## 技术
 

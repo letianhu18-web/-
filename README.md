@@ -1,6 +1,6 @@
 # Web Projects｜网页项目合集
 
-网页游戏源码集中在 [games](./games/)，其他互动项目放在 [agent](./agent/)。[任务](./%E4%BB%BB%E5%8A%A1/) 预留给后续任务。
+网页游戏源码集中在 [games](./games/)，其他互动项目放在 [agent](./agent/)（不在网站上发布）。[任务](./%E4%BB%BB%E5%8A%A1/) 预留给后续任务。
 
 最近整理的三个游戏：**合成大默茨最新版、十里山路·扛麦挑战、超级马里奥·真人主角版**。
 
@@ -30,10 +30,6 @@
 网站部署在 Vercel（项目名 koscher），推送到 `main` 后自动更新。
 
 [打开《合成大默茨》最新版](https://letianhu18-web.github.io/-/merge-merz/)
-
-[打开《手势控制颗粒圣诞树》](https://letianhu18-web.github.io/-/christmas-tree/)
-
-[打开《母亲节互动花园》](https://letianhu18-web.github.io/-/mothers-day-flower-garden/)
 
 [打开《十里山路·扛麦挑战》](https://wheat-mountain-trail-random.huheinz.chatgpt.site)
 

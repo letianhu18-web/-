@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Koscher游戏集合</title>
-<meta name="description" content="合成大默茨、十里山路、奶蛙奶茶铺等网页游戏与互动作品，一个入口全部打开。">
+<meta name="description" content="合成大默茨、十里山路、奶蛙奶茶铺等网页游戏，一个入口全部打开。">
 <style>
   :root{
     --bg:#0f1020; --panel:#191b33; --panel-2:#22254a; --line:#2f3366;
@@ -74,15 +74,13 @@
   <header>
     <div>
       <h1>🎮 <span>Koscher游戏集合</span></h1>
-      <p class="sub">所有游戏和互动作品都在这里，点开即可游玩。</p>
+      <p class="sub">所有游戏都在这里，点开即可游玩。</p>
     </div>
   </header>
 
   <main>
     <h2 class="section">游戏</h2>
     <div class="grid" id="grid-game"></div>
-    <h2 class="section">互动作品</h2>
-    <div class="grid" id="grid-fun"></div>
   </main>
 
   <footer>
@@ -98,7 +96,6 @@
         <li>十里山路 · 扛麦挑战：<a href="https://wheat-mountain-trail.o414120915.chatgpt.site">原网站</a>的静态源码副本。</li>
         <li>超级马里奥 · 真人主角版：改编自 <a href="https://github.com/reruns/mario">reruns/mario</a>（MIT）；原版图像和音效归任天堂及相应权利人所有。</li>
         <li>今天也要平安放学：案例改编依据和出处在游戏结束页中逐条列出。</li>
-        <li>手势控制颗粒圣诞树：使用 Three.js（MIT）和 MediaPipe Hands。</li>
       </ul>
     </details>
   </footer>
@@ -149,18 +146,6 @@ const ITEMS = [
     desc: "4 个关卡的平台跳跃游戏，支持手机触屏和键盘。",
     href: "./super-mario-photo-hero/", emoji: "🍄", bg: "linear-gradient(135deg,#ff6a5c,#8a1c1c)",
     type: "game", tags: ["平台跳跃"]
-  },
-  {
-    title: "手势控制颗粒圣诞树",
-    desc: "金色 3D 粒子圣诞树：握拳聚合、张开手掌散开，还能放照片和换音乐。",
-    href: "./christmas-tree/", emoji: "🎄", bg: "linear-gradient(135deg,#0b3d2e,#c9a227)",
-    type: "fun", tags: ["3D", "手势"]
-  },
-  {
-    title: "母亲节互动花园",
-    desc: "花瓣动画、祝福文字和可以互动的小花园。",
-    href: "./mothers-day-flower-garden/", emoji: "🌷", bg: "linear-gradient(135deg,#fbc2eb,#a6c1ee)",
-    type: "fun", tags: ["祝福", "动画"]
   }
 ];
 
@@ -185,7 +170,7 @@ function card(it){
     </div>
   </a>`;
 }
-for (const type of ["game", "fun"]) {
+for (const type of ["game"]) {
   document.getElementById("grid-" + type).innerHTML = ITEMS.filter(it => it.type === type).map(card).join("");
 }
 </script>

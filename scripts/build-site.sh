@@ -37,9 +37,4 @@ mkdir -p _site/super-mario-photo-hero
 cp games/super-mario-photo-hero/index.html _site/super-mario-photo-hero/
 cp -a games/super-mario-photo-hero/{css,js,sounds,sprites} _site/super-mario-photo-hero/
 
-# Interactive pieces
-mkdir -p _site/mothers-day-flower-garden _site/christmas-tree
-cp agent/mothers-day-flower-garden/{index.html,script.js,styles.css} _site/mothers-day-flower-garden/
-cp -a agent/christmas-tree/. _site/christmas-tree/
-
 touch _site/.nojekyll

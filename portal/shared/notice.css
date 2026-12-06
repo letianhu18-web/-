@@ -30,3 +30,7 @@
   #koscher-notice[open] { animation: koscher-notice-in .22s cubic-bezier(.2, .8, .2, 1); }
   @keyframes koscher-notice-in { from { opacity: 0; transform: translateY(8px) scale(.98); } }
 }
+#koscher-notice .koscher-notice-langs { display: flex; gap: 6px; justify-content: flex-end; margin: -.25rem 0 .6rem; }
+#koscher-notice .koscher-notice-langs button { font: inherit; font-size: 12px; padding: 3px 10px; border-radius: 999px; cursor: pointer;
+  background: transparent; color: #a7a9d6; border: 1px solid #2f3366; }
+#koscher-notice .koscher-notice-langs button[aria-pressed="true"] { color: #1b1530; background: #ffcf4a; border-color: #ffcf4a; font-weight: 700; }

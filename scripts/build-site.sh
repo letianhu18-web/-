@@ -54,4 +54,16 @@ for page in _site/*/index.html; do
   fi
 done
 
+# German and English: every game page loads the translation engine first (portal/shared/i18n.js), then its own
+# dictionary, built from games/<game>/i18n/*.tsv (scripts/i18n-build.mjs). Games with their own language
+# switch mark <html data-i18n-own>; the engine then only tells them the site language.
+node scripts/i18n-build.mjs
+for page in _site/*/index.html; do
+  case "$page" in _site/_shared/*) continue ;; esac
+  grep -q '/_shared/i18n.js' "$page" && continue
+  dict=""
+  [ -f "$(dirname "$page")/i18n.js" ] && dict='<script src="i18n.js"></script>'
+  perl -0pi -e "s{(<head\\b[^>]*>)}{\$1\n<script src=\"/_shared/i18n.js\"></script>$dict}i" "$page"
+done
+
 touch _site/.nojekyll

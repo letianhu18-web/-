@@ -20,7 +20,7 @@ const { default: regionApi } = await import("../api/region.js");
 
 const root = path.resolve("_site");
 const shotsDir = process.argv.includes("--shots") ? process.argv[process.argv.indexOf("--shots") + 1] : null;
-const types = { ".html": "text/html", ".js": "text/javascript", ".mjs": "text/javascript", ".css": "text/css",
+const types = { ".csv": "text/csv", ".html": "text/html", ".js": "text/javascript", ".mjs": "text/javascript", ".css": "text/css",
   ".json": "application/json", ".png": "image/png", ".webp": "image/webp", ".jpg": "image/jpeg", ".svg": "image/svg+xml",
   ".glb": "model/gltf-binary", ".mp3": "audio/mpeg", ".wav": "audio/wav", ".ogg": "audio/ogg", ".wasm": "application/wasm", ".txt": "text/plain" };
 const problems = [];
@@ -99,7 +99,7 @@ for (const vp of [{ name: "desktop", viewport: { width: 1280, height: 800 } }, {
   if (!(await waitNotice(page, "disclaimer"))) fail(`${vp.name}: the disclaimer did not pop up on the hall`);
   if (await page.evaluate(() => document.body.classList.contains("ready"))) fail(`${vp.name}: games were unlocked before the disclaimer was accepted`);
   if (shotsDir && vp.name === "phone") { fs.mkdirSync(shotsDir, { recursive: true }); await page.screenshot({ path: path.join(shotsDir, "disclaimer-phone.png") }); }
-  await page.click("#koscher-notice button");
+  await page.click("#koscher-notice .koscher-notice-actions button");
   await page.waitForURL(`${origin}/naiwa-tea/`, { timeout: 15000 }).catch(() => fail(`${vp.name}: not forwarded to the game after the disclaimer`));
   await page.waitForTimeout(800);
   if (await notice(page)) fail(`${vp.name}: the game page asked again after the hall`);
@@ -161,6 +161,57 @@ geo = { country: "US", timezone: "America/Los_Angeles" };
   const r = await page.goto(`${origin}/minitrue/`);
   if (r.status() !== 403) fail(`VPN: game page answered HTTP ${r.status()} after the refusal`);
   console.log("  region notice shown; games refused");
+  await ctx.close();
+}
+
+// ---- 6. German and English --------------------------------------------------------------------------------
+// The hall, the disclaimer and every translated game (one with games/<game>/i18n/de.tsv and en.tsv, or its own
+// switch): no Chinese may be left on screen, and the engine may not have met a text it could not translate.
+const translated = fs.readdirSync("games").filter((g) => ["de", "en"].every((l) => fs.existsSync(path.join("games", g, "i18n", `${l}.tsv`))));
+function visibleChinese() {
+  const out = [];
+  const it = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  for (let n = it.nextNode(); n; n = it.nextNode()) {
+    const el = n.parentElement;
+    if (!/[㐀-鿿]/.test(n.nodeValue) || el.closest("[data-i18n-skip],script,style,[lang^=zh]")) continue;
+    if (!el.checkVisibility({ visibilityProperty: true, opacityProperty: false })) continue;
+    out.push(n.nodeValue.trim().slice(0, 60));
+  }
+  if (/[㐀-鿿]/.test(document.title)) out.push("title: " + document.title);
+  return out.concat([...(window.KoscherI18n?.missing || [])].map((s) => "untranslated: " + s.slice(0, 60)));
+}
+geo = { country: "DE", timezone: "Europe/Berlin" };
+for (const lang of ["de", "en"]) {
+  console.log(`\nlanguage: ${lang}`);
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, timezoneId: "Europe/Berlin", locale: lang === "de" ? "de-DE" : "en-GB" });
+  const page = await ctx.newPage();
+  const errs = watch(page);
+  await page.goto(`${origin}/`);
+  if (!(await waitNotice(page, "disclaimer"))) fail(`${lang}: no disclaimer`);
+  const before = await page.evaluate(() => [document.querySelector("#koscher-notice h2").textContent, document.documentElement.lang]);
+  if (/[㐀-鿿]/.test(before[0]) || before[1] !== lang) fail(`${lang}: disclaimer or page not in ${lang}: ${before.join(" / ")}`);
+  if (shotsDir) await page.screenshot({ path: path.join(shotsDir, `disclaimer-${lang}.png`) });
+  await page.click("#koscher-notice .koscher-notice-actions button");
+  await page.waitForSelector("body.ready", { timeout: 15000 }).catch(() => fail(`${lang}: the hall did not unlock`));
+  for (const s of await page.evaluate(visibleChinese)) fail(`${lang} hall: ${s}`);
+  if (await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1)) fail(`${lang} hall: horizontal overflow`);
+  if (shotsDir) await page.screenshot({ path: path.join(shotsDir, `hall-${lang}.png`), fullPage: true });
+  console.log("  hall: checked");
+  for (const g of translated) {
+    const before = errs.length;
+    await page.goto(`${origin}/${g}/`, { waitUntil: "load", timeout: 30000 });
+    await page.waitForTimeout(2000);
+    for (const s of await page.evaluate(visibleChinese)) fail(`${lang} ${g}: ${s}`);
+    if (await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1)) fail(`${lang} ${g}: horizontal overflow`);
+    for (const e of errs.splice(before)) fail(`${lang} ${g}: ${e}`);
+    if (shotsDir) await page.screenshot({ path: path.join(shotsDir, `${g}-${lang}.png`) });
+    console.log(`  ${g}: checked`);
+  }
+  // the choice sticks: switching on the hall changes it everywhere
+  await page.goto(`${origin}/`);
+  await page.click(`#langs button[lang="zh-CN"]`);
+  await page.waitForLoadState("load");
+  if ((await page.evaluate(() => window.KoscherI18n.lang)) !== "zh") fail(`${lang}: switching back to Chinese did not stick`);
   await ctx.close();
 }
 

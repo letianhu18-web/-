@@ -2,6 +2,8 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
+<script src="/_shared/i18n.js"></script>
+<script src="/_shared/hall-i18n.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Koscher游戏集合</title>
 <meta name="description" content="合成大默茨、十里山路、奶蛙奶茶铺等网页游戏，一个入口全部打开。">
@@ -46,12 +48,15 @@
   .badge.new{background:var(--accent); color:#1b1530}
   .ext{position:absolute; top:10px; right:10px; font-size:12px; padding:4px 10px; border-radius:999px; background:#000a}
   .body{padding:14px 16px 18px; display:flex; flex-direction:column; gap:8px; flex:1}
-  .title{font-size:18px; font-weight:700; margin:0}
+  .title{font-size:18px; font-weight:700; margin:0; overflow-wrap:break-word; hyphens:auto}
   .desc{margin:0; color:var(--muted); font-size:14px; line-height:1.55; flex:1}
   .tags{display:flex; flex-wrap:wrap; gap:6px}
   .tag{font-size:12px; color:#d7d8ff; background:var(--panel-2); border-radius:6px; padding:3px 8px}
   .play{margin-top:4px; align-self:flex-start; font-size:14px; font-weight:700; color:var(--accent)}
 
+  .langs{display:flex; gap:6px}
+  .langs button{font:inherit; font-size:13px; padding:6px 12px; border-radius:999px; cursor:pointer; background:transparent; color:var(--muted); border:1px solid var(--line)}
+  .langs button[aria-pressed="true"]{background:var(--accent); color:#1b1530; border-color:var(--accent); font-weight:700}
   footer{margin-top:44px; color:var(--muted); font-size:13px; text-align:center}
   footer a{color:var(--accent)}
   footer details{max-width:760px; margin:10px auto; text-align:left; background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:10px 16px}
@@ -80,6 +85,7 @@
       <h1>🎮 <span>Koscher游戏集合</span></h1>
       <p class="sub">所有游戏都在这里，点开即可游玩。</p>
     </div>
+    <nav class="langs" id="langs" aria-label="Language / Sprache / 语言" data-i18n-skip></nav>
   </header>
 
   <main>
@@ -160,6 +166,18 @@ const ITEMS = [
     type: "game", tags: ["答题", "3D", "排行榜"]
   }
 ];
+
+// Language switch: 中文 / Deutsch / English. The choice is kept for every game (see /_shared/i18n.js).
+{
+  const nav = document.getElementById("langs");
+  for (const [code, name] of [["zh", "中文"], ["de", "Deutsch"], ["en", "English"]]) {
+    const b = document.createElement("button");
+    b.type = "button"; b.textContent = name; b.lang = code === "zh" ? "zh-CN" : code;
+    b.setAttribute("aria-pressed", String((window.KoscherI18n?.lang || "zh") === code));
+    b.onclick = () => window.KoscherI18n?.set(code);
+    nav.append(b);
+  }
+}
 
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 

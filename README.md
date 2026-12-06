@@ -26,7 +26,9 @@
 
 ## 在线入口
 
-**[打开 Koscher游戏集合（全部游戏一个入口）](https://letianhu18-web.github.io/-/)**
+**[打开 Koscher游戏集合（全部游戏一个入口）](https://koscher.vercel.app/)**
+
+网站部署在 Vercel（项目名 koscher），推送到 `main` 后自动更新。
 
 [打开《合成大默茨》最新版](https://letianhu18-web.github.io/-/merge-merz/)
 

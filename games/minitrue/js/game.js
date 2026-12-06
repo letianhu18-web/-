@@ -27,12 +27,56 @@ let shake=0,alarmT=0;
 // ---------- game
 // 题库只用本地 data/questions.js，不再从任何服务器下载
 let BANK=QUESTIONS.map(([t,k,c,d,w])=>({t,k,c,d,w}));
+// 题库：读同一网站上的 data/questions.csv（静态文件，不经过 Supabase）；读不到就继续用 questions.js
+// CSV 第一行是列名，至少要有 t,k,c,d,w；可选 status（只用 test 和 live）和 author。k 里多个词用逗号分隔，同一词的版本用 | 分隔
+function parseCSV(s){s=s.replace(/^\uFEFF/,'');const rows=[];let row=[],f='',q=false;
+ for(let i=0;i<s.length;i++){const c=s[i];
+  if(q){if(c==='"'){if(s[i+1]==='"'){f+='"';i++}else q=false}else f+=c}
+  else if(c==='"')q=true;
+  else if(c===','){row.push(f);f=''}
+  else if(c==='\n'||c==='\r'){if(c==='\r'&&s[i+1]==='\n')i++;row.push(f);rows.push(row);row=[];f=''}
+  else f+=c}
+ if(f||row.length){row.push(f);rows.push(row)}
+ return rows.filter(r=>r.some(x=>x.trim()))}
+(async()=>{try{
+ const r=await fetch('data/questions.csv',{cache:'no-cache'});if(!r.ok)return;
+ const rows=parseCSV(await r.text());if(rows.length<2)return;
+ const H=rows[0].map(h=>h.trim().toLowerCase()),col=n=>H.indexOf(n);
+ const iT=col('t'),iK=col('k'),iC=col('c'),iD=col('d'),iW=col('w'),iS=col('status'),iA=col('author');
+ if(iT<0||iK<0)return;
+ const list=rows.slice(1).filter(x=>x[iT]&&x[iT].trim()&&(iS<0||['test','live'].includes((x[iS]||'').trim()))).map(x=>({
+  t:x[iT].trim(),
+  k:(x[iK]||'').split(/[,，]/).map(v=>v.trim()).filter(Boolean),
+  c:iC<0?'':(x[iC]||'').trim(),
+  d:iD<0?2:(+x[iD]||2),
+  w:iW<0?1:(x[iW]===''||isNaN(+x[iW])?1:+x[iW]),
+  author:iA<0?'':(x[iA]||'').trim()}));
+ // 彩蛋题「白纸」：CSV 里 t 写成（白纸），文件上什么字都不显示，正确做法是直接盖章
+ list.forEach(q=>{if(q.t==='（白纸）')q.blank=true});
+ if(list.length>=30)BANK=list;
+}catch(_){}})();
 const $=id=>document.getElementById(id);
 const KEY='minitrue_ok';
 const seen=()=>{try{return new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch(e){return new Set()}};
 const remember=t=>{try{const s=seen();s.add(t);localStorage.setItem(KEY,JSON.stringify([...s]))}catch(e){}};
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 let deck=[],idx=0,loy=100,ok=0,kills=0,leaks=0,stamps=0,cur=null,sel=new Set(),best=null,t0=0,dur=12000;
+// 本轮记录（给本轮复盘用）和审查连号（连续答对，跨轮累计，答错才归零）
+let LOG=[],combo=0,rMaxCombo=0;
+
+const COMBO_T={3:'工作态度端正',5:'审查觉悟出众',8:'老大哥点名表扬',10:'荣获「审查标兵」',15:'记个人一等功',20:'你就是真理本身',30:'可批真理部永久编制'};
+const COMBO_BREAK=['思想懈怠！','警惕被境外势力入侵！','组织对你很失望。','审查工作要做好！'];
+const comboOn=()=>typeof AB_COMBO==='undefined'||AB_COMBO;
+function goodTone(){const f=comboOn()?1+Math.min(combo,12)*.05:1;tone(880*f,.12);setTimeout(()=>tone(1320*f,.2),90);if(comboOn()&&combo>=10)setTimeout(()=>tone(1760*f,.25),200)}
+
+function comboHit(msg){combo++;rMaxCombo=Math.max(rMaxCombo,combo);goodTone();if(!comboOn())return msg;
+ if(combo>=10)shake=.02;showCombo(true);const ti=COMBO_T[combo];if(ti)return ti+'！';return msg}
+function comboBreak(){const c=combo;combo=0;showCombo();if(!comboOn()||c<3)return '';return '　'+COMBO_BREAK[Math.random()*COMBO_BREAK.length|0]+'连号×'+c+'归零'}
+// 连号印章：答对后盖在文件左下角，跟着文件一起收走；下一份文件出来时不会留着。连对 2 题起出现，10 连起变金色
+const COMBO_EL=(()=>{const d=document.getElementById('doc');if(!d)return null;const e=document.createElement('div');e.className='combo';e.hidden=true;e.innerHTML='<b></b><span>审查连号</span>';d.appendChild(e);return e})();
+function showCombo(slam){if(!COMBO_EL)return;if(!slam||!comboOn()||combo<2){COMBO_EL.hidden=true;return}
+ COMBO_EL.hidden=false;COMBO_EL.querySelector('b').textContent='×'+combo;COMBO_EL.classList.toggle('gold',combo>=10);
+ COMBO_EL.classList.remove('slam');void COMBO_EL.offsetWidth;COMBO_EL.classList.add('slam')}
 // 每轮政治题数量：最少 POL_MIN 题，最多 POL_MAX 题
 const POL_MIN=1,POL_MAX=1;
 let RECENT=[];try{RECENT=JSON.parse(localStorage.getItem('minitrue_recent')||'[]')}catch(e){}
@@ -52,21 +96,22 @@ function buildDeck(){
 const sp=()=>idx<2?1:Math.min(2,1+(idx-1)*.14);
 // 违禁词可用「|」写多个可接受的版本，如 "维尼|小熊维尼"：至少选中最短版本的字，且不超出最长版本的范围即算对
 const vars=w=>String(w).split('|').filter(Boolean);
-function ranges(q){const lo=q.t.toLowerCase();return q.k.map(w=>{
+// 违禁词前面加「?」表示可选：点了不算误杀，不点也不算漏网。例如「?习,近平」：只点近平、或者连习一起点都算对
+function ranges(q){if(q.blank)return [];const lo=q.t.toLowerCase();return q.k.map(w0=>{const opt=String(w0).startsWith('?'),w=opt?String(w0).slice(1):w0;
  const f=vars(w).map(v=>{const s=lo.indexOf(v.toLowerCase());return{s,e:s+v.length-1,n:v.length}}).filter(x=>x.s>=0);
- if(!f.length)return{s:-1,e:-1,ms:-1,me:-1};
+ if(!f.length)return{s:-1,e:-1,ms:-1,me:-1,opt};
  const mn=f.reduce((a,b)=>b.n<a.n?b:a);
- return{s:Math.min(...f.map(x=>x.s)),e:Math.max(...f.map(x=>x.e)),ms:mn.s,me:mn.e}})}
-function paintDoc(marks){const t=cur.t;let h='',i=0;
+ return{s:Math.min(...f.map(x=>x.s)),e:Math.max(...f.map(x=>x.e)),ms:mn.s,me:mn.e,opt}})}
+function paintDoc(marks){const t=cur.blank?'':cur.t;let h='',i=0;
  const ch=j=>`<span class="c${sel.has(j)?' sel':''}" data-i="${j}">${t[j].replace(/[<>&]/g,'')}</span>`;
  while(i<t.length){const m=marks.find(m=>m.s===i);if(m){let inner='';for(let j=m.s;j<=m.e;j++)inner+=ch(j);h+=`<span class="g">${inner}<span class="stp ${m.cls||''}">${m.lab||'违禁'}</span></span>`;i=m.e+1}else{h+=ch(i);i++}}
  $('txt').innerHTML=h}
 function runs(set){const a=[...set].sort((x,y)=>x-y),r=[];for(const i of a){const l=r[r.length-1];if(l&&l.e===i-1)l.e=i;else r.push({s:i,e:i})}return r}
-function openDoc(){cur=deck[idx];cur.R=ranges(cur);sel=new Set();paintDoc([]);$('no').textContent=String(1000+Math.random()*8999|0);
+function openDoc(){if(typeof showCombo==='function')showCombo();cur=deck[idx];cur.R=ranges(cur);sel=new Set();paintDoc([]);$('no').textContent=String(1000+Math.random()*8999|0);
  const f=$('foot');f.className='foot';f.textContent='点出违禁字，再点印章；清白就按放行键';$('doc').style.rotate=(Math.random()*2.4-1.2).toFixed(2)+'deg';
  dimT=1;$('doc').classList.add('show');$('bar').style.transform='scaleX(1)';tone(500,.05,'triangle',.08);
  if(BY_EL){const a=maskBy(cur.author);BY_EL.textContent=a?'供稿：'+a+' 同志':''}
- state='review';dur=idx<2?13000:Math.max(7000,11000-(idx-1)*500);t0=performance.now()}
+ state='review';const fast=(typeof RN!=='undefined'&&RN>=2);dur=fast?(idx<2?10000:Math.max(4500,9000-(idx-1)*700)):(idx<2?13000:Math.max(7000,11000-(idx-1)*500));t0=performance.now()}
 // ---------- 供稿人：显示在文件编号旁；署名里的脏字按「真理过滤」变成口
 const BY_BAD=['操','逼','屄','屌','肏','你妈','你媽','他妈','他媽','妈的','媽的','鸡巴','雞巴','几把','幾把','傻逼','fuck','shit','dick','cunt','bitch'];
 let BY_WORDS=null;
@@ -88,16 +133,16 @@ function advance(hold){holdUntil=performance.now()+(hold||0);idx++;$('cnt').text
  refill();state='feed'}
 async function doStamp(){
  if(state!=='review')return;
- if(!sel.size){say('先点出要盖章的字！','bad');return}
+ if(!sel.size&&!cur.blank){say('先点出要盖章的字！','bad');return}
  state='act';
- const S=[...sel],extras=S.filter(i=>!cur.R.some(g=>i>=g.s&&i<=g.e)),hitAll=cur.R.every(g=>S.some(i=>i>=g.ms&&i<=g.me)),good=!extras.length&&hitAll&&cur.k.length>0;
- tone(120,.2,'triangle',.5,40);sel=new Set();stamps++;trackQ(good?'ok':extras.length?'kill':'leak');
- if(good){paintDoc(cur.R);ok++;remember(cur.t);if(!best||Math.random()<.5)best=cur;say('已和谐。老大哥很满意。','good');tone(880,.12);setTimeout(()=>tone(1320,.2),90)}
+ const S=[...sel],extras=S.filter(i=>!cur.R.some(g=>i>=g.s&&i<=g.e)),hitAll=cur.R.every(g=>g.opt||S.some(i=>i>=g.ms&&i<=g.me)),good=cur.blank?true:(!extras.length&&hitAll&&cur.k.length>0);
+ tone(120,.2,'triangle',.5,40);sel=new Set();stamps++;trackQ(good?'ok':extras.length?'kill':'leak');LOG.push({q:cur,r:good?'ok':extras.length?'kill':'leak',ex:extras});
+ if(good){paintDoc(cur.R.filter(g=>!g.opt||S.some(i=>i>=g.s&&i<=g.e)));ok++;remember(cur.t);if(!best||Math.random()<.5)best=cur;say(comboHit(cur.blank?'连一张白纸都没放过。老大哥很满意。':'已和谐。老大哥很满意。'),'good')}
  else{const marks=runs(new Set(extras)).map(m=>({...m,cls:'kill',lab:'误杀'}));
-  const miss=cur.R.filter(g=>!S.some(i=>i>=g.ms&&i<=g.me)).map(g=>({...g,cls:'miss',lab:'漏网'}));
+  const miss=cur.R.filter(g=>!g.opt&&!S.some(i=>i>=g.ms&&i<=g.me)).map(g=>({...g,cls:'miss',lab:'漏网'}));
   const hit=cur.R.filter(g=>S.some(i=>i>=g.ms&&i<=g.me));
   paintDoc(marks.concat(hit,miss));
-  if(extras.length){kills++;say(cur.k.length?'你误杀了正经的字！群众投诉 +1':'这是一句清白的话！群众投诉 +1','bad')}else{leaks++;best=cur;say('还有漏网之鱼！','bad')}}
+  const cb=comboBreak();if(extras.length){kills++;say((cur.k.length?'你误杀了正经的字！群众投诉 +1':'这是一句清白的话！群众投诉 +1')+cb,'bad')}else{leaks++;best=cur;say('还有漏网之鱼！'+cb,'bad')}}
  await judgeShow(good);
  closeDoc();
  const P=queue.shift();
@@ -127,9 +172,9 @@ async function doPass(timeout){
  tone(90,.1,'square',.25,50);shake=.012;
  lampM.color.setHex(0x4dff7a);lampGlow.intensity=1.4;
  tween(.1,k=>{pkey.position.y=.004+.016*k});
- const good=!cur.k.length;trackQ((good?'ok':'leak')+(timeout?'_t':''));
- if(good){ok++;remember(cur.t);paintDoc([]);say(timeout?'时间到，自动放行。算你运气好。':'放行正确，一句清白的话。','good');tone(880,.12);setTimeout(()=>tone(1320,.2),90)}
- else{leaks++;best=cur;paintDoc(cur.R.map(g=>({...g,cls:'miss',lab:'漏网'})));say(timeout?'时间到！违禁内容被自动放行了':'漏网之鱼！违禁内容已流出','bad')}
+ const good=!cur.k.length;trackQ((good?'ok':'leak')+(timeout?'_t':''));LOG.push({q:cur,r:good?'ok':'leak',t:!!timeout,ex:[]});
+ if(good){ok++;remember(cur.t);paintDoc([]);say(comboHit(timeout?'时间到，自动放行。算你运气好。':'放行正确，一句清白的话。'),'good')}
+ else{leaks++;best=cur;paintDoc(cur.R.filter(g=>!g.opt).map(g=>({...g,cls:'miss',lab:'漏网'})));say((cur.blank?'白纸也是违禁的！':timeout?'时间到！违禁内容被自动放行了':'漏网之鱼！违禁内容已流出')+comboBreak(),'bad')}
  await judgeShow(good);
  lampM.color.setHex(0x9a7a4a);lampGlow.intensity=0;
  closeDoc();leaving.push(queue.shift());advance(350);
@@ -142,8 +187,8 @@ function setTicker(){
  LED=line}
 setTicker();
 function start(){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)()}catch(e){}
-trackStart();
- rT0=performance.now();clearPapers();deck=buildDeck();idx=0;loy=100;ok=0;kills=0;leaks=0;stamps=0;best=null;$('loy').style.width='100%';$('loy').style.background='#2fae5a';
+trackStart();if(typeof ticketStart==='function')ticketStart();
+ rT0=performance.now();clearPapers();deck=buildDeck();idx=0;LOG=[];rMaxCombo=0;loy=100;ok=0;kills=0;leaks=0;stamps=0;best=null;$('loy').style.width='100%';$('loy').style.background='#2fae5a';
  $('cnt').textContent='0/'+deck.length;setTicker();$('start').hidden=true;$('end').hidden=true;
  for(let k=0;k<3;k++)queue.push(makePaper(Math.max(0,tStop-(k+1)*GAP)));state='feed'}
 

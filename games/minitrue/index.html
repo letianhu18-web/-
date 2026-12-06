@@ -28,8 +28,7 @@
   <div class="tip" id="tip">点出违禁字，再点印章；清白就按「放行」键</div>
   <div class="over" id="start"><div class="card">
     <div class="dept">真理部 · 第四审查科</div><h1>今天也要守护网络清朗</h1>
-    <p>文件会沿传送带送到你面前。点出藏在正经句子里的违禁字，再点印章，把它送进记忆洞；完全清白的，按「放行」键。</p>
-    <p>误杀正经字、放走违禁句，警报都会响，忠诚度归零请自行前往 101 室。</p>
+    <div class="rules"><div class="rules-h">审查员须知</div><p><b>查</b>发现违禁词即点选，盖章销毁。拆散藏匿者，仅限首长名讳与敏感日期。</p><p><b>放</b>通篇清白，按「放行」。</p><p><b>惩</b>错杀、漏放即响警报；忠诚度归零者，移交 101 室。</p></div>
     <button class="btn" id="startBtn">上班打卡</button>
     <div class="disc">本科室词表由大语言模型随机生成，如有雷同纯属巧合</div></div></div>
   <div class="cine" id="cine" hidden><div class="cine-in" id="cineIn"></div></div>
@@ -50,6 +49,7 @@
       <div class="c-foot">第四审查科 · 第4号审查员 · 老大哥在看着你</div>
       
     </div>
+    <div class="review" id="review" hidden></div>
     <div class="sub" id="sub" hidden>
       <input id="nick" maxlength="12" placeholder="署名（最多12字）" autocomplete="off">
       <button class="btn2" id="subBtn">提交成绩上榜</button>
@@ -57,7 +57,7 @@
     </div>
     <div class="row"><button class="btn" id="again">再审一轮</button><button class="btn ghost" id="lbBtn" hidden>光荣榜</button><button class="btn ghost" id="shBtn">分享成绩</button><button class="btn ghost" id="imgBtn">保存鉴定书</button></div>
   </div>
-  <div class="over" id="lb" hidden><div class="lbcard"><h2>光荣榜</h2><p class="lbsub">本机成绩 · 按答对数、忠诚度、用时排序</p><ol id="lbList"></ol><button class="btn" id="lbClose">关闭</button></div></div>
+  <div class="over" id="lb" hidden><div class="lbcard"><h2>光荣榜</h2><p class="lbsub">按答对数、忠诚度、用时排序</p><ol id="lbList"></ol><button class="btn" id="lbClose">关闭</button></div></div>
 </div>
 <script src="vendor/three.min.js"></script>
 <script src="data/questions.js"></script>
@@ -69,5 +69,6 @@
 <script src="js/board.js"></script>
 <script src="js/track.js"></script>
 <script src="js/main.js"></script>
+<script src="js/review.js"></script>
 </body>
 </html>

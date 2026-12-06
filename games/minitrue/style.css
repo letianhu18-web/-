@@ -47,7 +47,7 @@
    .res{background:#ece3cc;color:#1c1b19;padding:12px 14px;margin:12px 0 4px;text-align:left;font:600 19px/1.8 "Noto Serif SC","Songti SC","SimSun",serif}.res small{display:block;font:500 12px "Noto Sans SC","PingFang SC","Microsoft YaHei";color:#6f6a5c}
    
    .endv{align-content:center;gap:14px;overflow:auto;background:#0d0e0ff2}
-   .cert{position:relative;width:min(340px,88vw);background:linear-gradient(transparent 49%,#00000010 49.6%,#ffffff60 50.4%,transparent 51%),#ece3cc;color:#1c1b19;padding:20px 22px 16px;text-align:left;box-shadow:0 18px 40px #000a;rotate:-1deg}
+   .cert{position:relative;width:min(340px,100%);background:linear-gradient(transparent 49%,#00000010 49.6%,#ffffff60 50.4%,transparent 51%),#ece3cc;color:#1c1b19;padding:20px 22px 16px;text-align:left;box-shadow:0 18px 40px #000a;rotate:-1deg}
    .c-head{font:900 34px/1.05 "Noto Serif SC","Songti SC","SimSun",serif;color:#c8161d;text-align:center;letter-spacing:.3em;padding-left:.3em}
    .c-sub{font:800 14px "Noto Sans SC","PingFang SC","Microsoft YaHei";text-align:center;letter-spacing:.2em;color:#c8161d;margin-top:4px}
    .cert .docno{margin:6px 0}
@@ -82,13 +82,14 @@
    /* ---- 排行榜 ---- */
    .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}.row .btn{margin-top:0}
    .btn.ghost{background:transparent;border:1.5px solid #d4202a;color:#e8a0a4}
-   .sub{display:flex;flex-direction:column;align-items:center;gap:8px;width:min(340px,88vw)}
+   .sub{display:flex;flex-direction:column;align-items:center;gap:8px;width:min(340px,100%)}
    .sub input{width:100%;min-height:44px;border:1.5px solid #6a665a;border-radius:4px;background:#1b1c1d;color:#ece3cc;padding:0 12px;font:600 16px "Noto Sans SC","PingFang SC","Microsoft YaHei";text-align:center}
    .sub input:focus{outline:0;border-color:#d4202a}
    .btn2{min-height:44px;width:100%;border:0;border-radius:4px;background:#ece3cc;color:#1c1b19;font:800 16px "Noto Sans SC","PingFang SC","Microsoft YaHei";cursor:pointer}
    .btn2:disabled{opacity:.6;cursor:default}
    .subm{min-height:18px;font-size:13px;color:#c9c8c1}
-   .lbcard{width:min(360px,92vw);max-height:90vh;overflow:auto}
+   .lbcard{width:min(360px,100%);max-height:calc(min(100dvh,100vw*16/9) - 48px);display:flex;flex-direction:column;overflow:hidden}
+#lbList{flex:1;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
    .lbcard h2{font:900 28px/1.1 "Noto Serif SC","Songti SC","SimSun",serif;color:#e03a40;margin:0}
    .lbsub{font-size:12px;color:#8a8474;margin:4px 0 10px}
    #lbList{list-style:none;margin:0;padding:0;text-align:left}
@@ -103,3 +104,65 @@
    #lb{background:#0d0e0ff7}
    
    .disc{font-size:10px;color:#8a8474;margin-top:12px;text-align:center;letter-spacing:.05em;opacity:.8}
+   .beg{width:min(340px,100%);text-align:center;border:1px dashed #e03a40;border-radius:6px;padding:12px 14px;color:#ecebe6}
+.beg p{margin:0 0 10px;font:600 14px/1.6 "Noto Sans SC","PingFang SC","Microsoft YaHei"}
+.begbtn{display:inline-grid;place-items:center;min-height:44px;padding:0 24px;border-radius:4px;background:#e03a40;color:#fff;font:800 16px "Noto Sans SC","PingFang SC","Microsoft YaHei";text-decoration:none}
+.beg:has(a[hidden]){display:none}
+#doc, #doc *{
+   -webkit-user-select:none;
+   user-select:none;
+   -webkit-touch-callout:none;
+   -webkit-tap-highlight-color:transparent;
+   touch-action:manipulation;
+ }
+.rules{text-align:left;margin:12px 0 4px;border:1px solid #e03a4055;border-radius:4px;padding:10px 12px;background:#0006}
+.rules-h{font:800 12px "Noto Sans SC","PingFang SC","Microsoft YaHei";color:#e03a40;letter-spacing:.3em;margin-bottom:6px}
+.rules p{margin:4px 0;font-size:13px;line-height:1.6;color:#c9c8c1;display:grid;grid-template-columns:22px 1fr}
+.rules b{color:#ecebe6;font-weight:900}
+.adbox{width:min(340px,100%);text-align:center}
+.adnote{font-size:11px;color:#8a8474;margin-bottom:4px;letter-spacing:.05em}
+#adSlot{height:50px;display:flex;justify-content:center;overflow:hidden}
+#adSlot iframe{border:0;width:320px;height:50px;flex:none}
+.over{grid-template-columns:minmax(0,1fr)}
+/* ---- v1.15 ---- */
+/* 结算页每一块都不准比屏幕宽（大字体手机也不会被裁） */
+.endv{overflow-x:hidden}
+.endv>*{max-width:100%;min-width:0}
+.cert{overflow-wrap:anywhere}
+/* 鉴定书：最高审查连号 */
+.c-combo{font:800 13px/1.5 "Noto Sans SC","PingFang SC","Microsoft YaHei";color:#c8161d;margin-top:8px;text-align:center;letter-spacing:.05em}
+.c-combo[hidden]{display:none}
+/* 本轮复盘 */
+.review{width:min(340px,100%);text-align:left;border:1px solid #ffffff26;border-radius:6px;padding:12px 14px;background:#0009}
+.review[hidden]{display:none}
+.rv-h{font:800 12px "Noto Sans SC","PingFang SC","Microsoft YaHei";color:#e03a40;letter-spacing:.3em;margin-bottom:6px}
+.rv-it{padding:8px 0;border-top:1px dashed #ffffff22}
+.rv-h+.rv-it{border-top:0;padding-top:2px}
+.rv-t{font:600 15px/1.7 "Noto Serif SC","Songti SC","SimSun",serif;color:#ece3cc}
+.rv-t mark,.hot-b mark{background:#d4202a;color:#fff;border-radius:2px;padding:0 1px}
+.rv-t s{color:#8a8474}
+.rv-tag{display:inline-block;font:800 11px/1.6 "Noto Sans SC","PingFang SC","Microsoft YaHei";padding:0 6px;border-radius:3px;margin-right:6px;vertical-align:2px}
+.rv-tag.kill{background:#7a7465;color:#fff}
+.rv-tag.leak{background:#e0a020;color:#1c1b19}
+.rv-n{font-size:12px;line-height:1.6;color:#a9a597;margin-top:2px}
+.rv-ok{font-size:13px;color:#c9c8c1}
+.hot{margin-top:12px;padding-top:10px;border-top:1px solid #ffffff22}
+.hot-b{display:block;width:100%;text-align:left;margin-top:6px;padding:6px 10px;border:1px solid #ffffff33;border-radius:4px;background:transparent;color:#ecebe6;font:600 14px/1.6 "Noto Serif SC","Songti SC","SimSun",serif;cursor:pointer}
+.hot-b.on{border-color:#e0a020;background:#e0a02026}
+.hot-b.on::after{content:"　★ 已投";font:800 11px "Noto Sans SC","PingFang SC","Microsoft YaHei";color:#e0a020}
+.hot-b:disabled{cursor:default}
+.hot-b:disabled:not(.on){opacity:.45}
+/* 本部唯一获批广告位 */
+#adSlot.house-slot{height:auto;min-height:50px}
+.house{display:flex;align-items:center;justify-content:center;width:100%;min-height:50px;padding:6px 12px;border:1px dashed #e03a4088;border-radius:4px;font:600 13px/1.5 "Noto Sans SC","PingFang SC","Microsoft YaHei";color:#ecebe6;text-decoration:none;text-align:center}
+a.house:hover,a.house:focus-visible{border-color:#e03a40;outline:none}
+/* 结算页内容比屏幕高时，从顶部开始排，避免鉴定书上半截被挤出画面、滚不回来 */
+.endv{align-content:start}
+
+/* 连号印章（v1.15.2）：像公文上的红色圆章，盖在文件左下角 */
+.combo{position:absolute;left:-14px;bottom:-50px;width:76px;height:76px;border-radius:50%;border:4px double #d4202a;color:#d4202a;background:#ece3cceb;display:grid;place-content:center;justify-items:center;transform:rotate(-12deg);pointer-events:none;z-index:5;box-shadow:0 2px 6px #0004}
+.combo[hidden]{display:none}
+.combo b{font:900 27px/1 "Noto Serif SC","Songti SC","SimSun",serif;letter-spacing:-.03em}
+.combo span{font:800 10px/1.3 "Noto Sans SC","PingFang SC","Microsoft YaHei";letter-spacing:.15em;padding-left:.15em}
+.combo.gold{color:#b8860b;border-color:#b8860b}
+.combo.slam{animation:slam .3s cubic-bezier(.3,1.6,.5,1)}

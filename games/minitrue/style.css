@@ -172,3 +172,9 @@ html:not([lang^=zh]) .c-head{font-size:clamp(20px,6vw,28px);letter-spacing:.06em
 html:not([lang^=zh]) .c-sub{letter-spacing:.06em}
 html:not([lang^=zh]) .txt{text-indent:0;letter-spacing:.01em}
 html:not([lang^=zh]) .rules p{grid-template-columns:auto 1fr;column-gap:.6em}
+/* German and English: background on the political words, under the rules on the start card */
+.polnote{text-align:left;margin:8px 0 4px;border:1px solid #ffffff26;border-radius:4px;padding:8px 12px;background:#0006;font-size:12.5px;line-height:1.5;color:#c9c8c1}
+.polnote summary{cursor:pointer;font-weight:800;color:#ecebe6}
+.polnote .pn-intro{font-size:12.5px;margin:8px 0}
+.polnote dl{margin:0}.polnote dt{font-weight:900;color:#e03a40;margin-top:7px}.polnote dd{margin:1px 0 0}
+#start{overflow-y:auto;place-items:start center}#start .card{margin-block:auto}

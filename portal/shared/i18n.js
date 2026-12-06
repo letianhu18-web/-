@@ -104,8 +104,8 @@
         if (!hit || !HAN.test(g)) out = g;
         if (HAN.test(out) && !quiet) missing.add(s);
       }
-      // "来源：" runs straight into the next element; its Latin colon needs the space the Chinese one had
-      if (/[：，；]$/.test(s) && /[:;,]$/.test(out) && !tail) out += " ";
+      // "来源：" or "…报道。" runs straight into the next element; its Latin colon needs the space the Chinese one had
+      if (/[：，；。！？]$/.test(s) && /[:;,.!?]$/.test(out) && !tail) out += " ";
       // The games' Chinese fonts draw curly quotes, apostrophes and "…" full width ("don ’ t"): use the plain ones
       out = out.replace(/[‘’]/g, "'").replace(/[“”„]/g, '"').replace(/…/g, "...");
       const res = lead + out + tail;
@@ -184,6 +184,8 @@
     if (win.document.documentElement) start();
     else win.document.addEventListener("readystatechange", start, { once: true });
   }
+  // number and time formats for the games (1,000 / 1.000)
+  win.KOSCHER_LOCALE = { zh: "zh-CN", de: "de-DE", en: "en-GB" }[lang];
   win.KoscherI18n = {
     lang, translate: tr.translate, missing: tr.missing,
     add(dict) { tr.add(dict && (dict[lang] || {})); if (started) walk(win.document.documentElement); },

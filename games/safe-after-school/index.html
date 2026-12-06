@@ -612,7 +612,7 @@ function srcLinks(keys){return keys.map(k=>`<a href="${SRC[k].u}" target="_blank
 function renderStart(){
   stopLoop();AU.bgmStop();AU.pause(false);VO.stop();$('game').hidden=true;$('over').hidden=true;$('startWrap').hidden=false;
   $('main').innerHTML=`<nav class="start-nav"><span class="brand"><i aria-hidden="true">日</i> 校園日常</span><button id="themeBtn" class="theme-btn" aria-label="切換明暗主題">明暗切換</button></nav><section class="hero"><p class="eyebrow">一場關於老師日常的校園遊戲</p>
-    <h1 class="title">今天也要<br><em>平安</em>下班</h1>
+    <h1 class="title" data-i18n-skip>${({en:"Today, too:<br>off work <em>safely</em>",de:"Auch heute<br><em>sicher</em> in den Feierabend"})[window.KoscherI18n&&KoscherI18n.lang]||"今天也要<br><em>平安</em>下班"}</h1>
     <p class="tag">被檢舉一次，就送校事會議。</p>
     <p class="lede">113 學年，全國有 <b>2,486</b> 件老師被檢舉的案子。<br>遊戲裡的事件，改編自新聞報導過的真實案例，和教學現場的常見情境。</p>
     <div class="campus-preview"><canvas id="campusPreview" aria-label="校園全景預覽"></canvas><span>07:30 → 17:30<span>目標只有一個：平安走出校門。</span></span></div><div class="how"><div><b><span>01</span> 走進校園</b>方向鍵、WASD，或拖曳畫面移動。</div><div><b><span>02</span> 面對日常</b>到達目的地，選擇你的處理方式。</div><div><b><span>03</span> 平安下班</b>留意家長與飛來的匿名檢舉。</div></div><details class="instructions"><summary>開始前，了解這場遊戲</summary><p>跟著黃色箭頭前往目的地。校園裡白衣的是學生，紫衣的是家長；移動時留意飛來的檢舉單。遇到事件後，選擇一個選項，再按「繼續」。</p><p>事件改編自原作引用的新聞與常見情境。遊戲中的隨機機率是玩法設定，不代表現實發生率。</p><p>切換分頁會自動暫停。手機也可以使用左下角方向鍵；鍵盤用 Esc / P 暫停、1–4 選項、Enter 繼續。</p></details>

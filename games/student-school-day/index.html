@@ -918,7 +918,7 @@ function evidenceBox(c){
 function renderStart(){
  running=false;if(rafId)cancelAnimationFrame(rafId);rafId=null;paused=false;userPaused=false;AU.bgmStop();VO.stop();$('game').hidden=true;$('over').hidden=true;$('over').innerHTML='';$('startWrap').hidden=false;
  $('main').innerHTML=`<section class="hero">
-  <h1 class="title">今天也要<br><em>平安</em>放学</h1>
+  <h1 class="title" data-i18n-skip>${({en:"Today, too:<br>home from school <em>safely</em>",de:"Auch heute<br><em>sicher</em> nach Hause"})[window.KoscherI18n&&KoscherI18n.lang]||"今天也要<br><em>平安</em>放学"}</h1>
   <p class="tag">被留下、压力到 100、精力降到 0，都会淘汰。</p>
   <p class="lede">你是一个普通的中国中学生。<br>100 个校园情境，改编自公开案例、教育文件和报道。<b>淘汰后</b>，再看背后的案例。</p>
   <div class="mode" aria-label="选择学生身份"><button data-mode="junior" aria-pressed="${mode==='junior'}"><b>初三学生</b></button><button data-mode="senior" aria-pressed="${mode==='senior'}"><b>高三学生</b></button></div>

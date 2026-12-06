@@ -1,5 +1,5 @@
 import {storeLevels,milestones} from './growth-data.mjs';
-const $=id=>document.getElementById(id),number=n=>n.toLocaleString('zh-CN');
+const $=id=>document.getElementById(id),number=n=>n.toLocaleString(globalThis.KOSCHER_LOCALE||'zh-CN');
 const chapters=['','从一杯好茶开始','把茶香带到街角','为每位客人留一盏暖灯','一间让人想再来的小店','把喜欢，慢慢经营成日常'];
 export class ShopHomeUI{
  constructor(growth){this.host=growth;this.g=growth.g;this.expanded=false;this.animation=null;

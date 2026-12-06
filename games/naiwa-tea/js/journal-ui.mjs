@@ -10,13 +10,13 @@ export class JournalUI{
   const wish=this.g.journal.wish(),near=this.g.journal.nearestStamp(),el=$('journal-home');
   el.hidden=this.g.phase!=='idle'||this.g.growth.decorating;
   el.querySelector('b').textContent=wish?(wish.owned?'心愿已实现 · '+wish.name:wish.name):'奶蛙的营业手账';
-  el.querySelector('small').textContent=wish?(wish.owned?'去挑下一个心愿':wish.missing?`还差 ${wish.missing.toLocaleString('zh-CN')} 🍪`:'饼干够啦，去试穿'):(near?`${drinkRecipes[near.id].name}再做 ${near.next.cups-near.count} 杯得新印章`:'32 枚印章已集齐 · 看看小店的成长');
+  el.querySelector('small').textContent=wish?(wish.owned?'去挑下一个心愿':wish.missing?`还差 ${wish.missing.toLocaleString(globalThis.KOSCHER_LOCALE||'zh-CN')} 🍪`:'饼干够啦，去试穿'):(near?`${drinkRecipes[near.id].name}再做 ${near.next.cups-near.count} 杯得新印章`:'32 枚印章已集齐 · 看看小店的成长');
   if(this.g.phase==='summary')this.summary();
  }
  wishMarkup(){
   const w=this.g.journal.wish();
   if(!w)return '<small>给下一次营业一个期待</small><h3>把喜欢的衣服记下来</h3><p>去服装商店挑一套，设为心愿。攒够后再决定购买。</p>';
-  return `<div class="journal-wish-head"><img src="./assets/outfits/${w.id}.png" alt=""><div><small>${w.owned?'心愿已实现':'我的服装心愿'}</small><h3>${w.name}</h3><p>${w.owned?'它已经在你的衣橱里。':w.missing?`还差 ${w.missing.toLocaleString('zh-CN')} 🍪`:'已经攒够，可以去试穿啦。'}</p></div></div>${w.owned?'':bar(w.saved,w.price,'当前饼干余额与服装价格')+`<small>当前余额 ${this.g.data.cookies.toLocaleString('zh-CN')} / 价格 ${w.price.toLocaleString('zh-CN')} 🍪</small>`}`;
+  return `<div class="journal-wish-head"><img src="./assets/outfits/${w.id}.png" alt=""><div><small>${w.owned?'心愿已实现':'我的服装心愿'}</small><h3>${w.name}</h3><p>${w.owned?'它已经在你的衣橱里。':w.missing?`还差 ${w.missing.toLocaleString(globalThis.KOSCHER_LOCALE||'zh-CN')} 🍪`:'已经攒够，可以去试穿啦。'}</p></div></div>${w.owned?'':bar(w.saved,w.price,'当前饼干余额与服装价格')+`<small>当前余额 ${this.g.data.cookies.toLocaleString(globalThis.KOSCHER_LOCALE||'zh-CN')} / 价格 ${w.price.toLocaleString(globalThis.KOSCHER_LOCALE||'zh-CN')} 🍪</small>`}`;
  }
  render(){
   const s=this.g.data,total=Object.keys(drinkRecipes).reduce((n,id)=>n+recipeStamp(s,id).earned.length,0);
@@ -33,7 +33,7 @@ export class JournalUI{
  summary(){
   const rows=this.g.journal.today(),s=this.g.data,wish=this.g.journal.wish(),near=this.g.journal.nearestStamp();
   const stamps=rows.flatMap(([id,n])=>{const count=s.stats.recipes[id]||0;return stampTiers.filter(t=>count>=t.cups&&count-n<t.cups).map(t=>`${drinkRecipes[id].name} · ${t.name}`);});
-  $('summary-journal').innerHTML=`<small>今天也留下了成长</small><span class="journal-note">${stamps.length?'新印章：'+stamps.join('、'):rows.length?rows.map(([id,n])=>`${drinkRecipes[id].name} +${n} 杯`).join(' · '):'今天的营业已经记进小店的故事。'}</span>${wish?`<b>${wish.owned?'心愿已实现':wish.missing?`心愿还差 ${wish.missing.toLocaleString('zh-CN')} 🍪`:'心愿已经攒够啦'}</b><small>${wish.name}</small>`:near?`<small>下一枚：${drinkRecipes[near.id].name}再做 ${near.next.cups-near.count} 杯</small>`:''}`;
+  $('summary-journal').innerHTML=`<small>今天也留下了成长</small><span class="journal-note">${stamps.length?'新印章：'+stamps.join('、'):rows.length?rows.map(([id,n])=>`${drinkRecipes[id].name} +${n} 杯`).join(' · '):'今天的营业已经记进小店的故事。'}</span>${wish?`<b>${wish.owned?'心愿已实现':wish.missing?`心愿还差 ${wish.missing.toLocaleString(globalThis.KOSCHER_LOCALE||'zh-CN')} 🍪`:'心愿已经攒够啦'}</b><small>${wish.name}</small>`:near?`<small>下一枚：${drinkRecipes[near.id].name}再做 ${near.next.cups-near.count} 杯</small>`:''}`;
  }
  bind(){
   $('journal-page').addEventListener('close',()=>{if(this.returnToSummary){this.returnToSummary=false;if(this.g.phase==='summary')$('summary').showModal();}});

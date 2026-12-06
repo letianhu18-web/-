@@ -171,3 +171,4 @@ html:not([lang^=zh]) .redhead{font-size:clamp(17px,5vw,24px);letter-spacing:.04e
 html:not([lang^=zh]) .c-head{font-size:clamp(20px,6vw,28px);letter-spacing:.06em;padding-left:.06em}
 html:not([lang^=zh]) .c-sub{letter-spacing:.06em}
 html:not([lang^=zh]) .txt{text-indent:0;letter-spacing:.01em}
+html:not([lang^=zh]) .rules p{grid-template-columns:auto 1fr;column-gap:.6em}

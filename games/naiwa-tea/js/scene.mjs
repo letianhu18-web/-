@@ -51,7 +51,7 @@ export class ShopScene {
   }
   changeClip(actor,name) { if(!actor||actor.current===name)return;const next=actor.actions[name];if(!next)return;for(const a of Object.values(actor.actions))a.fadeOut(.14);next.reset().fadeIn(.14).play();actor.current=name; }
   label(text,width=2.4,height=.65,bg='#fff8e9',ink='#155d55') {
-    const c=document.createElement('canvas');c.width=512;c.height=160;const x=c.getContext('2d');x.fillStyle=bg;x.fillRect(0,0,512,160);x.fillStyle=ink;x.textAlign='center';x.textBaseline='middle';x.font='bold 64px sans-serif';x.fillText(text,256,83);
+    const c=document.createElement('canvas');c.width=512;c.height=160;const x=c.getContext('2d');x.fillStyle=bg;x.fillRect(0,0,512,160);x.fillStyle=ink;x.textAlign='center';x.textBaseline='middle';x.font='bold 64px sans-serif';x.fillText(text,256,83,480);
     const tx=new T.CanvasTexture(c);tx.colorSpace=T.SRGBColorSpace;
     const m=new T.Mesh(new T.PlaneGeometry(width,height),new T.MeshBasicMaterial({map:tx}));return m;
   }

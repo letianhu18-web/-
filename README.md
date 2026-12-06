@@ -26,7 +26,7 @@
 
 ## 在线入口
 
-**[打开游戏大厅（全部游戏一个入口）](https://letianhu18-web.github.io/-/)**
+**[打开 Koscher游戏集合（全部游戏一个入口）](https://letianhu18-web.github.io/-/)**
 
 [打开《合成大默茨》最新版](https://letianhu18-web.github.io/-/merge-merz/)
 
@@ -38,7 +38,7 @@
 
 [打开《超级马里奥·真人主角版》](https://mario-photo-hero.huheinz.chatgpt.site)
 
-## 游戏大厅网站
+## Koscher游戏集合网站
 
 - 首页源码在 [portal/index.html](./portal/index.html)。新增游戏时，在文件里的 `ITEMS` 清单加一项即可。
 - 哪个网址对应哪个文件夹，只在 [scripts/build-site.sh](./scripts/build-site.sh) 里登记；GitHub Actions 用它生成网站。

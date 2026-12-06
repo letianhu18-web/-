@@ -86,6 +86,8 @@
           .replace(/[\u0001\u0002]/g, "").replace(/ {2,}/g, " ").replace(/ ([,.;:!?)])/g, "$1").trim();
         if (HAN.test(out)) missing.add(s);
       }
+      // "来源：" runs straight into the next element; its Latin colon needs the space the Chinese one had
+      if (/[：，；]$/.test(s) && /[:;,]$/.test(out) && !tail) out += " ";
       const res = lead + out + tail;
       if (cache.size > 5000) cache.clear();
       cache.set(str, res);

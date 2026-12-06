@@ -1,0 +1,34 @@
+dae8710fcd	1-1 Grassland Start
+98c892d77d	1-2 Underground Passage
+b65ab37d3d	2-1 Cloud Jumps
+5930438169	2-2 Castle Stairs
+26f43c0626	A Jump
+46d969683f	B Run
+b6aba27a06	← Left
+94b2297923	←→ move ↓ crouch / enter pipe Hold ↑ / A to jump higher Z / B run / fireball
+52b630d885	↑ Jump
+2750aa873d	→ Right
+c89775f2fe	↓ Crouch
+0e4c9e5597	Crouch or enter a pipe
+97e8e1aa5e	All levels cleared! Start again
+23cc91624d	Levels
+2b6478e00c	Action buttons
+162e9aef9b	Move right
+658a272f0d	Move left
+47bdb8dd69	Level complete:
+e4da44cabf	On-screen game buttons
+91491e94db	D-pad on the left; on the right, hold A to jump higher, B to run / throw fireballs
+ec029d2c31	Button received:
+31f27b58e4	Hold to run; throws fireballs in fire form
+274257a8f8	Loading game assets…
+f2b52c5f5b	The game has started, but the real-photo hero images did not load.
+86ba555fc6	Game source:
+c1895b8f90	Game assets are still loading. On a slow connection please wait, or tap “Retry”.
+6b5af3f916	Not all game assets could be loaded. Check your connection and tap “Retry”.
+7ec31a2da3	The classic platformer, with the hero replaced by a real person from a photo.
+56edb02d29	Super Mario · Real-Photo Hero
+cb55b56b42	Jump
+0e25578e8f	Enter
+24b1cc3d9d	Choose a level
+e2d53a6d3a	Retry
+9f5788178a	Hold to jump higher

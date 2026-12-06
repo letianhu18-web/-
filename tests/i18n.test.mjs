@@ -16,6 +16,8 @@ test("exact texts, templates, glued pieces and punctuation", () => {
   assert.equal(t.translate("新印章：草莓、芋泥"), "New stamps: Strawberry, Taro");
   assert.equal(t.translate("芋泥再做 2 杯"), "2 more Taro");
   assert.equal(t.translate("开 始\n"), "开 始\n");
+  t.add({ "来源：": "Source:" });
+  assert.equal(t.translate("来源："), "Source: ");
   assert.deepEqual([...t.missing], ["开 始"]);
 });
 

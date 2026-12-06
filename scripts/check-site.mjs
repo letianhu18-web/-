@@ -103,9 +103,11 @@ for (const vp of [{ name: "desktop", viewport: { width: 1280, height: 800 } }, {
   await page.waitForURL(`${origin}/naiwa-tea/`, { timeout: 15000 }).catch(() => fail(`${vp.name}: not forwarded to the game after the disclaimer`));
   await page.waitForTimeout(800);
   if (await notice(page)) fail(`${vp.name}: the game page asked again after the hall`);
+  for (const e of errs.splice(0)) fail(`${vp.name} first visit: ${e}`);
 
   await page.goto(`${origin}/`);
   await page.waitForSelector("body.ready", { timeout: 15000 }).catch(() => fail(`${vp.name}: the hall did not unlock`));
+  await page.waitForFunction(() => [...document.querySelectorAll("a.card img")].every((i) => i.complete), null, { timeout: 15000 }).catch(() => {});
   const links = await page.$$eval("a.card", (as) => as.map((a) => ({ href: a.getAttribute("href"), title: a.querySelector(".title").textContent })));
   const imgs = await page.$$eval("a.card img", (is) => is.map((i) => ({ src: i.getAttribute("src"), ok: i.complete && i.naturalWidth > 0 })));
   for (const i of imgs) if (!i.ok) fail(`${vp.name} hall: cover image did not load: ${i.src}`);

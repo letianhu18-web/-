@@ -166,7 +166,7 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":
 function card(it){
   const external = /^https?:/.test(it.href);
   const thumb = it.img
-    ? `<img src="${esc(it.img)}" alt="" loading="lazy" style="object-fit:${it.imgFit || "cover"}">`
+    ? `<img data-src="${esc(it.img)}" alt="" loading="lazy" style="object-fit:${it.imgFit || "cover"}">`
     : esc(it.emoji || "🎮");
   return `<a class="card" href="${esc(it.href)}" ${external ? 'target="_blank" rel="noopener"' : ""}>
     <div class="thumb" style="background:${it.bg || "#22254a"}">
@@ -203,6 +203,8 @@ if (restricted) {
 } else {
   await accepted;
   document.body.classList.add("ready");
+  // Covers live in the game folders, which open only once the pass is issued.
+  for (const img of document.querySelectorAll("img[data-src]")) img.src = img.dataset.src;
   const go = new URLSearchParams(location.search).get("go");
   // Only paths on this site, never another origin.
   if (go && /^\/[^/\\]/.test(go)) location.replace(go);

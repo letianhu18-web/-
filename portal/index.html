@@ -66,6 +66,10 @@
     .title{font-size:15px}
     .desc{display:none}
   }
+  /* Until the region check and the disclaimer are done, the games are locked. */
+  body:not(.ready) .grid{opacity:.45; pointer-events:none}
+  .status{margin:0 0 14px; color:var(--muted); font-size:13px}
+  body.ready .status{display:none}
   @media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
 </style>
 </head>
@@ -79,6 +83,7 @@
   </header>
 
   <main>
+    <p class="status" id="status" role="status">正在确认访问地区…</p>
     <h2 class="section">游戏</h2>
     <div class="grid" id="grid-game"></div>
   </main>
@@ -179,6 +184,28 @@ function card(it){
 }
 for (const type of ["game"]) {
   document.getElementById("grid-" + type).innerHTML = ITEMS.filter(it => it.type === type).map(card).join("");
+}
+</script>
+<script type="module">
+// Opening the site: the disclaimer (once per browser session) and the region check run side by side.
+// The games unlock only when the server has issued a pass (api/region.js) and the disclaimer is accepted.
+// A game link opened without a pass arrives here as /?go=/game/ (middleware.js) and is forwarded afterwards.
+import { checkRegion } from "/_shared/region-check.js";
+import { disclaimerAccepted, showNotice } from "/_shared/notice.js";
+
+const status = document.getElementById("status");
+const region = checkRegion(window);
+const accepted = disclaimerAccepted() ? Promise.resolve() : showNotice("disclaimer");
+const { restricted } = await region;
+if (restricted) {
+  status.textContent = "Koscher游戏集合暂未在你所在的地区开放。";
+  showNotice("region");
+} else {
+  await accepted;
+  document.body.classList.add("ready");
+  const go = new URLSearchParams(location.search).get("go");
+  // Only paths on this site, never another origin.
+  if (go && /^\/[^/\\]/.test(go)) location.replace(go);
 }
 </script>
 </body>

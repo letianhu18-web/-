@@ -1,0 +1,24 @@
+name: Check games
+
+# Every change to the site goes through the same checks before it is trusted (see GAME-DEVELOPMENT.md):
+# the region-limit tests, each game's own rule tests, and a real-browser run through the hall and every game.
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install the browser for the smoke check
+        run: npm install --no-save playwright@1 && npx playwright install --with-deps chromium
+      - name: Build, test and check in a browser
+        run: npm run check

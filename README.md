@@ -28,21 +28,12 @@
 
 **[打开 Koscher游戏集合（全部游戏一个入口）](https://koscher.vercel.app/)**
 
-网站部署在 Vercel（项目名 koscher），推送到 `main` 后自动更新。
-
-[打开《合成大默茨》最新版](https://letianhu18-web.github.io/-/merge-merz/)
-
-[打开《十里山路·扛麦挑战》](https://wheat-mountain-trail-random.huheinz.chatgpt.site)
-
-[打开《超级马里奥·真人主角版》](https://mario-photo-hero.huheinz.chatgpt.site)
-
 ## Koscher游戏集合网站
 
-- 首页源码在 [portal/index.html](./portal/index.html)。新增游戏时，在文件里的 `ITEMS` 清单加一项即可。
-- 哪个网址对应哪个文件夹，只在 [scripts/build-site.sh](./scripts/build-site.sh) 里登记；GitHub Actions 用它生成网站。
-- 本地预览：`bash scripts/build-site.sh`，再运行 `python3 -m http.server -d _site`。
-- 检查：`node scripts/check-site.mjs`，会用真实浏览器打开大厅和每个站内游戏，发现缺文件、请求失败或脚本报错就失败。
-- 奶蛙奶茶铺的地址从网站根路径改为 `/-/naiwa-tea/`；同一网站下浏览器存档不受影响。
+- 网址：https://koscher.vercel.app （推送到 `main` 后 Vercel 自动更新）。旧地址 `letianhu18-web.github.io/-/` 会自动跳转到新地址。
+- 整个网站不向中国大陆、香港和澳门开放，打开时会弹出免责声明。做法见 [GAME-DEVELOPMENT.md](./GAME-DEVELOPMENT.md) 第 3 节。
+- **新增或修改游戏前先读 [GAME-DEVELOPMENT.md](./GAME-DEVELOPMENT.md)。** 每次发布前运行 `npm run check`，全部通过才能上线。
+- 首页源码：[portal/index.html](./portal/index.html)。网址对应哪个文件夹，只在 [scripts/build-site.sh](./scripts/build-site.sh) 里登记。
 
 ## 技术
 

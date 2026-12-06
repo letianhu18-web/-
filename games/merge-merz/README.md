@@ -1,6 +1,6 @@
 # 合成大默茨 · MERZVERSE
 
-[在线游玩](https://letianhu18-web.github.io/-/merge-merz/)
+[在线游玩](https://koscher.vercel.app/merge-merz/)
 
 基于同仓库 `suika-the-politician` 的独立 Friedrich Merz 版本。
 11 个等级，手机拖动投放；支持暂停、一步撤销、下一颗预览、重开确认。

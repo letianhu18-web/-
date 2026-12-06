@@ -4,7 +4,7 @@
 
 ## 在线游玩
 
-[打开游戏](https://mario-photo-hero.huheinz.chatgpt.site)
+[打开游戏](https://koscher.vercel.app/super-mario-photo-hero/)
 
 ## 关卡
 

@@ -1,14 +1,14 @@
-name: Publish websites to GitHub Pages
+name: Forward the old GitHub Pages address
+
+# The site lives at https://koscher.vercel.app, where the region limit and the disclaimer are enforced
+# (middleware.js, api/region.js). GitHub Pages cannot enforce them, so the old address only forwards there:
+# https://letianhu18-web.github.io/-/naiwa-tea/ → https://koscher.vercel.app/naiwa-tea/
 
 on:
   push:
     branches:
       - main
     paths:
-      - "games/**"
-      - "agent/**"
-      - "portal/**"
-      - "scripts/build-site.sh"
       - ".github/workflows/deploy-naiwa-pages.yml"
   workflow_dispatch:
 
@@ -25,12 +25,23 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out source
-        uses: actions/checkout@v4
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
-      - name: Prepare websites
-        run: bash scripts/build-site.sh
+      - name: Write the forwarding page
+        run: |
+          mkdir -p _site
+          cat > _site/index.html <<'HTML'
+          <!doctype html>
+          <html lang="zh-Hans">
+          <meta charset="utf-8">
+          <meta name="robots" content="noindex">
+          <title>Koscher游戏集合已搬家</title>
+          <script>location.replace("https://koscher.vercel.app" + location.pathname.replace(/^\/-(?=\/|$)/, "") + location.search);</script>
+          <p>Koscher游戏集合已搬到 <a href="https://koscher.vercel.app/">koscher.vercel.app</a>。</p>
+          </html>
+          HTML
+          cp _site/index.html _site/404.html
+          touch _site/.nojekyll
       - name: Package static site
         uses: actions/upload-pages-artifact@v3
         with:

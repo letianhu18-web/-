@@ -32,7 +32,7 @@ node scripts/serve.mjs
 
 这是静态站点，可将本目录直接部署到 Cloudflare Pages 或其他静态服务，构建命令留空，发布目录使用 `games/naiwa-tea`（以整个仓库作为根目录时）。
 
-仓库中的 GitHub Actions 会把 `games/naiwa-tea` 目录发布到 GitHub Pages 的 `/naiwa-tea/` 路径（网站根路径现在是游戏大厅）。当前在线地址是 <https://letianhu18-web.github.io/-/naiwa-tea/>。每次更新 `games/naiwa-tea/` 内容都会自动重新发布。
+`games/naiwa-tea` 作为 Koscher游戏集合的一部分发布在 <https://koscher.vercel.app/naiwa-tea/>，推送到 `main` 后自动更新；接入和检查方法见仓库根目录的 `GAME-DEVELOPMENT.md`。
 
 原作者的 Cloudflare 域名由原网站项目管理；向这个 GitHub 仓库发布不会改动该域名。
 

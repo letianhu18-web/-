@@ -3,7 +3,7 @@
 基于 [mikotokuroko/suika-the-politician](https://github.com/mikotokuroko/suika-the-politician) 的改进版本。
 上游基准提交：`b74e6bd467804f532087c9e71446a97b1af960d5`。
 
-**[在线游玩](https://letianhu18-web.github.io/-/suika-the-politician/)**
+**[在线游玩](https://koscher.vercel.app/suika-the-politician/)**
 
 ## 改进
 

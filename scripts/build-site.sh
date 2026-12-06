@@ -8,8 +8,10 @@ cd "$(dirname "$0")/.."
 rm -rf _site
 mkdir -p _site
 
-# Hall homepage
+# Hall homepage, and the region check and notices it shares with every game page
 cp portal/index.html _site/index.html
+mkdir -p _site/_shared
+cp portal/shared/*.js portal/shared/*.css _site/_shared/
 
 # Games
 mkdir -p _site/naiwa-tea
@@ -40,5 +42,16 @@ cp -a games/super-mario-photo-hero/{css,js,sounds,sprites} _site/super-mario-pho
 mkdir -p _site/minitrue
 cp games/minitrue/{index.html,style.css} _site/minitrue/
 cp -a games/minitrue/{assets,data,js,vendor} _site/minitrue/
+
+# Every game page shows the region notice or the disclaimer when opened on its own (portal/shared/game-notice.js).
+for page in _site/*/index.html; do
+  case "$page" in _site/_shared/*) continue ;; esac
+  grep -q '/_shared/game-notice.js' "$page" && continue
+  if grep -qi '</body>' "$page"; then
+    perl -0pi -e 's{</body>(?!.*</body>)}{<script type="module" src="/_shared/game-notice.js"></script>\n</body>}is' "$page"
+  else
+    printf '\n<script type="module" src="/_shared/game-notice.js"></script>\n' >> "$page"
+  fi
+done
 
 touch _site/.nojekyll

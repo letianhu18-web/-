@@ -117,9 +117,14 @@
     if (el.closest && el.closest("[data-i18n-skip]")) return;
     for (const a of ATTRS) {
       const v = el.getAttribute && el.getAttribute(a);
-      if (v && HAN.test(v)) el.setAttribute(a, tr.translate(v));
+      if (!v || !HAN.test(v)) continue;
+      const out = tr.translate(v);
+      if (out !== v) el.setAttribute(a, out); // writing the same value would notify the observer again, forever
     }
-    if (el.tagName === "INPUT" && /^(button|submit|reset)$/i.test(el.type) && HAN.test(el.value)) el.value = tr.translate(el.value);
+    if (el.tagName === "INPUT" && /^(button|submit|reset)$/i.test(el.type) && HAN.test(el.value)) {
+      const out = tr.translate(el.value);
+      if (out !== el.value) el.value = out;
+    }
   }
   function walk(rootNode) {
     if (rootNode.nodeType === 3) return doText(rootNode);
@@ -133,7 +138,6 @@
     if (started || lang === "zh") return;
     started = true;
     const doc = win.document;
-    if (doc.documentElement.hasAttribute("data-i18n-own")) return; // the game translates itself
     doc.documentElement.lang = lang;
     walk(doc.documentElement);
     new win.MutationObserver((list) => {

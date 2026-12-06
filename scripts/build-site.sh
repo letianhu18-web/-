@@ -55,8 +55,8 @@ for page in _site/*/index.html; do
 done
 
 # German and English: every game page loads the translation engine first (portal/shared/i18n.js), then its own
-# dictionary, built from games/<game>/i18n/*.tsv (scripts/i18n-build.mjs). Games with their own language
-# switch mark <html data-i18n-own>; the engine then only tells them the site language.
+# dictionary, built from games/<game>/i18n/*.tsv (scripts/i18n-build.mjs). The two merge games translate
+# themselves (scripts/i18n.js); their dictionary only holds what their own table lacks.
 node scripts/i18n-build.mjs
 for page in _site/*/index.html; do
   case "$page" in _site/_shared/*) continue ;; esac

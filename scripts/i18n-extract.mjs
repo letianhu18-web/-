@@ -122,6 +122,14 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     const src = fs.readFileSync(f, "utf8");
     if (f.endsWith(".html")) scanHtml(src, found); else scanJs(src, found);
   }
+  // Games with their own translation table (scripts/i18n.js, TRANSLATIONS) only need what that table lacks.
+  const own = path.join(dir, "scripts", "i18n.js");
+  if (fs.existsSync(own)) {
+    const src = fs.readFileSync(own, "utf8");
+    const table = new Function(src.slice(0, src.indexOf("(() => {")) + ";return TRANSLATIONS")();
+    for (const k of Object.keys(table)) found.delete(norm(k));
+  }
+  for (const s of [...found]) if (/\[data-[\w-]+=/.test(s)) found.delete(s); // CSS selectors, not text
   const list = [...found].sort();
   fs.mkdirSync(path.join(dir, "i18n"), { recursive: true });
   fs.writeFileSync(path.join(dir, "i18n", "zh.tsv"), list.map((s) => tsvLine(idOf(s), s)).join("\n") + "\n");

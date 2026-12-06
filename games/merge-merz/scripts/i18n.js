@@ -169,10 +169,6 @@ const TRANSLATIONS = {
   },
   开始游戏: { en: "Play", fr: "Jouer" },
 
-  合成大默茨: {
-    en: "Suika the Politician",
-    fr: "Suika le Politicien",
-  },
   选择你的合成主题: {
     en: "Choose your theme",
     fr: "Choisissez votre thème",
@@ -347,8 +343,135 @@ const TRANSLATIONS = {
     fr: "Ce contenu est indisponible dans votre région",
   },
 };
+// Deutsch (für die deutsche Version von Koscher游戏集合)
+const GERMAN = {
+"合成大默茨": "Merge Merz",
+"MERZVERSE": "MERZVERSE",
+"默茨宇宙": "Das Merzversum",
+"从咖喱香肠到超级默茨，两个相同梗图合成下一级。": "Von der Currywurst bis zum Abheben. Zwei gleiche Memes verschmelzen zur nächsten Stufe.",
+"暂停": "Pause",
+"继续": "Weiter",
+"已暂停": "Pausiert",
+"撤销": "Rückgängig",
+"下一颗": "Nächstes",
+"拖动瞄准，松手投放 · P 暂停": "Ziehen zum Zielen, loslassen zum Abwerfen · P: Pause",
+"相同头像碰一碰，看看你能合成到第几级。": "Bekannte Gesichter verschmelzen. Wie weit kommst du?",
+"重新开始这一局？": "Diese Runde neu starten?",
+"本局进度将清空，最高分会保留。": "Diese Runde wird zurückgesetzt. Dein Rekord bleibt erhalten.",
+"重新开始": "Neu starten",
+"实时预览": "Live-Vorschau",
+"预览画面": "Vorschaubild",
+"主题选择": "Themenauswahl",
+"主题与游戏配色预览": "Themenauswahl und Vorschau der Spielfarben",
+"预览结束画面": "Vorschau Spielende",
+"添加照片或选择一个默认主题以查看预览。": "Füge Fotos hinzu oder wähle ein eingebautes Thema für die Vorschau.",
+"预览图片加载失败，请重试。": "Die Vorschaubilder konnten nicht geladen werden. Bitte erneut versuchen.",
+"复制分享链接": "Teilen-Link kopieren",
+"分享将在 14 天后自动删除，包括上传的照片。": "Geteilte Spiele und hochgeladene Fotos werden nach 14 Tagen automatisch gelöscht.",
+"到期时间：{date}。届时游戏及照片将自动删除。": "Läuft ab: {date}. Spiel und Fotos werden dann automatisch gelöscht.",
+"分享已过期、已删除、不存在或尚未同步。新链接请稍后重试。": "Diese Freigabe ist abgelaufen, gelöscht, nicht vorhanden oder wird noch synchronisiert. Für einen neuen Link bitte gleich noch einmal versuchen.",
+"每个等级对应一张照片。点击保存分享才会上传裁剪后的照片，拥有链接的人都可以查看。": "Ein Foto pro Stufe. Die zugeschnittenen Fotos werden erst beim Speichern und Teilen hochgeladen. Alle mit dem Link können sie sehen.",
+"制作自己的游戏": "Eigenes Spiel erstellen",
+"删除此分享": "Dieses geteilte Spiel löschen",
+"游戏名称": "Spielname",
+"分享中包含的默认主题": "Eingebaute Themen in der Freigabe",
+"全部取消勾选，朋友将只看到你的照片主题。": "Alles abwählen, um nur dein Fotothema zu teilen.",
+"游戏配色": "Spielfarben",
+"颜色会立即应用，游戏预览也会使用这些颜色。": "Farben werden sofort übernommen und auch in der Spielvorschau verwendet.",
+"恢复默认配色": "Farben zurücksetzen",
+"保存并分享": "Speichern und teilen",
+"发送给朋友": "An Freunde senden",
+"复制链接": "Link kopieren",
+"私人删除链接（请保存，不要分享）": "Privater Lösch-Link (aufbewahren, nicht teilen)",
+"复制删除链接": "Lösch-Link kopieren",
+"链接保存的是当前版本。修改后再次分享会生成新的链接。": "Der Link zeigt die gespeicherte Version. Wer nach Änderungen erneut teilt, bekommt einen neuen Link.",
+"自定义照片": "Eigene Fotos",
+"我的合成游戏": "Mein Merge-Spiel",
+"页面背景": "Seitenhintergrund",
+"主要文字": "Haupttext",
+"面板背景": "Panel-Hintergrund",
+"次要文字": "Nebentext",
+"边框": "Rahmen",
+"主要按钮": "Hauptschaltflächen",
+"按钮文字": "Schaltflächentext",
+"游戏背景顶部": "Spielfeld oben",
+"游戏背景底部": "Spielfeld unten",
+"照片圆框": "Fotoumrandung",
+"投放与警戒线": "Ziel- und Grenzlinien",
+"合成效果": "Merge-Effekte",
+"结束画面背景": "Hintergrund Spielende",
+"焦点高亮": "Fokusmarkierung",
+"分享不存在、已删除或尚未同步。新链接请稍后重试。": "Diese Freigabe fehlt, wurde gelöscht oder wird noch synchronisiert. Für einen neuen Link bitte gleich noch einmal versuchen.",
+"保存过于频繁，请一分钟后重试。": "Zu oft gespeichert. Bitte in einer Minute erneut versuchen.",
+"图片总大小超出限制，请减少照片后重试。": "Die Fotos sind zu groß. Entferne einige Fotos und versuche es erneut.",
+"暂时无法连接分享服务。请稍后重试，你的照片仍在此页面。": "Teilen ist gerade nicht verfügbar. Bitte gleich noch einmal versuchen; deine Fotos sind noch auf dieser Seite.",
+"正在保存分享…": "Dein Spiel wird gespeichert…",
+"分享已保存。新链接可能需要约一分钟才能在其他地区打开。": "Gespeichert. Neue Links können etwa eine Minute brauchen, bis sie überall abrufbar sind.",
+"链接已复制。": "Link kopiert.",
+"请选择并复制链接。": "Link markieren und kopieren.",
+"分享服务尚未配置，可先在本地预览。": "Teilen ist noch nicht eingerichtet. Die Vorschau funktioniert lokal.",
+"正在加载分享…": "Geteiltes Spiel wird geladen…",
+"重试": "Erneut versuchen",
+"确定删除此分享？朋友将无法再打开它。": "Dieses geteilte Spiel löschen? Freunde können es dann nicht mehr öffnen.",
+"分享已删除。其他地区的缓存可能需要约一分钟更新。": "Gelöscht. Zwischengespeicherte Kopien können etwa eine Minute brauchen, bis sie verschwinden.",
+"点击任意图片调整裁剪。修改仅保存在此浏览器。": "Tippe auf ein Bild, um den Zuschnitt anzupassen. Änderungen werden nur in diesem Browser gespeichert.",
+"裁剪已保存到此浏览器。": "Zuschnitt in diesem Browser gespeichert.",
+"裁剪已应用，但无法保存到浏览器。刷新后将恢复默认。": "Zuschnitt übernommen, aber der Browserspeicher ist nicht verfügbar. Nach dem Neuladen gilt wieder der Standard.",
+"选择照片": "Fotos auswählen",
+"最多 15 张 · 自动圆形裁剪": "Bis zu 15 · automatisch rund zugeschnitten",
+"返回主题": "Zurück zu den Themen",
+"等级预览": "Stufenvorschau",
+"从小到大，查看每个合成等级。": "Alle Stufen des Themas in der Vorschau.",
+"开始游戏": "Spielen",
+"选择你的合成主题": "Wähle dein Thema",
+"＋ 自定义照片主题": "＋ Fotothema erstellen",
+"制作你的主题": "Erstelle dein Thema",
+"每个等级对应一张照片，按从小到大排列。照片仅在本浏览器中处理，本次打开期间保留。": "Ein Foto pro Stufe, vom kleinsten zum größten. Die Fotos bleiben für diese Sitzung in diesem Browser.",
+"等级数量（2–15）": "Anzahl der Stufen (2–15)",
+"添加照片（最多 15 张）": "Fotos hinzufügen (bis zu 15)",
+"使用这个主题开始": "Mit diesem Thema spielen",
+"调整圆形裁剪": "Runden Zuschnitt anpassen",
+"圆形裁剪预览": "Vorschau runder Zuschnitt",
+"缩放": "Zoom",
+"水平位置": "Horizontale Position",
+"垂直位置": "Vertikale Position",
+"取消": "Abbrechen",
+"保存裁剪": "Zuschnitt speichern",
+"主题": "Themen",
+"分数": "Punkte",
+"最高分": "Rekord",
+"音效": "Soundeffekte",
+"重来": "Neu starten",
+"游戏区域": "Spielfeld",
+"使用左右方向键移动，空格或向下方向键投放。": "Mit Links/Rechts zielen. Mit Leertaste oder Pfeil nach unten abwerfen.",
+"游戏结束": "Spiel vorbei",
+"本局得分": "Deine Punkte",
+"再来一局": "Noch eine Runde",
+"语言": "Sprache",
+"已添加 {count} / {levels} 张照片。每个等级需要一张照片。": "{count} / {levels} Fotos hinzugefügt. Für jede Stufe ist ein Foto nötig.",
+"请输入 2 到 15 之间的整数等级数量。": "Gib eine ganze Zahl von 2 bis 15 für die Stufen ein.",
+"等级 {n}": "Stufe {n}",
+"裁剪": "Zuschnitt",
+"重新裁剪等级 {n}": "Stufe {n} neu zuschneiden",
+"将等级 {n} 前移": "Stufe {n} nach vorn",
+"将等级 {n} 后移": "Stufe {n} nach hinten",
+"删除": "Entfernen",
+"删除等级 {n}": "Stufe {n} entfernen",
+"{count} 个等级 · 预览": "{count} Stufen · Vorschau",
+"正在加载主题…": "Thema wird geladen…",
+"主题图片加载失败，请重试。": "Die Themenbilder konnten nicht geladen werden. Bitte erneut versuchen.",
+"最多允许 15 张照片。请减少选择或删除已有照片。": "Höchstens 15 Fotos. Wähle weniger aus oder entferne vorhandene Fotos.",
+"无法读取：{files}。请使用 PNG、JPEG 或 WebP。": "Nicht lesbar: {files}. Bitte PNG, JPEG oder WebP verwenden.",
+"迈乎": "Mywho",
+"姆巴佩": "Mbappé",
+"马克龙": "Macron",
+"该内容在你所在的地区不可用": "Dieser Inhalt ist in deiner Region nicht verfügbar",
+"合成不可说": "Suika the Politician"
+};
+for (const [key, text] of Object.entries(GERMAN)) if (TRANSLATIONS[key]) TRANSLATIONS[key].de = text;
+
 (() => {
-  const supportedLanguages = ["zh", "en", "fr"];
+  const supportedLanguages = ["zh", "de", "en", "fr"];
   const preferredLanguages = navigator.languages?.length
     ? navigator.languages
     : [navigator.language || "en"];
@@ -359,6 +482,9 @@ const TRANSLATIONS = {
   try {
     const saved = localStorage.getItem("merz_language");
     if (supportedLanguages.includes(saved)) language = saved;
+    // the language chosen on the Koscher游戏集合 hall wins (it is also what this page's own switch saves)
+    const site = window.KoscherI18n?.lang || localStorage.getItem("koscher-lang");
+    if (["zh", "de", "en"].includes(site)) language = site;
   } catch {}
   function t(key, values = {}) {
     const text = language === "zh" ? key : TRANSLATIONS[key]?.[language] || key;
@@ -387,6 +513,11 @@ const TRANSLATIONS = {
         language = el.value;
         try {
           localStorage.setItem("merz_language", language);
+          // zh/de/en is also the site language: reload so the site's translations follow
+          if (["zh", "de", "en"].includes(language) && language !== window.KoscherI18n?.lang) {
+            localStorage.setItem("koscher-lang", language);
+            location.reload();
+          }
         } catch {}
         apply();
         document.dispatchEvent(new Event("languagechange"));

@@ -30,6 +30,13 @@ mkdir -p _site/wheat-mountain-trail
 cp -a games/wheat-mountain-trail/. _site/wheat-mountain-trail/
 rm -f _site/wheat-mountain-trail/README.md
 
+mkdir -p _site/student-school-day
+cp games/student-school-day/{index.html,question-bank.js} _site/student-school-day/
+
+mkdir -p _site/super-mario-photo-hero
+cp games/super-mario-photo-hero/index.html _site/super-mario-photo-hero/
+cp -a games/super-mario-photo-hero/{css,js,sounds,sprites} _site/super-mario-photo-hero/
+
 # Interactive pieces
 mkdir -p _site/mothers-day-flower-garden _site/christmas-tree
 cp agent/mothers-day-flower-garden/{index.html,script.js,styles.css} _site/mothers-day-flower-garden/

@@ -38,7 +38,8 @@ const ownOrigin = u => u.startsWith(origin);
 async function visit(url, label, viewport = { width: 1280, height: 800 }) {
   const page = await browser.newPage({ viewport });
   const errs = [];
-  page.on('pageerror', e => errs.push(`script error: ${e.message}`));
+  // Browsers block audio before the first tap; that rejection is expected, not a bug.
+  page.on('pageerror', e => { if (!/play\(\) failed because the user didn't interact/.test(e.message)) errs.push(`script error: ${e.message}`); });
   page.on('requestfailed', r => { if (ownOrigin(r.url())) errs.push(`request failed: ${r.url().slice(origin.length)}`); });
   page.on('response', r => { if (ownOrigin(r.url()) && r.status() >= 400) errs.push(`HTTP ${r.status()}: ${r.url().slice(origin.length)}`); });
   const resp = await page.goto(url, { waitUntil: 'load', timeout: 30000 });

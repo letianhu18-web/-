@@ -1,0 +1,35 @@
+# Sentences the game builds from pieces at run time (scripts/i18n-build.mjs): 中文	Deutsch	English
+为{0}挑选今天的穿搭。	Das heutige Outfit für {0} aussuchen.	Pick today’s outfit for {0}.
+还差 {0} 饼干，营业收入可以慢慢攒。	Es fehlen noch {0} Kekse; die Einnahmen sammeln sich nach und nach an.	{0} cookies to go; your takings will add up bit by bit.
+还差 {0} 饼干	Noch {0} Kekse	{0} cookies to go
+{0} 饼干	{0} Kekse	{0} cookies
+{0}正在穿	{0} trägt es gerade	{0} is wearing it
+给{0}换上	{0} anziehen lassen	Dress {0} in it
+购买并给{0}换上	Kaufen und {0} anziehen lassen	Buy and dress {0} in it
+购买后给{0}换上，之后可随时改搭。	Nach dem Kauf trägt {0} es; du kannst es jederzeit ändern.	After buying, {0} wears it; you can change it any time.
+{0}试穿预览	Anprobe: {0}	Try-on preview: {0}
+认识{0}	{0} kennengelernt	Met {0}
+学会{0}	{0} gelernt	Learned {0}
+收到{0}	{0} erhalten	Received: {0}
+下次再试试{0}的口味	Nächstes Mal {0}s Geschmack noch einmal versuchen	Try {0}’s taste again next time
+经历{0}	Erlebt: {0}	Experienced: {0}
+已从本机备份找回 DAY {0} 的进度。	Fortschritt von TAG {0} aus der Sicherung auf diesem Gerät wiederhergestellt.	Progress from DAY {0} recovered from this device’s backup.
+DAY {0} 可升级	Ab TAG {0} ausbaubar	Upgradable on DAY {0}
+DAY {0} 开放升级	Ausbau ab TAG {0}	Upgrade opens on DAY {0}
+升级为{0}	Ausbauen zu {0}	Upgrade to {0}
+{0}的参考样子 · 不会自动加冰	So sieht {0} aus · Eis kommt nicht automatisch hinein	What {0} looks like · ice isn’t added automatically
+会碰到{0}，换个位置吧	Würde an {0} stoßen – such einen anderen Platz	Would bump into {0}; try another spot
+放在{0}	Platzieren: {0}	Place at {0}
+{0} 格式错误	{0}: falsches Format	{0}: wrong format
+心愿已实现 · {0}	Wunsch erfüllt · {0}	Wish come true · {0}
+{0} / {1} 套典藏服装	{0} / {1} Sammler-Outfits	{0} / {1} collector’s outfits
+{0} / {1} 套普通服装	{0} / {1} normale Outfits	{0} / {1} regular outfits
+{0}制作进度	Fortschritt: {0}	{0} progress
+糖：{0}	Zucker: {0}	Sugar: {0}
+新配方：{0}	Neues Rezept: {0}	New recipe: {0}
+新印章：{0}	Neuer Stempel: {0}	New stamp: {0}
+每份：{0}	Pro Portion: {0}	Per serving: {0}
+下一步：{0}	Nächster Schritt: {0}	Next step: {0}
+下一阶：{0}	Nächste Stufe: {0}	Next tier: {0}
+没有导入：{0}	Nicht importiert: {0}	Not imported: {0}
+导入未完成，原进度保留：{0}	Import nicht abgeschlossen, dein Fortschritt bleibt erhalten: {0}	Import not finished; your progress is kept: {0}

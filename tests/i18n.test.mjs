@@ -5,6 +5,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { loadI18n } from "./i18n-load.mjs";
 import { readTsv } from "../scripts/i18n-extract.mjs";
+import { extras } from "../scripts/i18n-build.mjs";
 
 const { Translator, pick } = loadI18n();
 
@@ -49,6 +50,14 @@ for (const dir of dirs) {
         const holes = (s) => (s.match(/\{\d+\}/g) || []).sort().join();
         assert.equal(holes(out), holes(text), `${lang} ${id}: placeholders differ`);
         if (out !== text) assert.ok(!/[㐀-鿿]/.test(out), `${lang} ${id}: still Chinese: ${out}`);
+      }
+    }
+    // sentences the game glues together from pieces at run time ("为" + name + "挑选今天的穿搭。")
+    for (const [zh, tr] of extras(dir)) {
+      for (const [lang, out] of Object.entries(tr)) {
+        assert.ok(out && !/[㐀-鿿]/.test(out), `extra.tsv ${lang}: ${zh}`);
+        const holes = (s) => (s.match(/\{\d+\}/g) || []).sort().join();
+        assert.equal(holes(out), holes(zh), `extra.tsv ${lang} ${zh}: placeholders differ`);
       }
     }
   });

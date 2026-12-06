@@ -15,6 +15,7 @@
   const LANGS = ["zh", "de", "en"];
   const KEY = "koscher-lang";
   const HAN = /[㐀-鿿豈-﫿]/;
+  const HAN_ALL = /[㐀-鿿豈-﫿]/g;
   const PUNCT = [["，", ", "], ["。", ". "], ["、", ", "], ["：", ": "], ["；", "; "], ["！", "! "], ["？", "? "],
     ["（", " ("], ["）", ") "], ["「", "“"], ["」", "”"], ["『", "“"], ["』", "”"], ["《", "“"], ["》", "”"],
     ["“", "“"], ["”", "”"], ["…", "…"], ["—", "—"], ["～", "~"], ["·", "·"], ["　", " "]];
@@ -46,6 +47,13 @@
           const order = [];
           const src = esc(key).replace(/\\\{(\d+)\\\}/g, (_, n) => { order.push(+n); return "([\\s\\S]*?)"; });
           patterns.push({ re: new RegExp("^" + src + "$"), order, out: out.trim(), len: key.length });
+          // A template's links or tags split it into several text nodes: "…會議。（" + <a> + "）". Its fixed
+          // head and tail become pieces when the translation keeps the same placeholder at that end.
+          const head = key.match(/^([^{]*)\{(\d+)\}/), headOut = out.trim().match(/^([^{]*)\{(\d+)\}/);
+          if (head && headOut && head[2] === headOut[2] && (head[1].match(HAN_ALL) || []).length >= 6) pieces.push([head[1].trim(), headOut[1].trim()]);
+          const tail = key.match(/\{(\d+)\}([^}]*)$/), tailOut = out.trim().match(/\{(\d+)\}([^}]*)$/);
+          if (tail && tailOut && tail[1] === tailOut[1] && (tail[2].match(HAN_ALL) || []).length >= 6) pieces.push([tail[2].trim(), tailOut[2].trim()]);
+          piecesSorted = false;
         } else {
           exact.set(key, out.trim());
           if (HAN.test(key)) { pieces.push([key, out]); piecesSorted = false; }
@@ -54,40 +62,52 @@
       patterns.sort((a, b) => b.len - a.len);
       cache.clear();
     }
+    // A template only counts when everything it captured could be translated too: "{0}中" must not swallow
+    // "08:08 · 被一張匿名檢舉打中", which the glued pieces translate whole. A partial result is the last resort.
     function core(s, depth) {
-      if (exact.has(s)) return exact.get(s);
+      if (exact.has(s)) return { out: exact.get(s), ok: true };
+      let partial = null;
       for (const p of patterns) {
         const m = p.re.exec(s);
         if (!m) continue;
         const parts = m.slice(1);
-        return p.out.replace(/\{(\d+)\}/g, (_, n) => {
+        const out = p.out.replace(/\{(\d+)\}/g, (_, n) => {
           const v = parts[p.order.indexOf(+n)] ?? "";
-          return HAN.test(v) && depth < 4 ? translate(v, depth + 1) : v;
+          return HAN.test(v) && depth < 4 ? translate(v, depth + 1, true) : v;
         });
+        if (!HAN.test(out)) return { out, ok: true };
+        partial = partial || out;
       }
-      return null;
+      return partial == null ? null : { out: partial, ok: false };
     }
-    function translate(text, depth = 0) {
+    function glued(s) {
+      // pieces glued together: replace known pieces, longest first
+      if (!piecesSorted) { pieces.sort((a, b) => b[0].length - a[0].length); piecesSorted = true; }
+      // \u0001…\u0002 mark a replaced piece, so neighbouring words get a space between them
+      let out = s;
+      for (const [zh, tr] of pieces) if (out.includes(zh)) out = out.split(zh).join("\u0001" + tr + "\u0002");
+      for (const [zh, tr] of PUNCT) out = out.split(zh).join(tr);
+      return out.replace(/\u0002\u0001/g, " ").replace(/\u0002(?=[\p{L}\p{N}])/gu, " ").replace(/([\p{L}\p{N}])\u0001/gu, "$1 ")
+        .replace(/[\u0001\u0002]/g, "").replace(/ {2,}/g, " ").replace(/ ([,.;:!?)])/g, "$1").trim();
+    }
+    function translate(text, depth = 0, quiet = false) {
       if (lang === "zh" || text == null) return text;
       const str = String(text);
       if (!HAN.test(str)) return str;
       if (cache.has(str)) return cache.get(str);
       const lead = str.match(/^\s*/)[0], tail = str.slice(lead.length).match(/\s*$/)[0];
       const s = norm(str);
-      let out = core(s, depth);
-      if (out == null) {
-        // pieces glued together: replace known pieces, longest first
-        if (!piecesSorted) { pieces.sort((a, b) => b[0].length - a[0].length); piecesSorted = true; }
-        // \u0001…\u0002 mark a replaced piece, so neighbouring words get a space between them
-        out = s;
-        for (const [zh, tr] of pieces) if (out.includes(zh)) out = out.split(zh).join("\u0001" + tr + "\u0002");
-        for (const [zh, tr] of PUNCT) out = out.split(zh).join(tr);
-        out = out.replace(/\u0002\u0001/g, " ").replace(/\u0002(?=[\p{L}\p{N}])/gu, " ").replace(/([\p{L}\p{N}])\u0001/gu, "$1 ")
-          .replace(/[\u0001\u0002]/g, "").replace(/ {2,}/g, " ").replace(/ ([,.;:!?)])/g, "$1").trim();
-        if (HAN.test(out)) missing.add(s);
+      const hit = core(s, depth);
+      let out = hit && hit.out;
+      if (!hit || !hit.ok) {
+        const g = glued(s);
+        if (!hit || !HAN.test(g)) out = g;
+        if (HAN.test(out) && !quiet) missing.add(s);
       }
       // "来源：" runs straight into the next element; its Latin colon needs the space the Chinese one had
       if (/[：，；]$/.test(s) && /[:;,]$/.test(out) && !tail) out += " ";
+      // The games' Chinese fonts draw curly quotes, apostrophes and "…" full width ("don ’ t"): use the plain ones
+      out = out.replace(/[‘’]/g, "'").replace(/[“”„]/g, '"').replace(/…/g, "...");
       const res = lead + out + tail;
       if (cache.size > 5000) cache.clear();
       cache.set(str, res);

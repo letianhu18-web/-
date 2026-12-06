@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>真理部办公室 3D</title>
+<meta name="description" content="真理部第四审查科：点出违禁字，盖章送进记忆洞。">
+<meta name="theme-color" content="#0e0f10">
+<!-- 字体异步加载：Google Fonts 打不开时不会卡住页面，自动退回本机中文字体 -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;900&family=Noto+Sans+SC:wght@500;800;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<div class="app" id="app">
+  <div class="hud">已审<b id="cnt">0/10</b><div style="margin-top:3px">忠诚度</div><div class="meter"><i id="loy"></i></div></div>
+  <div class="tick" aria-hidden="true"><div class="tick-in" id="tick"></div></div>
+  <div class="doc" id="doc">
+    <div class="redhead">真理部文件</div>
+    <div class="docno">真审〔2026〕<span id="no">0000</span>号</div>
+    <div class="rule"></div>
+    <div class="txt" id="txt"></div>
+    <div class="foot" id="foot"></div>
+    <div class="timer"><i id="bar"></i></div>
+  </div>
+  <div class="tip" id="tip">点出违禁字，再点印章；清白就按「放行」键</div>
+  <div class="over" id="start"><div class="card">
+    <div class="dept">真理部 · 第四审查科</div><h1>今天也要守护网络清朗</h1>
+    <p>文件会沿传送带送到你面前。点出藏在正经句子里的违禁字，再点印章，把它送进记忆洞；完全清白的，按「放行」键。</p>
+    <p>误杀正经字、放走违禁句，警报都会响，忠诚度归零请自行前往 101 室。</p>
+    <button class="btn" id="startBtn">上班打卡</button>
+    <div class="disc">本科室词表由大语言模型随机生成，如有雷同纯属巧合</div></div></div>
+  <div class="cine" id="cine" hidden><div class="cine-in" id="cineIn"></div></div>
+  <div class="over endv" id="end" hidden>
+    <div class="cert" id="cert">
+      <div class="c-head">真理部</div>
+      <div class="c-sub">审 查 员 鉴 定 书</div>
+      <div class="docno">真鉴〔2026〕<span id="cno">0000</span>号</div>
+      <div class="rule"></div>
+      <div class="c-label">鉴定结论</div>
+      <div class="c-title" id="rank"></div>
+      <div class="c-tag" id="ctag"></div>
+      <div class="c-stats" id="cstats"></div>
+      <div class="c-label">本轮最危险的一句</div>
+      <div class="c-best" id="best"></div>
+      <div class="c-vbox"><div class="c-verdict" id="cverdict"></div><div class="c-seal" id="cseal"></div></div>
+      <div class="c-inner" id="cinner"></div>
+      <div class="c-foot">第四审查科 · 第4号审查员 · 老大哥在看着你</div>
+      
+    </div>
+    <div class="sub" id="sub" hidden>
+      <input id="nick" maxlength="12" placeholder="署名（最多12字）" autocomplete="off">
+      <button class="btn2" id="subBtn">提交成绩上榜</button>
+      <div class="subm" id="subMsg"></div>
+    </div>
+    <div class="row"><button class="btn" id="again">再审一轮</button><button class="btn ghost" id="lbBtn" hidden>光荣榜</button><button class="btn ghost" id="shBtn">分享成绩</button><button class="btn ghost" id="imgBtn">保存鉴定书</button></div>
+  </div>
+  <div class="over" id="lb" hidden><div class="lbcard"><h2>光荣榜</h2><p class="lbsub">本机成绩 · 按答对数、忠诚度、用时排序</p><ol id="lbList"></ol><button class="btn" id="lbClose">关闭</button></div></div>
+</div>
+<script src="vendor/three.min.js"></script>
+<script src="data/questions.js"></script>
+<script src="data/endings.js"></script>
+<script src="data/config.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/game.js"></script>
+<script src="js/cinematic.js"></script>
+<script src="js/board.js"></script>
+<script src="js/track.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -14,6 +14,7 @@
 | 合成不可说 · 优化版 | 暂停、下一颗预览、单步撤销；手机触控及物理修复 | [suika-the-politician](./games/suika-the-politician/) |
 | 奶蛙奶茶铺 | 奶茶店经营游戏 | [naiwa-tea](./games/naiwa-tea/) |
 | 今天也要平安下班 | 校园选择游戏 | [safe-after-school](./games/safe-after-school/) |
+| 真理部办公室 3D | 3D 办公室里审查句子、找违禁词，有光荣榜（原站前端的归档副本） | [minitrue](./games/minitrue/) |
 | 今天也要平安放学 | 校园选择游戏，可选初三或高三学生（复制自独立仓库 student-school-day） | [student-school-day](./games/student-school-day/) |
 
 ## agent

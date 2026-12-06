@@ -1,3 +1,13 @@
+// 浏览器在玩家第一次点击/按键之前不允许播放声音；这种拒绝是正常的，不当成错误。
+(function() {
+  var play = HTMLMediaElement.prototype.play;
+  HTMLMediaElement.prototype.play = function() {
+    var p = play.apply(this, arguments);
+    if (p && p.catch) p.catch(function(e) { if (!e || e.name !== 'NotAllowedError') throw e; });
+    return p;
+  };
+})();
+
 var requestAnimFrame = (function(){
   var request = window.requestAnimationFrame       ||
     window.webkitRequestAnimationFrame ||

@@ -37,4 +37,8 @@ mkdir -p _site/super-mario-photo-hero
 cp games/super-mario-photo-hero/index.html _site/super-mario-photo-hero/
 cp -a games/super-mario-photo-hero/{css,js,sounds,sprites} _site/super-mario-photo-hero/
 
+mkdir -p _site/minitrue
+cp games/minitrue/{index.html,style.css} _site/minitrue/
+cp -a games/minitrue/{assets,data,js,vendor} _site/minitrue/
+
 touch _site/.nojekyll

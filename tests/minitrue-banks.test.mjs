@@ -25,3 +25,10 @@ for (const [lang, bank] of Object.entries(BANKS)) {
     }
   });
 }
+
+// every script of the game parses (a stray // once commented out the rest of a one-line function)
+test("minitrue scripts parse", () => {
+  for (const dir of ["games/minitrue/js", "games/minitrue/data"])
+    for (const f of fs.readdirSync(dir).filter((f) => f.endsWith(".js")))
+      assert.doesNotThrow(() => new vm.Script(fs.readFileSync(`${dir}/${f}`, "utf8"), { filename: f }), f);
+});

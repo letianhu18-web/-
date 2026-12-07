@@ -115,7 +115,7 @@ function openDoc(){if(typeof showCombo==='function')showCombo();cur=deck[idx];cu
  const f=$('foot');f.className='foot';f.textContent='点出违禁字，再点印章；清白就按放行键';$('doc').style.rotate=(Math.random()*2.4-1.2).toFixed(2)+'deg';
  dimT=1;$('doc').classList.add('show');$('bar').style.transform='scaleX(1)';tone(500,.05,'triangle',.08);
  if(BY_EL){const a=maskBy(cur.author);BY_EL.textContent=a?'供稿：'+a+' 同志':''}
- state='review';const fast=(typeof RN!=='undefined'&&RN>=2);dur=fast?(idx<2?10000:Math.max(4500,9000-(idx-1)*700)):(idx<2?13000:Math.max(7000,11000-(idx-1)*500));if(LANG!=='zh')dur*=2;/* 德语、英语版：每份文件的审查时间是中文版的两倍 */t0=performance.now()}
+ state='review';const fast=(typeof RN!=='undefined'&&RN>=2);dur=fast?(idx<2?10000:Math.max(4500,9000-(idx-1)*700)):(idx<2?13000:Math.max(7000,11000-(idx-1)*500));if(LANG!=='zh')dur=Math.round(dur*18/13);/* 德语、英语版：第一份文件 18 秒（中文 13 秒），后面按同样比例逐份变快 */t0=performance.now()}
 // ---------- 供稿人：显示在文件编号旁；署名里的脏字按「真理过滤」变成口
 const BY_BAD=['操','逼','屄','屌','肏','你妈','你媽','他妈','他媽','妈的','媽的','鸡巴','雞巴','几把','幾把','傻逼','fuck','shit','dick','cunt','bitch'];
 let BY_WORDS=null;

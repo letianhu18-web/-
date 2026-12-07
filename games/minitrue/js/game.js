@@ -128,7 +128,16 @@ const BY_EL=(()=>{const d=document.querySelector('#doc .docno');if(!d)return nul
 function closeDoc(){$('doc').classList.remove('show');dimT=0}
 function say(msg,cls){const f=$('foot');f.className='foot '+cls;f.innerHTML='<b></b>';f.firstChild.textContent=msg}
 function loseLoy(){loy=Math.max(0,loy-25);const m=$('loy');m.style.width=loy+'%';m.style.background=loy>50?'#2fae5a':loy>25?'#e0a020':'#d4202a';alarm();const d=$('doc');d.classList.remove('shake');void d.offsetWidth;d.classList.add('shake');navigator.vibrate&&navigator.vibrate([90,60,90])}
-$('txt').addEventListener('click',e=>{const c=e.target.closest('.c');if(!c||state!=='review')return;const i=+c.dataset.i;sel.has(i)?sel.delete(i):sel.add(i);c.classList.toggle('sel');tone(320,.05,'square',.06,200)});
+$('txt').addEventListener('click',e=>{if(LANG!=='zh')return;const c=e.target.closest('.c');if(!c||state!=='review')return;const i=+c.dataset.i;sel.has(i)?sel.delete(i):sel.add(i);c.classList.toggle('sel');tone(320,.05,'square',.06,200)});
+// 德语、英语版：按住拖过一串字母就一起标记（从已标记的字开始拖则一起取消）；单击照旧。拖得快跳过的字母也补上
+if(LANG!=='zh'){const T=$('txt');T.style.touchAction='none';T.style.userSelect='none';T.style.webkitUserSelect='none';
+ let drag=null;
+ const at=e=>{const el=document.elementFromPoint(e.clientX,e.clientY);return el&&el.closest?el.closest('#txt .c'):null};
+ const set=i=>{if(drag.on)sel.add(i);else sel.delete(i);const c=T.querySelector('.c[data-i="'+i+'"]');if(c)c.classList.toggle('sel',drag.on)};
+ const reach=c=>{const i=+c.dataset.i;if(i===drag.last)return;const a=Math.min(i,drag.last),b=Math.max(i,drag.last);for(let k=a;k<=b;k++)set(k);drag.last=i;tone(320,.04,'square',.04,200)};
+ T.addEventListener('pointerdown',e=>{const c=at(e);if(!c||state!=='review')return;e.preventDefault();const i=+c.dataset.i;drag={on:!sel.has(i),last:i};set(i);tone(320,.05,'square',.06,200);try{T.setPointerCapture(e.pointerId)}catch(_){}});
+ T.addEventListener('pointermove',e=>{if(!drag)return;if(state!=='review'){drag=null;return}const c=at(e);if(c)reach(c)});
+ const end=()=>{drag=null};T.addEventListener('pointerup',end);T.addEventListener('pointercancel',end)}
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 async function judgeShow(good){if(good)await wait(550);else{loseLoy();await wait(1200)}}
 let holdUntil=0;

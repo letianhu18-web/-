@@ -33,3 +33,15 @@ DAY {0} 开放升级	Ausbau ab TAG {0}	Upgrade opens on DAY {0}
 下一阶：{0}	Nächste Stufe: {0}	Next tier: {0}
 没有导入：{0}	Nicht importiert: {0}	Not imported: {0}
 导入未完成，原进度保留：{0}	Import nicht abgeschlossen, dein Fortschritt bleibt erhalten: {0}	Import not finished; your progress is kept: {0}
+亲手交付 {0} 杯奶茶 · {1}/{2}	{0} Milchtees selbst überreichen · {1}/{2}	Hand over {0} milk teas yourself · {1}/{2}
+亲手交付 {0} 杯奶茶 · {1}/{2} ✓	{0} Milchtees selbst überreichen · {1}/{2} ✓	Hand over {0} milk teas yourself · {1}/{2} ✓
+做出 {0} 杯四星以上奶茶 · {1}/{2}	{0} Milchtees mit mindestens vier Sternen machen · {1}/{2}	Make {0} milk teas of four stars or more · {1}/{2}
+做出 {0} 杯四星以上奶茶 · {1}/{2} ✓	{0} Milchtees mit mindestens vier Sternen machen · {1}/{2} ✓	Make {0} milk teas of four stars or more · {1}/{2} ✓
+做出 {0} 杯五星奶茶 · {1}/{2}	{0} Fünf-Sterne-Milchtees machen · {1}/{2}	Make {0} five-star milk teas · {1}/{2}
+做出 {0} 杯五星奶茶 · {1}/{2} ✓	{0} Fünf-Sterne-Milchtees machen · {1}/{2} ✓	Make {0} five-star milk teas · {1}/{2} ✓
+达到 {0} 连完美 · {1}/{2}	{0} perfekt in Folge erreichen · {1}/{2}	Reach {0} perfect in a row · {1}/{2}
+达到 {0} 连完美 · {1}/{2} ✓	{0} perfekt in Folge erreichen · {1}/{2} ✓	Reach {0} perfect in a row · {1}/{2} ✓
+接待 {0} 名小朋友 · {1}/{2}	{0} Kinder bedienen · {1}/{2}	Serve {0} kids · {1}/{2}
+接待 {0} 名小朋友 · {1}/{2} ✓	{0} Kinder bedienen · {1}/{2} ✓	Serve {0} kids · {1}/{2} ✓
+今日营业收入达到 {0} 🍪 · {1}/{2}	Tageseinnahmen erreichen {0} 🍪 · {1}/{2}	Takings today reach {0} 🍪 · {1}/{2}
+今日营业收入达到 {0} 🍪 · {1}/{2} ✓	Tageseinnahmen erreichen {0} 🍪 · {1}/{2} ✓	Takings today reach {0} 🍪 · {1}/{2} ✓

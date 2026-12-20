@@ -13,7 +13,7 @@ cp portal/index.html _site/index.html
 mkdir -p _site/covers
 cp portal/covers/*.webp _site/covers/
 mkdir -p _site/_shared
-cp portal/shared/*.js portal/shared/*.css portal/shared/banner.webp _site/_shared/
+cp portal/shared/*.js portal/shared/*.css portal/shared/*.webp _site/_shared/
 
 # Games
 mkdir -p _site/naiwa-tea

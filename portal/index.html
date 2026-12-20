@@ -2,6 +2,18 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
+<script>
+// The background follows the visitor's own clock: morning, afternoon, evening, night.
+(function () {
+  function phase() {
+    var d = new Date(), m = d.getHours() * 60 + d.getMinutes();
+    return m >= 300 && m < 660 ? "morning" : m >= 660 && m < 1020 ? "afternoon" : m >= 1020 && m < 1170 ? "evening" : "night";
+  }
+  function apply() { document.documentElement.dataset.time = phase(); }
+  apply();
+  setInterval(apply, 5 * 60 * 1000);
+})();
+</script>
 <script src="/_shared/i18n.js"></script>
 <script src="/_shared/hall-i18n.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -13,13 +25,15 @@
     --ink:#1d1a2e; --paper:#fffaf0; --paper-2:#fff1c9; --sky:#8fd3ff; --sky-2:#d4efff;
     --text:#1d1a2e; --muted:#55506b; --accent:#ffd23f; --accent-2:#ff5c8a; --mint:#5ee0b8; --violet:#9b8cff;
     --radius:16px; --line:3px; --pop:6px;
+    /* text panels are frosted glass, so the painted sky shows through */
+    --glass:rgba(255,250,240,.66); --glass-blur:blur(12px) saturate(1.25);
   }
   *{box-sizing:border-box}
   html,body{margin:0}
   body{
     min-height:100vh; color:var(--text);
     font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
-    background:#3b2f7a;
+    background:var(--sky-base);
     padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
   }
   /* The whole page sits on one painted magic-hour sky (anime-film background style), fixed behind the
@@ -28,8 +42,13 @@
     content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
     background:
       linear-gradient(180deg, #1b16400d 0, #1b16400d 55%, #1b164073 100%),
-      url("/_shared/banner.webp") 68% 40%/cover no-repeat, #3b2f7a;
+      var(--sky-img) 68% 40%/cover no-repeat, var(--sky-base);
+    transition:background-image .8s ease;
   }
+  html{--sky-img:url("/_shared/sky-evening.webp"); --sky-base:#3b2f7a}
+  html[data-time="morning"]{--sky-img:url("/_shared/sky-morning.webp"); --sky-base:#9cc9e8}
+  html[data-time="afternoon"]{--sky-img:url("/_shared/sky-afternoon.webp"); --sky-base:#3f8ee0}
+  html[data-time="night"]{--sky-img:url("/_shared/sky-night.webp"); --sky-base:#1c1848}
   a{color:inherit}
   .wrap{max-width:1160px; margin:0 auto; padding:28px 20px 64px}
 
@@ -45,7 +64,7 @@
   h1 span{color:var(--accent)}
   .sub{
     display:inline-block; margin:12px 0 0; padding:5px 12px; font-size:15px; font-weight:700;
-    background:var(--paper); border:2px solid var(--ink); border-radius:10px; box-shadow:3px 3px 0 var(--ink);
+    background:var(--glass); -webkit-backdrop-filter:var(--glass-blur); backdrop-filter:var(--glass-blur); border:2px solid var(--ink); border-radius:10px; box-shadow:3px 3px 0 var(--ink);
   }
 
   .section{
@@ -57,7 +76,8 @@
   .grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:24px}
   .card{
     position:relative; display:flex; flex-direction:column; text-decoration:none;
-    background:var(--paper); border:var(--line) solid var(--ink); border-radius:var(--radius); overflow:hidden;
+    background:var(--glass); -webkit-backdrop-filter:var(--glass-blur); backdrop-filter:var(--glass-blur);
+    border:var(--line) solid var(--ink); border-radius:var(--radius); overflow:hidden;
     box-shadow:var(--pop) var(--pop) 0 var(--ink);
     transition:transform .12s steps(3), box-shadow .12s steps(3);
   }
@@ -84,7 +104,7 @@
   .langs{display:flex; gap:6px; align-self:flex-start}
   .langs button{
     font:inherit; font-size:13px; font-weight:700; padding:5px 12px; border-radius:999px; cursor:pointer;
-    background:var(--paper); color:var(--ink); border:2px solid var(--ink); box-shadow:2px 2px 0 var(--ink);
+    background:var(--glass); -webkit-backdrop-filter:var(--glass-blur); backdrop-filter:var(--glass-blur); color:var(--ink); border:2px solid var(--ink); box-shadow:2px 2px 0 var(--ink);
   }
   .langs button[aria-pressed="true"]{background:var(--accent); font-weight:900}
   .langs button:focus-visible{outline:3px solid var(--accent-2); outline-offset:2px}
@@ -92,7 +112,7 @@
   footer a{color:#c2185b; font-weight:700}
   footer details{
     max-width:760px; margin:14px auto; text-align:left; color:var(--text);
-    background:var(--paper); border:var(--line) solid var(--ink); border-radius:12px; padding:10px 16px; box-shadow:4px 4px 0 var(--ink);
+    background:var(--glass); -webkit-backdrop-filter:var(--glass-blur); backdrop-filter:var(--glass-blur); border:var(--line) solid var(--ink); border-radius:12px; padding:10px 16px; box-shadow:4px 4px 0 var(--ink);
   }
   footer summary{cursor:pointer; font-weight:900}
   footer p, footer li{line-height:1.7}
@@ -111,7 +131,7 @@
   }
   /* Until the region check and the disclaimer are done, the games are locked. */
   body:not(.ready) .grid{opacity:.5; pointer-events:none; filter:grayscale(.4)}
-  .status{display:table; margin:0 0 16px; color:var(--ink); font-size:13px; font-weight:700; background:var(--paper); border:2px solid var(--ink); border-radius:8px; padding:2px 10px}
+  .status{display:table; margin:0 0 16px; color:var(--ink); font-size:13px; font-weight:700; background:var(--glass); -webkit-backdrop-filter:var(--glass-blur); backdrop-filter:var(--glass-blur); border:2px solid var(--ink); border-radius:8px; padding:2px 10px}
   body.ready .status{display:none}
   @media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover,.card:active{transform:none}}
 </style>

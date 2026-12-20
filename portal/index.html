@@ -108,6 +108,7 @@
         <li>真理部办公室 3D：<a href="https://minitrue-topaz.vercel.app/">原网站</a>前端的归档副本（去掉了打赏和投稿入口）；使用 three.js（MIT）和 html2canvas（MIT）。</li>
         <li>超级马里奥 · 真人主角版：改编自 <a href="https://github.com/reruns/mario">reruns/mario</a>（MIT）；原版图像和音效归任天堂及相应权利人所有。</li>
         <li>今天也要平安放学：案例改编依据和出处在游戏结束页中逐条列出。</li>
+        <li>十里山路、奶蛙奶茶铺、平安下班、平安放学、真人主角版和真理部的封面图由 AI（OpenAI Codex 图像生成）绘制。</li>
       </ul>
     </details>
   </footer>
@@ -132,37 +133,37 @@ const ITEMS = [
   {
     title: "十里山路 · 扛麦挑战",
     desc: "扛着麦子走山路，包子和石头每局随机生成，还有排行榜。",
-    href: "./wheat-mountain-trail/", emoji: "🌾", bg: "linear-gradient(135deg,#f6d365,#c46b2f)",
+    href: "./wheat-mountain-trail/", img: "./covers/wheat-mountain-trail.webp", emoji: "🌾", bg: "linear-gradient(135deg,#f6d365,#c46b2f)",
     type: "game", tags: ["闯关", "排行榜"]
   },
   {
     title: "奶蛙奶茶铺",
     desc: "经营自己的奶茶店：做奶茶、换装、逛小镇，存档保存在浏览器里。",
-    href: "./naiwa-tea/", img: "./naiwa-tea/assets/icon.png", imgFit: "contain", bg: "linear-gradient(135deg,#ffe4ec,#c7f0dc)",
+    href: "./naiwa-tea/", img: "./covers/naiwa-tea.webp", bg: "linear-gradient(135deg,#ffe4ec,#c7f0dc)",
     type: "game", tags: ["经营", "3D"]
   },
   {
     title: "今天也要平安下班",
     desc: "校园选择游戏，每个选项都会改变精力和压力。",
-    href: "./safe-after-school/", emoji: "🏫", bg: "linear-gradient(135deg,#84fab0,#3b8d99)",
+    href: "./safe-after-school/", img: "./covers/safe-after-school.webp", emoji: "🏫", bg: "linear-gradient(135deg,#84fab0,#3b8d99)",
     type: "game", tags: ["选择", "剧情"]
   },
   {
     title: "今天也要平安放学",
     desc: "可选初三或高三学生，在校园里移动、做选择，走出校门即过关。",
-    href: "./student-school-day/", emoji: "🎒", bg: "linear-gradient(135deg,#a1c4fd,#5b6ee1)",
+    href: "./student-school-day/", img: "./covers/student-school-day.webp", emoji: "🎒", bg: "linear-gradient(135deg,#a1c4fd,#5b6ee1)",
     type: "game", tags: ["选择", "剧情"]
   },
   {
     title: "超级马里奥 · 真人主角版",
     desc: "4 个关卡的平台跳跃游戏，支持手机触屏和键盘。",
-    href: "./super-mario-photo-hero/", emoji: "🍄", bg: "linear-gradient(135deg,#ff6a5c,#8a1c1c)",
+    href: "./super-mario-photo-hero/", img: "./covers/super-mario-photo-hero.webp", emoji: "🍄", bg: "linear-gradient(135deg,#ff6a5c,#8a1c1c)",
     type: "game", tags: ["平台跳跃"]
   },
   {
     title: "真理部办公室 3D",
     desc: "在 3D 办公室里审查句子、找出违禁词，答完领取鉴定书，还能上光荣榜。",
-    href: "./minitrue/", emoji: "👁️", bg: "linear-gradient(135deg,#c8161d,#2a0507)",
+    href: "./minitrue/", img: "./covers/minitrue.webp", emoji: "👁️", bg: "linear-gradient(135deg,#c8161d,#2a0507)",
     type: "game", tags: ["答题", "3D", "排行榜"]
   }
 ];

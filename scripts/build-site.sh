@@ -10,6 +10,8 @@ mkdir -p _site
 
 # Hall homepage, and the region check and notices it shares with every game page
 cp portal/index.html _site/index.html
+mkdir -p _site/covers
+cp portal/covers/*.webp _site/covers/
 mkdir -p _site/_shared
 cp portal/shared/*.js portal/shared/*.css _site/_shared/
 

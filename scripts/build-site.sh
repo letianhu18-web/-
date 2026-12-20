@@ -68,4 +68,12 @@ for page in _site/*/index.html; do
   perl -0pi -e "s{(<head\\b[^>]*>)}{\$1\n<script src=\"/_shared/i18n.js\"></script>$dict}i" "$page"
 done
 
+# Cloud saves: every game page loads the sync script first in <head>, before the game reads or writes its
+# saves (portal/shared/cloud-save.js; server in api/cloud.js).
+for page in _site/*/index.html; do
+  case "$page" in _site/_shared/*) continue ;; esac
+  grep -q '/_shared/cloud-save.js' "$page" && continue
+  perl -0pi -e 's{(<head\b[^>]*>)}{$1\n<script src="/_shared/cloud-save.js"></script>}i' "$page"
+done
+
 touch _site/.nojekyll

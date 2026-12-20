@@ -19,20 +19,23 @@
   body{
     min-height:100vh; color:var(--text);
     font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
-    background:
-      radial-gradient(circle at 1px 1px, #1d1a2e14 1.2px, transparent 1.6px) 0 0/14px 14px,
-      linear-gradient(180deg, var(--sky) 0, var(--sky-2) 520px, #fff6df 520px);
+    background:#3b2f7a;
     padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  }
+  /* The whole page sits on one painted magic-hour sky (anime-film background style), fixed behind the
+     content; a pseudo-element because background-attachment:fixed is unreliable on phones. */
+  body::before{
+    content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
+    background:
+      linear-gradient(180deg, #1b16400d 0, #1b16400d 55%, #1b164073 100%),
+      url("/_shared/banner.webp") 68% 40%/cover no-repeat, #3b2f7a;
   }
   a{color:inherit}
   .wrap{max-width:1160px; margin:0 auto; padding:28px 20px 64px}
 
   header{
     position:relative; display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:20px;
-    min-height:clamp(190px,26vw,290px); margin-bottom:34px; padding:clamp(18px,3vw,30px);
-    border:var(--line) solid var(--ink); border-radius:calc(var(--radius) + 4px); overflow:hidden;
-    background:#2f7de1 url("/_shared/banner.webp") 70% 100%/cover no-repeat;
-    box-shadow:var(--pop) var(--pop) 0 var(--ink);
+    min-height:clamp(200px,30vw,340px); margin-bottom:34px; padding:clamp(18px,3vw,30px) 0;
   }
   h1{
     margin:0; font-size:clamp(32px,6vw,60px); letter-spacing:.02em; line-height:1.05; font-weight:900;
@@ -143,7 +146,7 @@
         <li>真理部办公室 3D：<a href="https://minitrue-topaz.vercel.app/">原网站</a>前端的归档副本（去掉了打赏和投稿入口）；使用 three.js（MIT）和 html2canvas（MIT）。</li>
         <li>超级马里奥 · 真人主角版：改编自 <a href="https://github.com/reruns/mario">reruns/mario</a>（MIT）；原版图像和音效归任天堂及相应权利人所有。</li>
         <li>今天也要平安放学：案例改编依据和出处在游戏结束页中逐条列出。</li>
-        <li>十里山路、奶蛙奶茶铺、平安下班、平安放学、真人主角版和真理部的封面图，以及首页顶部的横幅，由 AI（OpenAI Codex 图像生成）绘制。</li>
+        <li>十里山路、奶蛙奶茶铺、平安下班、平安放学、真人主角版和真理部的封面图，以及首页的背景图，由 AI（OpenAI Codex 图像生成）绘制。</li>
       </ul>
     </details>
   </footer>

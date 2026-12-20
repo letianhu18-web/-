@@ -26,7 +26,8 @@
     --text:#1d1a2e; --muted:#55506b; --accent:#ffd23f; --accent-2:#ff5c8a; --mint:#5ee0b8; --violet:#9b8cff;
     --radius:16px; --line:3px; --pop:6px;
     /* text panels are frosted glass, so the painted sky shows through */
-    --glass:rgba(255,250,240,.66); --glass-blur:blur(12px) saturate(1.25);
+    --glass:rgba(255,250,240,.38); --glass-blur:blur(1.5px) saturate(1.15);
+    --halo:0 0 2px #fffaf0, 0 0 6px #fffaf0cc, 0 0 10px #fffaf099;
   }
   *{box-sizing:border-box}
   html,body{margin:0}
@@ -89,8 +90,9 @@
   .badge.new{background:var(--accent); color:var(--ink); box-shadow:2px 2px 0 var(--ink)}
   .ext{position:absolute; top:10px; right:10px; font-size:12px; font-weight:700; padding:3px 10px; border-radius:999px; background:var(--paper); border:2px solid var(--ink)}
   .body{padding:14px 16px 18px; display:flex; flex-direction:column; gap:9px; flex:1}
+  .body{text-shadow:var(--halo)}
   .title{font-size:18px; font-weight:900; margin:0; overflow-wrap:break-word; hyphens:auto}
-  .desc{margin:0; color:var(--muted); font-size:14px; line-height:1.6; flex:1}
+  .desc{margin:0; color:#2e2a42; font-weight:600; font-size:14px; line-height:1.6; flex:1}
   .tags{display:flex; flex-wrap:wrap; gap:6px}
   .tag{font-size:12px; font-weight:700; color:var(--ink); background:var(--sky-2); border:2px solid var(--ink); border-radius:999px; padding:1px 9px}
   .tag:nth-child(2){background:#ffe0ea}
@@ -110,7 +112,7 @@
   .langs button:focus-visible{outline:3px solid var(--accent-2); outline-offset:2px}
   footer{margin-top:48px; color:var(--muted); font-size:13px; text-align:center}
   footer a{color:#c2185b; font-weight:700}
-  footer details{
+  footer details{text-shadow:var(--halo); 
     max-width:760px; margin:14px auto; text-align:left; color:var(--text);
     background:var(--glass); -webkit-backdrop-filter:var(--glass-blur); backdrop-filter:var(--glass-blur); border:var(--line) solid var(--ink); border-radius:12px; padding:10px 16px; box-shadow:4px 4px 0 var(--ink);
   }

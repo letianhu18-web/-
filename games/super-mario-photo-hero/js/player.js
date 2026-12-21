@@ -22,12 +22,24 @@
 
 		Mario.Entity.call(this, {
 			pos: pos,
-			sprite: new Mario.Sprite('sprites/player.png', [80,0],[16,32],0),
+			sprite: new Mario.Sprite('sprites/player.png', [80,32],[16,16],0),
 			hitbox: [0,0,16,16]
 		});
-		this.sprite.renderSize = [24,48];
-		this.sprite.renderOffset = [-4,-32];
-		this.sprite.faceOverlay = { img: 'sprites/face-head.png', x: 0, y: 0, width: 24, height: 26 };
+		this.sprite.faceOverlay = FACE;
+	};
+
+	// 真人头像贴在每一帧马里奥的头上，跟着站、跑、跳、蹲、爬旗杆、变身和倒下一起动。
+	// heads：按帧高（16 小马里奥、32 大马里奥）和帧在 player.png 里的横坐标，记下这一帧的 [头部中线, 帽顶]（朝右，精灵像素），
+	// 从图里量出来。原来的帽子、头发和鼻子那几行不画，照片边上就不会露出帽檐和头发；
+	// 举手、刹车伸手和倒下举起双手的帧另记 [中线, 帽顶, 不画的左边界, 右边界, 行数]，手留着。
+	var FACE = {
+		img: 'sprites/face-head.png',
+		heads: {
+			16: {80:[8,0],96:[9,1],112:[8,0],128:[8,0],144:[8.5,0,4,16],160:[9,1,0,13],176:[8,0,4,12],192:[7,0],208:[7,1],224:[8,1],240:[8,1],256:[8,1],272:[8,1],288:[8,1]},
+			32: {80:[8.5,0],96:[9.5,2],112:[8.5,1],128:[8.5,0],144:[9.5,0,4,16],160:[8.5,2,0,12],176:[9.5,10,0,16,9],192:[8.5,2],208:[8.5,2],224:[9.5,2],240:[9.5,2,0,16,11],256:[9.5,2,0,16,11],272:[9.5,2,0,16,11],288:[9.5,2,0,16,11],304:[9.5,2,0,16,11],320:[8.5,8],336:[9.5,1],352:[9.5,1],368:[9.5,1],384:[9.5,1],400:[9.5,1]}
+		},
+		// 每种帧高：不画的头部行数，以及头像的宽、高和比帽顶高出多少。
+		fit: {16: {head: 7, w: 11, h: 12, up: 3}, 32: {head: 12, w: 14, h: 15, up: 2}}
 	};
 
 	Mario.Util.inherits(Player, Mario.Entity);
@@ -138,7 +150,25 @@
   Player.prototype.setAnimation = function() {
 		if (this.dying) return;
 
-		if (this.starTime) this.starTime -= 1;
+		if (this.starTime) {
+			var index;
+			if (this.starTime > 60)
+				index = Math.floor(this.starTime / 2) % 3;
+			else index = Math.floor(this.starTime / 8) % 3;
+
+			this.sprite.pos[1] = level.invincibility[index];
+			if (this.power == 0) {
+				this.sprite.pos[1] += 32;
+			}
+			this.starTime -= 1;
+			if (this.starTime == 0) {
+				switch(this.power) {
+					case 0: this.sprite.pos[1] = 32; break;
+					case 1: this.sprite.pos[1] = 0; break;
+					case 2: this.sprite.pos[1] = 96; break;
+				}
+			}
+		}
 		//okay cool, now set the sprite
 		if (this.crouching) {
 			this.sprite.pos[0] = 176;
@@ -189,6 +219,8 @@
 		if (this.powering.length !== 0) {
 			var next = this.powering.shift();
 			if (next == 5) return;
+			this.sprite.pos = this.powerSprites[next].slice();
+			this.sprite.size = this.powerSizes[next].slice();
 			this.pos[1] += this.shift[next];
 			if (this.powering.length === 0) {
 				delete level.items[this.touchedItem];
@@ -333,7 +365,7 @@
 			this.powerSprites = [[curx, 96], [curx, level.invincibility[0]],
 				[curx, level.invincibility[1]], [curx, level.invincibility[2]],
 				[curx, 96]];
-			this.powerSizes[[16,32],[16,32],[16,32],[16,32],[16,32]];
+			this.powerSizes = [[16,32],[16,32],[16,32],[16,32],[16,32]];
 			this.shift = [0,0,0,0,0];
 			this.power = 2;
 		} else {
@@ -370,7 +402,8 @@
 		this.noJump();
 
 		this.acc[0] = 0;
-		this.sprite.pos = [176, 0];
+		this.sprite.pos = [176, 32];
+		this.sprite.size = [16, 16];
 		this.sprite.speed = 0;
 		this.power = 0;
 		this.waiting = 0.5;

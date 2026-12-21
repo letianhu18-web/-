@@ -57,13 +57,25 @@
       ctx.translate(drawSize[0], 0);
       ctx.scale(-1, 1);
     }
-    ctx.drawImage(resources.get(this.img), x + (1/3), y + (1/3), this.size[0] - (2/3), this.size[1] - (2/3), 0, 0, drawSize[0], drawSize[1]);
-    if (this.faceOverlay) {
-      var face = this.faceOverlay;
-      var faceImage = resources.get(face.img);
-      if (faceImage && faceImage.width > 0 && faceImage.height > 0) {
-        ctx.drawImage(faceImage, 0, 0, faceImage.width, faceImage.height, face.x, face.y, face.width, face.height);
-      }
+    var face = this.faceOverlay;
+    var head = face && face.heads[this.size[1]] && face.heads[this.size[1]][x];
+    var faceImage = head && resources.get(face.img);
+    if (faceImage && faceImage.width > 0 && faceImage.height > 0) {
+      var fit = face.fit[this.size[1]];
+      var left = head.length > 2 ? head[2] : 0, right = head.length > 3 ? head[3] : this.size[0];
+      // the body without the head rows the photo replaces
+      ctx.save();
+      ctx.beginPath();
+      ctx.rect(0, 0, drawSize[0], drawSize[1]);
+      ctx.rect(left, head[1], right - left, head[4] || fit.head);
+      ctx.clip('evenodd');
+      ctx.drawImage(resources.get(this.img), x + (1/3), y + (1/3), this.size[0] - (2/3), this.size[1] - (2/3), 0, 0, drawSize[0], drawSize[1]);
+      ctx.restore();
+      // the photo, centred on the head
+      ctx.imageSmoothingQuality = 'high';
+      ctx.drawImage(faceImage, 0, 0, faceImage.width, faceImage.height, head[0] - fit.w / 2, head[1] - fit.up, fit.w, fit.h);
+    } else {
+      ctx.drawImage(resources.get(this.img), x + (1/3), y + (1/3), this.size[0] - (2/3), this.size[1] - (2/3), 0, 0, drawSize[0], drawSize[1]);
     }
     ctx.restore();
   }

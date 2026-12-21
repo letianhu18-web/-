@@ -547,7 +547,7 @@ function atDest(){
   const r=roomById(S.dest);return Math.hypot(P.x-(r.dx+.5),P.y-(r.dy+.5))<1.05;
 }
 function startPhase(i){
-  S.ph=i;const ph=PHASES[i];AU.bell();AU.setTempo(i>=7?152:i>=5?140:132);S.t=ph.t;S.phT=0;S.arrived=false;S.late=false;S.left=ph.k||0;S.papers=[];
+  S.ph=i;const ph=PHASES[i];AU.bell();AU.setTempo(i>=7?152:i>=5?140:132);S.t=ph.t;S.phT=0;S.arrived=false;S.late=false;S.left=ph.k||0;S.papers=[];S.doorCool={};
   S.dest=ph.free?null:(ph.dest==='pick'?pick(['cls8','sci','cls7']):ph.dest);
   if(ph.n==='下課')spawnParent(1);
   if(ph.n==='放學')spawnParent(2);

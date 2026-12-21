@@ -336,7 +336,7 @@ input:focus-visible {
   flex-wrap: wrap;
 }
 .game-toolbar .language-control {
-  flex-basis: 100%;
+  flex-basis: auto;
 }
 .game-toolbar .score {
   min-width: 40px;

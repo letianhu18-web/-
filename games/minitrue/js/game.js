@@ -141,6 +141,9 @@ if(LANG!=='zh'){const T=$('txt');T.style.touchAction='none';T.style.userSelect='
   drag={from:i,to:i,on:!sel.has(i),base:new Set(sel)};span(i);tone(320,.05,'square',.06,200);try{T.setPointerCapture(e.pointerId)}catch(_){}});
  T.addEventListener('pointermove',e=>{if(!drag)return;if(state!=='review'){drag=null;return}const c=at(e);if(!c)return;const j=+c.dataset.i;if(j!==drag.to){span(j);tone(320,.04,'square',.04,200)}});
  const end=()=>{drag=null};T.addEventListener('pointerup',end);T.addEventListener('pointercancel',end)}
+// 切到别的标签页或接电话时，审查倒计时暂停，回来接着算
+let awayAt=0;
+document.addEventListener('visibilitychange',()=>{if(document.hidden)awayAt=performance.now();else if(awayAt){if(state==='review')t0+=performance.now()-awayAt;awayAt=0}});
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 async function judgeShow(good){if(good)await wait(550);else{loseLoy();await wait(1200)}}
 let holdUntil=0;

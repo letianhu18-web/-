@@ -137,6 +137,7 @@ h1,h2,h3{text-wrap:balance;margin:0}
 .realbox p{margin:8px 0 0;font-size:15.5px;line-height:1.75}
 .realtag{display:inline-block;font-family:var(--f-display);font-weight:900;color:#ff4b3e;border:2px solid #ff4b3e;padding:0 8px;letter-spacing:.15em;transform:rotate(-3deg)}
 .realbox .res{opacity:.85}
+.fiction-note{margin-top:22px}
 .src{font-size:13px;opacity:.7}
 .over a{color:inherit}
 .hurt{font-family:var(--f-display);font-weight:900;font-size:19px;margin:0}
@@ -996,7 +997,9 @@ const PHASES=[
  {n:'出校门',t:1020,end:1050,dest:'exit',k:0,tag:'Z',lim:50}
 ];
 // 高三更难：起始压力更高，每次选择消耗的精力和增加的压力乘以 cost（回复和减压不变），批评通知飞得更勤。
-const LEVEL={junior:{stress:10,cost:1,paper:[24,36],firstPaper:18},senior:{stress:20,cost:1.25,paper:[18,28],firstPaper:14}};
+// risk 乘在每个选项「被留下」的概率上。按题库模拟（每次都选最稳的选项、路上没被叫住），
+// 通关率约为初三 50%、高三 15%。
+const LEVEL={junior:{stress:10,cost:1,risk:1.1,paper:[24,36],firstPaper:18},senior:{stress:20,cost:1.25,risk:1.49,paper:[18,28],firstPaper:14}};
 const lvl=()=>LEVEL[mode]||LEVEL.junior;
 const cost=(d,up)=>(up?d>0:d<0)?Math.round(d*lvl().cost):d;
 const exitOpen=()=>S&&S.ph===10;
@@ -1029,10 +1032,13 @@ function toast(m){$('toast').textContent=m;$('toast').classList.add('on');clearT
 function banner(a,b){$('banner').innerHTML=`<b>${esc(a)}</b><span>${esc(b)}</span>`;$('banner').classList.add('on');clearTimeout(bannerT);bannerT=setTimeout(()=>$('banner').classList.remove('on'),1900)}
 function sourceLink(c){const s=SRC[c.src];return `<a class="source-link" href="${s.u}" target="_blank" rel="noopener noreferrer">${esc(s.t)} · ${s.date} ↗</a>`}
 function evidenceSpeech(c){return (c.real||c.basis)+'。'+c.res}
+// Only questions adapted from a real notice show the evidence after elimination: the facts, how it was handled and
+// the source. A scenario written around a policy document or a report proves nothing on its own, so it says only
+// that it is fictional.
+const hasEvidence=c=>c.evidenceType==='case';
 function evidenceBox(c){
- const tag=c.evidenceType==='case'?'真实案例改编':c.evidenceType==='report'?'报道主题改编':'依据文件改编';
- const note=c.evidenceType==='case'?'以上事实摘要来自通报；游戏中的年级、对话、选择和淘汰结果均为改编。':'这是按来源主题编写的虚构情境，不是另一起新闻事件；数值和淘汰结果均为游戏设定。';
- return `<div class="realbox"><div class="realtag">${tag}</div>${VO.ok?'<button class="speak" id="speakReal">朗读</button>':''}<p>${esc(c.real||c.basis)}</p><p class="res">${esc(c.res)}</p>${c.real?`<p class="real-note">改编关联：${esc(c.basis)}</p>`:''}<p class="src">出处：${sourceLink(c)}</p><p class="real-note">${note}</p></div>`;
+ if(!hasEvidence(c))return '<p class="real-note fiction-note">这是虚构的游戏情境，不来自真实事件；数值和淘汰结果均为游戏设定。</p>';
+ return `<div class="realbox"><div class="realtag">真实案例改编</div>${VO.ok?'<button class="speak" id="speakReal">朗读</button>':''}<p>${esc(c.real||c.basis)}</p><p class="res">${esc(c.res)}</p>${c.real?`<p class="real-note">改编关联：${esc(c.basis)}</p>`:''}<p class="src">出处：${sourceLink(c)}</p><p class="real-note">以上事实摘要来自通报；游戏中的年级、对话、选择和淘汰结果均为改编。</p></div>`;
 }
 function renderStart(){
  running=false;if(rafId)cancelAnimationFrame(rafId);rafId=null;paused=false;userPaused=false;AU.bgmStop();VO.stop();$('game').hidden=true;$('over').hidden=true;$('over').innerHTML='';$('startWrap').hidden=false;
@@ -1040,7 +1046,7 @@ function renderStart(){
   <h1 class="title" data-i18n-skip>${({en:"Today, too:<br>home from school <em>safely</em>",de:"Auch heute<br><em>sicher</em> nach Hause"})[window.KoscherI18n&&KoscherI18n.lang]||"今天也要<br><em>平安</em>放学"}</h1>
   <p class="tag">被留下、压力到 100、精力降到 0，都会淘汰。</p>
   <p class="lede">你是一个普通的中国中学生。<br>122 个校园情境，改编自公开案例、教育文件和报道。<b>淘汰后</b>，再看背后的案例。</p>
-  <div class="mode" aria-label="选择学生身份"><button data-mode="junior" aria-pressed="${mode==='junior'}"><b>初三学生</b><span>标准难度</span></button><button data-mode="senior" aria-pressed="${mode==='senior'}"><b>高三学生</b><span>更难：压力更大，消耗更多</span></button></div>
+  <div class="mode" aria-label="选择学生身份"><button data-mode="junior" aria-pressed="${mode==='junior'}"><b>初三学生</b><span>标准难度</span></button><button data-mode="senior" aria-pressed="${mode==='senior'}"><b>高三学生</b><span>更难：压力更大，消耗更多，更容易被留下</span></button></div>
   <p class="flowline">早读 → 上课 → 课间 → 午餐 → 午休 → 下午课 → 课间 → 值日 → 自习 → 放学前 → 出校门</p>
   <button class="primary big-btn" id="go">07:30 进校门</button>
   <p class="best">拖动屏幕、方向键/WASD，或手机左下角方向键移动，跟着黄色箭头走到下一个地点。<br>每个选项都会改变精力和压力，选择后显示变化。<br>白衣是同学，紫衣是值班老师；红色的“批评通知”飞来时要躲开。课间路过办公室门口会被叫进去。<br>Esc / P 暂停，事件选项按 1–3，Enter 继续。</p>
@@ -1077,7 +1083,7 @@ function choose(c,x,btn,after){
  if(btn.disabled||S.dead||S.won)return;document.querySelectorAll('#modal .card').forEach(b=>b.disabled=true);btn.classList.add('picked');VO.stop();
  const before={energy:S.energy,stress:S.stress};S.energy=clamp(S.energy+cost(x.energyDelta,false),0,100);S.stress=clamp(S.stress+cost(x.stressDelta,true),0,100);const change={energy:S.energy-before.energy,stress:S.stress-before.stress};hud();
  const cause=meterLoss();if(cause)return renderLose(c,`${PHASES[S.ph].n} · ${x.l}`,cause==='both'?'精力已经耗尽，压力也到了极限。':cause==='energy'?'精力已经降到 0，今天先到这里。':'压力已经达到 100，今天先到这里。',cause,change);
- const eliminated=!!x.rep||(x.p!=null&&R()<x.p);
+ const eliminated=!!x.rep||(x.p!=null&&R()<x.p*lvl().risk);
  if(eliminated)return renderLose(c,`${PHASES[S.ph].n} · ${x.l}`,x.z,'event',change);
  if(x.skip)S.skips.push(c.ti);
  hud();$('res').innerHTML=`<div class="result fade-in"><p class="narr">${esc(x.r||'这次你没有被留下。')}</p>${effectLabels(change)}<button class="go" id="next">继续</button></div>`;
@@ -1090,7 +1096,7 @@ function renderLose(c,what,reason,cause='event',change=null){
  o.innerHTML=`<div class="wrap"><div class="eyebrow" style="color:#ff8a7e">${mode==='junior'?'初三':'高三'}学生 · ${fmt(S.t)} · ${esc(what)}</div><h1 class="big">${title}</h1><p class="nth">这一天，你没能平安放学。</p><p class="reason">${esc(reason||'老师让你到办公室说明情况。')}</p><div class="idx"><div>剩余精力<b>${S.energy}/100</b></div><div>当前压力<b>${S.stress}/100</b></div></div>${change?effectLabels(change):''}<div class="row"><button class="primary" id="again">再来一次</button><button class="ghost" id="home">返回首页</button></div>
   ${evidenceBox(c)}
   <div class="sect"><p class="hurt">受到伤害，不是学生的错。</p><p class="small">游戏的淘汰不代表你的选择在现实中是错的。</p></div></div>`;
- $('again').onclick=()=>{newRun(S.day);startGame()};$('home').onclick=renderStart;const sr=$('speakReal');if(sr)sr.onclick=()=>VO.speak(evidenceSpeech(c));if(VO.auto)VO.speak(evidenceSpeech(c));o.scrollTop=0;
+ $('again').onclick=()=>{newRun(S.day);startGame()};$('home').onclick=renderStart;const sr=$('speakReal');if(sr)sr.onclick=()=>VO.speak(evidenceSpeech(c));if(VO.auto&&hasEvidence(c))VO.speak(evidenceSpeech(c));o.scrollTop=0;
 }
 function renderWin(){
  if(S.dead||S.won)return;running=false;if(rafId)cancelAnimationFrame(rafId);rafId=null;S.won=true;paused=false;autoPath=[];AU.bgmStop();AU.fanfare();VO.stop();$('game').hidden=true;$('modal').hidden=true;$('shade').hidden=true;const o=$('over');o.className='over win';o.hidden=false;const k=S.skips.length;

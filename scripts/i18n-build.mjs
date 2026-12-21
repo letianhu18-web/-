@@ -4,6 +4,7 @@
 // Each file is one call: KoscherI18n.add({ de: { 中文: "Deutsch" }, en: { … } }).
 import fs from "node:fs";
 import path from "node:path";
+import { pathToFileURL } from "node:url";
 import { readTsv } from "./i18n-extract.mjs";
 
 export function dictionary(dir) {
@@ -35,7 +36,7 @@ export function extras(dir) {
 }
 const write = (file, dict) => fs.writeFileSync(file, `KoscherI18n.add(${JSON.stringify(dict)});\n`);
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   for (const g of fs.readdirSync("games")) {
     if (fs.existsSync(path.join("games", g, "i18n", "zh.tsv")) && fs.existsSync(path.join("_site", g))) write(path.join("_site", g, "i18n.js"), dictionary(path.join("games", g)));
   }

@@ -6,6 +6,7 @@
 // Usage: node scripts/i18n-extract.mjs <game-dir> [files…]   (default: the game's .html/.js/.mjs, minus vendor/tests)
 import fs from "node:fs";
 import path from "node:path";
+import { pathToFileURL } from "node:url";
 import crypto from "node:crypto";
 
 const HAN = /[㐀-鿿豈-﫿]/;
@@ -114,7 +115,7 @@ function listFiles(dir) {
   return out;
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   const dir = process.argv[2];
   const files = process.argv.length > 3 ? process.argv.slice(3) : listFiles(dir);
   const found = new Set();

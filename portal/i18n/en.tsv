@@ -4,6 +4,8 @@
 27adb6f1dd	Koscher Games is not available in your region.
 771530eedd	Language / Sprache / 语言
 7be2d2d20c	中文
+4ba2a28682	Skies Between
+88cdee9b40	Skies Between: original game; uses three.js (MIT) and three-mesh-bvh (MIT). Street layouts are based on OpenStreetMap (© OpenStreetMap contributors, ODbL).
 6643e149a2	Get Off Work Safely Today
 032b2120b6	Get Home from School Safely Today
 5786bd4701	Get Home from School Safely Today: the cases each scenario is adapted from, with sources, are listed on the game's final screen.
@@ -20,8 +22,10 @@ ef03e0af88	Play a 9th- or 12th-grade student in China: move around the school, m
 571723b85e	Suika the Politician: adapted from
 913c2beb48	Merge Merz · MERZVERSE
 5319681ec2	Merge Merz, Mountain Road, Milk Frog Tea Shop and more browser games, all in one place.
+605775c4e8	The cover images of Merge Merz, Suika the Politician, Mountain Road, Milk Frog Tea Shop, Get Off Work Safely Today, Get Home from School Safely Today, Real-Photo Hero, Ministry of Truth Office and Skies Between, and the background picture of the hall, were drawn by AI (OpenAI Codex image generation).
 4919da2a63	A physics merge game with pause, next-piece preview, one-step undo and touch controls.
 fc67c3700a	Censor sentences in a 3D office, find the forbidden words, collect your certificate and get on the honour roll.
+829736e2cb	Wander by night through Yotsuya, Shibuya, Xuanwu Lake, Xinjiekou and Bad Sachsa, and find 30 sky letters.
 57d20786d4	External resources and licences
 3824588d46	External link ↗
 3dee2804e1	Milk Frog Tea Shop
@@ -29,14 +33,17 @@ f3ffd1f3b0	Milk Frog Tea Shop v0.7.5
 851fd44e17	Milk Frog Tea Shop: based on
 c2a5cf659b	Platformer
 a941f51d5f	Play →
+4738bae60d	Easter egg: show the original photo
 2002b67c8e	Every game is here. Click one to play.
 10a20bc291	Carry wheat up a mountain road. Buns and rocks are placed at random every round, and there is a leaderboard.
+f5e0ca2fa3	Back to the drawn cover
 d00981d6ce	Leaderboard
 7ee7151a7f	Latest
 3b09d35cd0	This site is a personal, non-commercial collection. Some games adapt public open-source projects or use internet memes and images of public figures. They are for entertainment only, do not represent the views of any real person or organisation, and are not affiliated with the original authors or rights holders.
 d3580678d9	A school choice game: every option changes your energy and stress.
 ca5d0ec17f	Checking where you are visiting from…
 2305ee3ca3	Games
+07a8d02194	Exploration
 0c7c55d841	Physics
 05dc565b0a	.
 40305d5d61	Ministry of Truth Office 3D
@@ -51,6 +58,3 @@ e975148122	Levels
 f96d182fbe	(MIT); the original graphics and sounds belong to Nintendo and the respective rights holders.
 45ca47e0a8	(original author: Luobo); uses Three.js (MIT).
 9f837cb2ff	; Merge Merz is built on it.
-816dfa9303	The cover images of Merge Merz, Suika the Politician, Mountain Road, Milk Frog Tea Shop, Get Off Work Safely Today, Get Home from School Safely Today, Real-Photo Hero and Ministry of Truth Office, and the background picture of the hall, were drawn by AI (OpenAI Codex image generation).
-4738bae60d	Easter egg: show the original photo
-f5e0ca2fa3	Back to the drawn cover

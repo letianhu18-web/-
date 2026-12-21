@@ -45,6 +45,10 @@ mkdir -p _site/minitrue
 cp games/minitrue/{index.html,style.css} _site/minitrue/
 cp -a games/minitrue/{assets,data,js,vendor} _site/minitrue/
 
+mkdir -p _site/skies-between
+cp games/skies-between/index.html _site/skies-between/
+cp -a games/skies-between/assets _site/skies-between/
+
 # Every game page shows the region notice or the disclaimer when opened on its own (portal/shared/game-notice.js).
 for page in _site/*/index.html; do
   case "$page" in _site/_shared/*) continue ;; esac

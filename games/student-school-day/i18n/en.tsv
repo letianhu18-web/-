@@ -3,6 +3,7 @@
 8aa7f90144	In July 2021, a teacher surnamed Li at Huhaitang Middle School in Jinhua and two teachers at Jinhua No. 4 Middle School took part in banned paid tutoring.
 96d9551ecc	The five teachers received demerits or warnings; school leaders and education bureau officials were removed from their posts, formally warned or criticised in a circular.
 db079885ec	Esc / P to pause, 1–3 to pick an option, Enter to continue.
+dc1db1e425	{0} · on the way
 0d72b6a956	{0} in progress
 87229fdc30	{0} student · {1} · {2}
 bc57f01cee	{0} student · day {1} · {2}
@@ -42,9 +43,16 @@ acaa4f3a37	Keep replying, promise I’ll make the top ten next time
 72ff0b28fd	Do both sheets at once and take home what I don’t finish
 f815d8dc9d	Two teachers both claim this lesson
 5897425cc2	You get through both, but you still owe the form teacher an explanation.
+40eb525ddf	It is strictly forbidden to assign homework to parents, directly or in disguise, or to require parents to mark homework.
+b9afa2f57b	If a student has tried but not finished homework by bedtime, parents should see that they go to bed on time and get enough sleep; teachers should help analyse the reasons, give more academic support, suggest improvements and, if necessary, adjust the content and amount of homework.
+7bc295853f	in secondary schools generally no earlier than 8:00; schools must not require students to arrive early for collective teaching activities
+ceeb5a13b0	Schools schedule a 30-minute activity break every day, and in every break students should leave the classroom for moderate activity and relaxation.
 a6ec3d3991	Put my hand up and walk through how I worked it out
 b7ac53306a	Signal with a raised hand and ask the counter for another spoon
 807eb3f21e	Raise my hand and ask the teacher for a new cap
+45f25da215	In the other grades of compulsory education the school holds one final exam per term; junior secondary grades may add one midterm exam where the subject calls for it.
+1295ceab6c	Compulsory-education schools must not use public holidays, rest days or winter and summer holidays for collective extra lessons, nor take up students’ rest time with such lessons.
+6631119c5f	9. Uphold integrity. Be strict with oneself and teach honestly; do not demand or accept money or gifts from students and parents, or join banquets, trips or entertainment paid for by them
 834d0ceaa8	Just nod too, and stew over it alone at home
 2485385669	You’ve gone through your bag twice: your Chinese textbook really isn’t there. The teacher is already at your row, saying a graduating class can’t even bring its books.
 928c07a9be	A phone rings in your bag
@@ -55,8 +63,10 @@ b90cbda38f	Someone who knows your situation helps explain the reason clearly.
 d72429b874	The argument is stuck, and you feel even worse.
 24034a2154	Options: 1–3 · Enter to continue
 4b3ce64510	It’s covered up for now, but you’re more afraid of being found out.
+0cdfa397f4	2. It is strictly forbidden to attend banquets arranged by students and parents that may affect exams or assessments.
 c1b227a4ce	A twenty-five-minute nap break
 a582733933	Twenty minutes later, all three are only half done.
+7ffe8a5bcf	5. Care for students. Be both strict and kind, teach tirelessly, care sincerely for students, hold them to high standards and be a good teacher and friend; do not discriminate against or insult students; abusing or harming them is strictly forbidden.
 413a569cce	Hand it in; don’t start trouble first thing in the morning
 5c450bd622	You’re back in the classroom, but feel a bit shaky in the afternoon.
 5a9fd27e45	People’s Daily Online · Ministry of Education notice on the Yilan County teacher who demanded gifts and abused students
@@ -68,6 +78,7 @@ a582733933	Twenty minutes later, all three are only half done.
 379a92ba99	Things swallowed today
 1ab2916eaf	Today there’s a dish you normally can’t eat, and the teacher on duty thinks you’re being picky. You point at your tray to explain while the queue waits behind you.
 c4be2b5ad7	Who’s picking me up today?
+e59f178cbb	Today’s record ({0})
 1014dc5965	Borrow a phone tonight to photograph it all; I’ll sleep less
 429a6653e6	Study one more hour tonight; I’ll catch up on sleep later
 20b8a50cef	One more test paper tonight
@@ -89,7 +100,10 @@ f5bb97e93b	Grab it back and say it’s mine
 5526983e64	You don’t want to talk for now; the hurt is still bottled up.
 f47d7a2230	For now you just want less conflict, but you’re still tense inside.
 685a274945	You didn’t react in time. That doesn’t mean you accept being hurt.
+b61c48ea65	You never say a word, and one nasty remark follows another.
+b775de083a	You stand until the end of the lesson. Nobody asks whether you were talking.
 0b237fefe9	You keep scrolling through the chat, getting tenser and tenser.
+61d24c621f	You keep apologising, but the talk gets harsher and harsher and ends in corporal punishment.
 5271500a77	The noise keeps pulling you away as you write, and you get more and more rushed.
 7646d9c918	You’re not doing it all alone any more, and the order is easier to explain.
 4acda85013	You’re not keeping it all in any more; you found yourself some support.
@@ -125,6 +139,7 @@ b5b099b9ef	You keep your sleep, but if they check a page you didn’t finish, wh
 f46d685914	You protected your privacy, but still worry about being asked for details.
 695121809c	You kept time to decide and will talk it over at home.
 1096fe3833	You stop to explain what happened; the teacher sends you to class first.
+21aae4acd6	You stand there frozen, and the teacher does not stop.
 c7c5bcf88d	First you stop the dangerous move, then explain exactly why.
 e98d10c934	You get through the moment first, and plan to set the facts straight.
 a31006108e	First you make the amount clear, then plan to talk about how to get it done.
@@ -151,6 +166,7 @@ a59aae5688	You set out where you lost marks; the head of year isn’t very pleas
 797e86cd57	You’ll adjust your evening plans; today is still a bit tiring.
 0a91a3238a	You’ve just planned tonight’s work when the teacher hands out another paper: do it all, hand it in tomorrow. Your bag is already stuffed, and the more you look, the less time for sleep you see.
 820fe85869	You’ve just taken out a steamed bun when the teacher says no eating during morning reading. Your stomach is empty, and next is a two-hour double lesson.
+256665b5a5	The moment you nod, the scissors come down.
 ff373051f8	You’ve only just put your head down when the teacher calls you to the office to help staple exam papers, saying it’ll only take ten-odd minutes. The first lesson this afternoon is a test, and you didn’t sleep enough last night either.
 12657eee04	You try to keep one test paper apart from who you are.
 170d65e2c1	You manage to say it, palms sweating.
@@ -250,6 +266,7 @@ cb411cd7ef	You hold back the tears, but your chest still feels tight.
 6ed66eca5b	You say what your eyes need, and wait for the teacher’s answer.
 dc20918aa1	You passed your stress on to a classmate, and still feel uneasy.
 0e56c934d3	You gave the answer backwards, and someone at the back laughs. The teacher adds a sarcastic remark; you don’t know whether to sit or stand, and your face burns.
+da27fd8173	You explain what happened, and only a few minutes of the break are left.
 63a50ba0d0	You separate clearly what you can help with and what you don’t want to do.
 6718bad2e4	You explain your situation, and the teacher goes to find someone else.
 41f205d8f3	You make your wishes clear, still a bit nervous.
@@ -288,10 +305,13 @@ d3a803ee85	You ask to have your health checked, and wait for the teacher to answ
 cf580579d2	For now no one is asking, but your wet clothes stick to you horribly.
 fda4e9e1a0	You get a little relief for now, and remember to eat something at the break.
 85a6bdba8f	You step back for now and leave a way to talk later.
+aea681cb42	You didn’t pay. The class teacher calls you out and scolds you for a long time.
 9a7f9cc444	You stop arguing, but this meal isn’t really enough.
 74e679e9f9	You stop explaining, but your body still feels heavy in waves.
 6a6bd155c2	You stop talking and keep hoping this part will end.
 50db436597	You didn’t make a sound, and you got a spoon you can use.
+c4f75a772f	You say nothing, and the teacher carries on about your family.
+522c621930	You don’t go for help, and the teacher lays hands on you again.
 bd057710d8	You didn’t drop the question, but the next few steps get blurry too.
 7964ff518c	You don’t speak again, but the discomfort doesn’t go away.
 863426e265	You didn’t take the risk, and the step didn’t hold you up for long.
@@ -335,7 +355,6 @@ bcd3bac843	You kept time for yourself and plan to take it home to talk about.
 31f416ae77	You keep your head down; your neck is stiffer than before.
 3d226faf03	You recite most of it, and now you have a lead on the line you were stuck on.
 ba6aecaff3	You said what you hoped for, trying to keep this exercise time.
-9347b61cff	The teacher on duty stops you and tells you to explain in the office.
 a8a6e55719	You’re called into the corridor, and the teacher’s words get nastier and nastier; passing students all look over. The small thing you wanted to explain gets no hearing at all.
 240dd0319f	You describe how your body feels, not just report a number.
 eddb2b4a10	You keep others away from there, and leave it to people who can deal with it.
@@ -369,6 +388,7 @@ bcc90cb203	You explain how you organised it, hoping to talk about the content it
 d6bf07d5d0	What you explained was an equipment problem; you wait for it to be checked.
 2659df4610	You make your wishes clear: you don’t want to be in the picture against your will.
 3e3ebb85e0	You explain your concerns, and plan to keep writing.
+e8ef5441d9	You walk to the front, and the teacher picks up the broom.
 5cfa53ef9c	You walk very tensely, and your arms ache more and more.
 4792173795	The more rushed you get, the less clearly you speak, and the conflict grows.
 07d473c038	The more you explain, the more rushed you get; you can’t even see today’s tasks clearly.
@@ -387,16 +407,19 @@ be86abe49a	You avoided the doorway, but the problem is still following you.
 6e24083e7b	You found out the actual mistake, which feels better than staring at that red line.
 a54860ec55	You need to get over this embarrassment first, then decide how to talk.
 ba43f5986d	Scrub it again hard, just stop going on at me
+dd447ed208	so that primary pupils basically finish written homework at school and secondary students finish most of it there, and long homework at home does not eat into normal sleep.
 61426ebced	A Year 11 form teacher at Yilan County Senior High School scolded and swore at students at length because they hadn’t given Teachers’ Day presents; the students then pooled money to buy one.
+d984d98f05	Basis
 55ac7b2231	Written on the theme of safe eating and healthy nutrition; the specific dietary restriction is fictional.
 4187b7be0b	Written on the theme of school meals and healthy nutrition; the steamed-bun plot is fictional.
-cd4985faf2	Written on the theme of school discipline. Flying notices and being out on contact are game mechanics from the original.
 3a089e989e	The pledge is handed in, and that number weighs on you.
 b75f84e9f4	The promise is out, and now there’s one more weight on your mind.
+149f6cf669	You made your promise, but the teacher still keeps you behind to “teach you a lesson”.
 e57cced4ed	The countdown board loses another day
 d20412b30b	Borrow my desk mate’s book and quickly fill in the blanks
 50001fd51b	Cleaning duty
 5f140890b6	On cleaning duty the teacher has you hang a banner in the corridor: “One more mark, a thousand rivals beaten.” The ladder wobbles, and only one classmate is holding it.
+e3e6abbdf8	The teacher on duty criticises you by name and tells you to explain yourself in the office during the break.
 962fedfd94	The teacher on duty gets physical with you while checking discipline, saying otherwise you won’t remember. You look at the office door, wanting to find help, but afraid of being called a snitch.
 9ae90958d1	The teacher on duty says Year 9 lunchtime is precious: anyone who talks eats standing against the wall with their bowl. You want to borrow a spoon from your deskmate, but the words stop in your mouth.
 042fd6cb2d	Stop and call the teacher to look at this power strip
@@ -483,6 +506,8 @@ e4f771d190	Ask which matter it is first, then tell them honestly at home
 52ef8f8099	Do the two dictations first, and tell the form teacher I’ll hand in the corrections at break
 7fdee16916	Shove them all under my feet and make do
 20fd84c9db	Sleep only when it’s all done, whatever time that is
+464eb502e1	8. Be fair and honest. Hold to principles, act justly, be open and upright
+29190ae3b7	Specific goals
 2866a7fe1f	Copy a few more pages to make the book look thicker
 3f4b44ddbc	Ten more minutes and there’s no bus
 93c38ed2cb	Try again
@@ -492,12 +517,14 @@ e4f771d190	Ask which matter it is first, then tell them honestly at home
 e91beee839	Write 600, so I’m not kept back alone
 52fdcf8414	Farmers’ Daily · forwards the notice on forced haircuts at Dianjiang No. 1 Middle School
 3aea43a198	You sit through the cram lesson, and your tooth keeps aching.
+8c21f1795d	make proper use of exams to diagnose and improve, and analyse students’ progress, potential and weak points more closely
 47390d0c18	Make do and eat it; saying more just means trouble
 a17a68b264	A few people have your friend cornered and keep grabbing his things. You tell a teacher, who says boys messing about is normal and you shouldn’t stir things up.
 2a76057d51	Source: {4}
 8d37937711	Out of the school gate
 ff3588aa49	Carry it in two trips; slower, but I need to see where I’m going
 5a4ecd33b4	A screenshot of marks lands in the parents’ group chat
+36a7ec1d29	Mechanical, ineffective drilling must be avoided; repetitive or punitive homework is strictly forbidden.
 ba06325385	Cross it out, so it doesn’t get brought up every time
 7c3c18b110	You’ve just sat down to eat when the teacher posts a question in the Year 12 group chat and names you to reply within ten minutes. Your friend is asking if you want to go get soup together.
 ffb5ded096	Last week’s paper was barely gone over when the teacher hands out the “weekly ranking test”. It feels like there’s a test every day, with hardly any time to understand your mistakes.
@@ -514,14 +541,20 @@ f07c713ee6	The Year 9 teacher checks the mistake books and says yours is too thi
 5fb47f4c04	The Year 9 teacher wants parents to mark a whole paper tonight and sign it. Your parents work the late shift and can’t follow the geometry anyway; you’re already thinking about how to bring it up.
 15b8729330	In the Year 9 English mock listening, the back rows hear only a buzz. The teacher says the exam won’t wait for anyone, and tells everyone to stop asking about the volume.
 1ff8578545	Year 9 gets out late, so the canteen queue is already long. When you finally get your food, there are only a few minutes until you must be back, and the teacher is at the door hurrying you again.
+5e33832574	Junior secondary
+75dec43c30	In junior secondary school, written homework takes no more than 90 minutes a day on average.
+6cebb8d204	Junior secondary students generally no later than 22:00; senior secondary students no later than 23:00.
 cdd3c446e7	No one else can tell, but you still feel a bit unwell.
 2b2cd13874	You twisted your ankle a few days ago, but the teacher on duty makes you carry desks with everyone, saying others can’t do it all. It hurts every time you step.
 25d3fb9e59	Energy left
 6719a61b33	Why do haircuts have to happen on the spot?
+33e957a004	coordinate homework better across grade and subject groups and set a reasonable share for each subject
+9973a2ef38	Strengthen the management of teaching and homework; homework must not be set by phone, nor may students be required to do it on a phone.
 3bf94faf5e	You get the spoon, and the teacher on duty glances your way.
 f10556f313	The bun has gone cold, and you start thinking about lunch.
 a8464c2b60	More tasks in your bag, and more worry about keeping up.
 415332f647	School clinic
+592701a538	10. Teach by the rules. Work diligently and with dedication and resist bad practices; do not organise or take part in paid tutoring, or refer students or pass information to tutoring companies or others.
 68b35164c4	Do all eleven in the full format
 8ca0cbca72	Midday nap
 91e5ad671b	You just can’t sleep at nap time, and your neck aches from lying on the desk. You’ve only just lifted your head to shift when the patrolling teacher writes your name down at the door.
@@ -561,6 +594,7 @@ f045ac3b2f	Ask the teacher which subjects let me down and how it’s worked out 
 515d6d4768	Parents have to mark and sign again
 3328521414	Buying a matching set again?
 04051fa72a	At the hair check, the teacher says your hair breaks the rules and takes out scissors to deal with it on the spot. People gather round; you just don’t want them to cut it.
+1f194e1b69	When students show signs of malnutrition, short-sightedness, obesity or tooth decay, or bad habits that weaken their fitness, the school should take the necessary measures and inform the parents
 b55e50d7ff	Being hurt is not the student’s fault.
 2062d62706	Another classroom
 0064c749ad	Write only the analysis, no promise about rankings
@@ -568,6 +602,7 @@ b55e50d7ff	Being hurt is not the student’s fault.
 68091bf421	Ask a classmate to help, half each
 0ff92bf650	Not a word allowed at lunch
 fc640c2d0f	Stomach upset during lunch
+d61cef6195	arrange breaks and the start of afternoon lessons sensibly; where conditions allow, regions and schools should guarantee students the midday rest they need
 54c984b2a7	The same notice records secondary-school cases such as a teacher surnamed Li tutoring for pay in the holidays, Liu running a tutoring centre, and Jia tutoring for pay over a long period.
 a37db0ff12	A classmate is collecting money for a Teachers’ Day present, saying the teacher complained the class “shows no appreciation at all”. The collector gets to you: “Everyone else has paid.”
 b85b139e70	Your desk mate points at a sign, and you finally see where your working went wrong.
@@ -583,12 +618,16 @@ a7e817c58f	Only one morning left of the weekend
 d6f4232ac5	Grit my teeth and carry it; don’t get accused of special treatment
 61b800cb29	Have a drink of water and move around.
 5d50722a5f	Reading aloud even with a hoarse voice
+cb90dd092f	4. Devote oneself to teaching. Carry out the basic task of education, follow the laws of education and of students’ growth, teach each according to their aptitude, and learn from one another
 aee10884bf	Reply “eating, I’ll do it in my book later”
 5253d47fb2	Check the school rules at home first and explain them to my family
 be321fcbea	Go home and look up both paths with my parents
 c8e8774537	Go home and fill it in honestly with my parents
 875565eee4	Ask about the costs at home; count the dinner and the presents separately
+f58560b28b	settle on their own career goals based on a full understanding of their interests, abilities, character, strengths and society’s needs
 aea3677d21	Rewriting a whole page in the office
+e0a6d38a38	In education and management, no words, acts or methods may be used that belittle or insult students, their parents or the groups they belong to.
+0429780d47	Confidentiality must be strictly kept in counselling and students’ privacy protected; but if a student may harm themselves or others, it should be broken and the class teacher and guardians told promptly
 35b2a6c8cc	The floor is clean, but you get home a bit later again.
 20cfce78ae	The mood tenses up, and the book problem gets even harder to explain.
 ef2c555797	An hour later, still the same question
@@ -601,6 +640,7 @@ c6e95bcf22	Go back and pretend nothing’s wrong, so I don’t get told off agai
 d33375c152	It looks nice on the wall, but you feel even less sure of yourself.
 c222630bd2	Sound off
 54320afd67	Sound on
+47d92a966c	When handling matters that concern students’ rights and interests, their views should be heard in an appropriate way.
 949668e84f	In a revision lesson the teacher says your year “will definitely lose out” on the elective subjects, and advises a few of you to move all your time to Chinese, maths and English. But your elective is exactly your steadiest subject.
 490a9dcdaf	CCTV.com · Sanming education bureau notice on a teacher’s inappropriate remarks to students
 751653e668	CCTV.com · Jinan Shizhong District notice on corporal punishment by a Yuying Middle School teacher
@@ -615,16 +655,39 @@ ddf00980d9	Say honestly that my family has no time, and discuss other ways to gi
 4b80a383eb	The writing is neat now, and you’re half a PE lesson late.
 353551a091	The words are copied, but you still haven’t caught up with which step they’re on.
 99f3028f45	I’ll talk about studying; other things next time, with my family
+caf2f177a5	Schools must not organise students to take part in emergency rescue or other activities that should be done by professionals or adults
+53e312987f	Schools must not adopt measures that violate students’ personal freedom, or place unnecessary limits on their legitimate conversation, play and leaving the classroom during breaks and other non-teaching time.
+d50afdc30e	When a school publishes, compiles or issues students’ work, or uses an individual student’s image for publicity or in public, it must obtain permission from the student and parents and protect the student’s rights by law.
+d4f68a4463	Schools and their staff must not do any of the following:
+fff45806b0	In daily teaching activities, schools should follow teaching standards, carry out safety requirements, and reasonably foresee and actively prevent possible risks.
+06eb4669a1	When disciplining or punishing a student, the school should follow the rules, hear the student’s statement and defence, and decide prudently, fairly and justly.
 4a3460f715	The school severely criticised the teacher and ordered an apology in person. The notice did not announce a dismissal.
+3b0bf20728	Schools should improve their management so that students can use the school’s sports grounds and facilities for exercise during breaks and after class
+c0e28c2409	Schools should teach students how to use water and electricity safely
+4320211dfa	Schools should respect and protect students’ dignity and respect their reputation
+13db3df8a2	Schools should respect and protect students’ right to education, guarantee equal use of teaching facilities and equal participation in all planned activities, and give fair evaluations of their marks and conduct.
+c1358e8124	Schools should respect students’ right to take part and to express themselves
+e133d627a5	Schools should set up a laboratory safety system and display it, with the operating rules, in a prominent place in the laboratory.
+310c743e8c	Schools should organise PE teaching and sports according to the Regulations on School Physical Education and the teaching plan, and take the protective and supporting measures the teaching requires.
+86b02eaf89	Schools should arrange students’ daily schedule soundly according to the rules, guaranteeing them the chance and time to rest, take part in recreation and exercise
+b9fdbee431	Schools should keep food-safety complaint channels open and listen to the opinions and suggestions of teachers, students and parents on the canteen, food bought in and other food-safety matters.
+ff54a22c3a	Schools should fulfil their safety duties and protect students’ personal safety while at school. They must not organise students for disaster relief or dangerous work, or have them take part in commercial or other unsuitable activities.
+d5223c5be2	Group labour, teaching placements and social practice organised by schools should suit students’ psychological and physical characteristics and state of health.
 9faa44a71d	The school’s board was warned and ordered to make corrections; the school was barred from admitting junior students in 2022 and ordered to drop weekly and monthly tests and rankings. The notice found no food quality or safety problems.
 38965296cf	The school stated that a teacher had used forced haircuts to deal with students’ permed and dyed hair, and that the method was inappropriate.
+0acee1c7ca	While students are at school, the campus should be kept closed and unauthorised people must not enter.
+1da06864f6	Schools should make exam marks, rankings and other academic information easily available to the students themselves and their parents, but must not make them public or advertise admission results
+53d7fde078	Students who really need to bring a phone to school must have their parents’ consent and apply in writing; at school the phone is handed in for central safekeeping and may not be taken into class.
 45a9b48f44	A few quiet minutes help you slowly relax.
+57eac4177d	Educational discipline should follow the laws of education and focus on its educational effect; follow the rule of law and be objective and fair; and use suitable measures in proportion to the student’s fault.
 a324975712	The lab equipment seems faulty
 4ae2c4c7e7	Lab
 7e0164b39d	They want to know how much my family earns too?
 46e4fc75b6	Your family said today’s pick-up might change, and you want to call to check. Phones are kept centrally; the teacher says you get it back after school, but you’re afraid you won’t reach anyone by then.
 12c89f2b99	A target pledge to sign at the parents’ meeting
 e62de650b8	A teacher surnamed Xu at Suzhou Boya Experimental School beat 25 students who missed their target score in the monthly English test with the wooden handle of a broom.
+ae9155ab96	For students with a special constitution, a particular illness or other physical or psychological conditions
+511a88c5c4	the arrival and dismissal times set by the school
 b621a280a2	Quietly remind the teacher the bell has gone
 3302d770c9	Say quietly that I’ll correct my mistakes; please don’t hit
 5e5d0050c9	Say quietly I can’t sleep, but I’ll stay quiet
@@ -632,14 +695,18 @@ ce49e5a4eb	Borrow one quietly from my deskmate, then not say another word
 8164ac400f	In group discussion you want to think before you speak. The teacher names you as never keen, and your group immediately hands you a big chunk of the presentation.
 2e16e9ea88	Just fill it in, so I don’t look difficult
 75ae3db3c6	Two places short of the sprint class
+8f10bbead7	help students become better able to bear failure and cope with setbacks
 b4ebb992e9	Safe
 f8045afa7e	Home from school safely
 93f896947c	Year office
 09d6e52d86	By the time the broadcast ends, only ten-odd minutes of nap time are left.
+23556442cc	Students’ need to talk to their parents should be met through public phones on campus, a hotline to the class teacher, electronic student cards with a call function, or other easy ways for parents to reach them.
 cdd4f3a611	Your seats changed, but you kept a way to help each other.
+5efbadb50e	establish a sound in-school system for managing routine exams, make responsibilities clear, and ensure that routine exams are safe, standardised and orderly.
 cf0ed3dfd2	Before the test, say it’s a bit noisy and ask if that can change
 1ea8b4d746	The person was suspended pending investigation and ordered to apologise to students and parents.
 c465757116	Current stress
+dc2698c59d	The specific goals of mental-health education are to help students learn how to study and live, know themselves properly, become better at helping and educating themselves, and be better able to manage emotions, bear setbacks and adapt to their surroundings
 24d9c37443	Counselling room
 b22990fbf9	Keep quiet; I’m afraid of being watched even more
 20e0df7dc3	Grit my teeth and write; explain if I do badly
@@ -692,6 +759,7 @@ d8056b647e	Do the five most typical in full, and just the cause for the rest
 0247f47d3a	Ask classmates one by one who sent it, getting more and more anxious
 19c417c906	Cover my head, rush over, empty it and run
 5141457d42	A different desk mate will raise my marks?
+154b11375b	master learning strategies, develop their learning potential, study more efficiently, cope actively with exam pressure and overcome exam anxiety
 6166817111	Queuing takes up most of lunch
 c1bd2a5bff	Just as it’s your turn at the water point, the warning bell goes. The teacher on duty tells everyone to go straight back to class, and your cup is still empty.
 e8b67cb330	Take the tissue and say I’d like to step out for a moment
@@ -709,12 +777,18 @@ b4f1169110	Before going home
 b576cf3446	Going home
 46a3c81137	Tell my friend after school: something good happened today too
 8599d636e3	The bell has gone, and the teacher says Year 9 can voluntarily stay for an extra cram lesson; anyone who doesn’t needs a note from their parents. You have a dental check-up at the hospital today.
+fd413d9b6c	Teachers and schools may temporarily hold students’ prohibited items, keep them safely, and return them to the parents at an appropriate time
 98cc589afa	Staff room
+053121652e	In teaching, management and educational discipline, teachers must not do any of the following:
+347e1c076c	In classroom teaching and daily management, teachers may apply the following discipline on the spot to students whose breach of the rules is minor: (1) criticism by name; (2) ordering an apology or an oral or written self-criticism; (3) a suitable amount of extra study or class-service tasks; (4) standing in the classroom for up to one lesson; (5) guidance after class;
 7b1138a79f	Chipping in for Teachers’ Day too?
 e427c1af35	The teacher had performance pay docked, was barred from awards for three years, and had to make a public self-criticism and apology.
 66ddb02c66	The teacher’s teaching licence was revoked and they were removed from the profession; the improper gifts were returned or repaid in cash.
 5b095537f1	The teacher was demoted and moved out of teaching, and the school and local education authority were also held accountable.
 053b75a539	The teacher was demoted, transferred and stripped of their teaching licence; the school’s head was held accountable.
+4831e50b60	Teachers should pay attention to how alert students are in class and, where they lack sleep, remind them promptly and talk to the parents.
+de3e539dd8	Staff who find students doing any of the following should stop it promptly:
+464a5d0a81	Staff who notice that a student is clearly emotionally unsettled or physically injured should promptly talk to them and find out what is wrong
 dcc3b218cd	Ministry of Education · rules strictly banning teachers from improperly accepting gifts and money from students and parents
 9c6c533bb2	Ministry of Education · Guidelines for Mental Health Education in Primary and Secondary Schools (2012 revision)
 424d6987c7	Ministry of Education · Rules on Educational Discipline in Primary and Secondary Schools (Trial)
@@ -741,14 +815,14 @@ c559484a30	Memorise the whole passage so I don’t get called on again
 00e4465953	The document addresses psychological development tasks at different stages, such as study pressure, relationships, emotional regulation, and choices about further study and careers.
 ee07b0dbaa	The document distinguishes educational discipline from corporal and disguised corporal punishment, and bans insults, punishment for marks, punishing the whole class, and having students carry out punishments.
 e67405cb47	The document calls for fewer routine exams, better review of questions and analysis of results, and lighter excessive academic loads; it does not cover entrance exams such as the gaokao.
-1f92e955f0	The document stresses voluntariness, informed consent and confidentiality, along with the exceptions to confidentiality and the procedures when safety is at risk.
 48fbb468c3	The document sets 9 hours of sleep a day for junior secondary students and 8 for senior secondary, stresses a sensible routine, and says homework and out-of-school tutoring must not eat into sleep.
-5d97dcd872	The document covers PE lessons, exercise, fitness monitoring and eyesight care.
 0a9a18d501	The document covers students’ rights to dignity, privacy, equality, physical and mental health, rest and complaint, and schools’ duty to protect them.
 ca74161ad2	The document covers rules for group meals: food safety, nutrition, staff eating with students, and feedback.
 fba90e6c8f	The document bans accepting gifts or money, accepting meals that could affect fairness, and having parents pay or reimburse teachers’ expenses.
 cfb3ba8721	The document requires teachers to care for and treat students fairly, and bans insults, discrimination, corporal punishment, paid tutoring, and asking for or accepting money or goods.
 5672da44b0	The document requires schools to manage safety in teaching, and says group labour and practical activities must suit students’ physical and mental development.
+7fee33b801	The document requires PE and health lessons to be taught in full, guaranteed daily exercise time, and proper monitoring of physical fitness.
+07e685f16f	The document requires counselling rooms to open to students regularly; counselling is confidential unless a student may harm themselves or others; psychological tests need informed, voluntary consent.
 c6ee61e2f2	The document sets out how phones may be brought to school and kept, ensures students can reasonably contact their parents, and says phones must not be used to set or require homework.
 63d0d2eda5	For compulsory education, the document calls for limiting the total amount of written homework in junior secondary, avoiding mechanical repetition and punitive homework, and not giving parents homework or asking them to mark it.
 cc52af0a07	Xinhua · Note: the “10-minute break” has changed!
@@ -805,6 +879,7 @@ d36de92b3d	Pad out the self-criticism first, rush the homework tonight
 3c801f7373	The banner is up, and your legs are a bit shaky coming down the ladder.
 042a890cb6	Grind away at it; if I can’t do it, I’m just not trying hard enough
 d9001d8a11	Every option changes your energy and stress; the change is shown after you choose.
+3afb8c0fc0	At every meal a responsible member of the school should eat with the students, keep a record, and promptly find and solve problems with the meal service.
 1a5456b67d	Chipping in for the graduation dinner too
 caee2cfe7b	The mood eased, but you took on other people’s problem too.
 d20a956f4a	You get the soup, but your classmate gets extra questions from the gatekeeper.
@@ -814,7 +889,6 @@ d20a956f4a	You get the soup, but your classmate gets extra questions from the ga
 c88ef5d01a	You finish the test, and that hard question is still stuck.
 f87df14ee6	The education and sports bureau of Jinan’s Shizhong District reported that Tian, a Year 7 class teacher at Yuying Middle School, had physically punished a student surnamed Lin and acted improperly while managing the class.
 eb3458cc8e	The teacher received a demerit and was moved to another post; the school’s Party secretary was formally warned and told to apologise to the student and parents.
-332beb1de2	After being out
 7ea7494f7d	Being out in the game doesn’t mean your choice would be wrong in real life.
 2e199a62fc	The flame flickers before going out, and your heart races for ages.
 fb38cd19de	The cap has gone missing
@@ -863,6 +937,7 @@ db059c2f1c	Adapted from a notice about a Year 7 teacher physically punishing a s
 65f3624046	Adapted from the theme of pressure to move up a school level and emotional regulation in junior secondary.
 1d8d29710b	Adapted from a notice about inappropriate remarks by the head of a junior section; the student is set in Year 9.
 5d3499c6b9	Adapted from the theme of stepping in early on bullying and protecting students’ safety.
+8d35746c9c	Adapted from the requirement to act on signs of short-sightedness; eye exercises being taken over by a test is fictional.
 e746445a4e	Adapted from the rule on reasonable arrival times, so that early arrival doesn’t eat into sleep.
 117871733c	Adapted from the theme of arranging the midday nap sensibly and protecting rest.
 7ec2b2f832	Adapted from the theme of peer support, relationships and emotional regulation.
@@ -893,6 +968,7 @@ d62f6602d7	Adapted from the themes of respecting students’ dignity, equal trea
 79f389f1e5	Adapted from the theme of respecting differences between students and reasonable communication.
 98ab34d6af	Adapted from the theme of respecting differences between students and equal participation.
 ff326d6418	Adapted from the themes of respecting students’ wishes, home–school communication and easing exam pressure; the pledge is fictional.
+a92fb02af7	Adapted from the requirement of equal use of teaching facilities and fair evaluation; seating by marks is fictional.
 6afeae1a53	Adapted from the themes of equal treatment and avoiding the pressure of public rankings; the class split is fictional.
 caa69bd2e0	Adapted from the theme of treating students equally; the cleaning rota is fictional.
 36661a29e8	Adapted from a news report on longer breaks between classes; the queue for water is fictional.
@@ -908,6 +984,7 @@ e87b20ed4e	Adapted from a notice about teachers taking part in banned paid tutor
 ce95f02dda	Adapted from a notice about a teacher scolding students for not giving presents; the year group is changed to Year 12.
 9515142e40	Adapted from cases of teachers’ banned paid tutoring; the QR code is fictional.
 3348ccaa51	Adapted from the theme that discipline must be proportionate and never disguised corporal punishment; the group leader’s check is fictional.
+69357c1c55	Adapted from the minor measures in the discipline rules, such as criticism by name and guidance after class; the flying notice is a game mechanic.
 e011cdb551	Adapted from the requirements on safety in teaching activities.
 13ee38a91d	Adapted from the requirements for safety in teaching activities; the practical is fictional.
 be0443f3e8	Adapted from the theme of well-organised routine exams and sensible analysis of results.
@@ -926,8 +1003,6 @@ db3ff34011	Adapted from the theme of handling school discipline with appropriate
 bf68eb6cf1	Adapted from the theme of sensible exercise and fitness management; the number of training runs is fictional.
 c5c72f79d4	Adapted from the requirement to keep total homework in check and coordinate it across subjects.
 97ab873186	Adapted from the theme of nutrition and meal feedback; the punishment for leftovers is fictional.
-5518f8097f	Adapted from the theme of eyesight care; seating by marks is fictional.
-1d0bb824b9	Adapted from the theme of eye health; eye exercises being taken over by a test is fictional.
 4a2df14d1d	Adapted from a notice about physical punishment of a student in class.
 fc60b98226	Adapted from an investigation finding excessive orders of supplementary study materials.
 79f05895b8	Adapted from an investigation finding improper punishments such as standing by some teachers; punishing the whole class is fictional.
@@ -955,7 +1030,8 @@ b25cda8745	Adapted from the theme of planning further study and self-understandi
 bfac1000b4	Adapted from the theme of senior-high sleep time and a sensible routine; the broadcast is fictional.
 460d336e9f	Stay for the test and rearrange the Q&A
 6a3fe9b1e3	Stay; the tooth can wait till next week
-3023d2a8f4	Students wear white, teachers on duty wear purple; dodge the red “criticism notices” flying at you. Walking past an office door during a break gets you called in.
+ffcdfeb2c7	Students wear white, teachers on duty wear purple; dodge the red “criticism notices” flying at you: a hit costs energy and adds stress. Walking past an office door during a break gets you called in.
+90c3bc5acf	the school should keep safety records
 df05dc5fa6	Names on the goals wall
 4d5349d037	Goal: {0}
 c536913077	Stared at questions all day and still have to sit
@@ -976,6 +1052,8 @@ bf315afe20	Why are tears suddenly falling?
 33b63e8e7f	Grit my teeth and ask, so Mum isn’t disappointed
 b07e09e887	Force myself to shout, so I’m not singled out
 21fed58440	Swallow hard and ask: could you explain step two again?
+dd217ec16e	PE and health lessons and students’ physical activity at school must not be taken over for any reason.
+9275cbd3d2	ensure that live-streamed online tutoring ends no later than 21:00
 f203d061f7	Nine teachers at Fuzhou Hualun Middle School attended a Year 9 graduation dinner paid for by parents and accepted gifts worth over 400 yuan each.
 4f014fa726	Move direction
 2101757c9f	The blanks are filled, but if asked about these two questions you still couldn’t do them.
@@ -991,6 +1069,49 @@ d6419b2a13	Smile, sit down, act like it didn’t matter
 b99ed0dc07	A few words made it into your notes; you’ll have to piece the reasoning together again later.
 542c95f816	Can’t keep up with the notes
 58be8d8758	Day 1
+713007013c	Item 12
+5eb2b84304	Item 15
+57fa236a75	Item 4
+a93819f779	Item 5
+4438810191	Item 1
+550e65df99	Article 7
+0e7e946cb3	Item 7
+926704b47f	Article 31
+46d482fa2a	Article 33
+d576581d54	Article 38 (3)
+ef87cf4d5c	Article 38 (2)
+e8f620ad32	Article 30
+282f8e4a88	Item 3
+fb5c8ec5df	Article 9
+46c819046a	Item 9
+53840fc94f	Article 21
+72f85d7046	Article 23
+1c3c81272e	Article 29
+f065f944e1	Article 22
+1d43680de1	Article 28
+41217c0f59	Article 24
+dbdd5dd0b8	Item 2
+835f116136	Item 5
+2ace496bda	Article 8
+b8f899cce2	Item 8
+0cb9272dc6	Item 6
+77b379852b	Article 11
+a42a3e98ea	Article 17
+5286ac51cf	Article 13
+6c200aa4cb	Article 12 (1)
+e11a70028a	Article 12 (7)
+99379ba02b	Article 12 (3)
+5ecae85f95	Article 12 (2)
+8fdbf8b5b8	Article 12 (5)
+98c4ca6ee2	Article 12 (4)
+20ee19a15e	Article 15
+dfc7549fd4	Article 16
+283b646353	Article 10
+934cce9a35	Item 10
+bb1f8dee84	Article 40
+19059ab757	Article 4
+58dfe0cb40	Item 4
+7c9748e63d	and other information relating to students’ safety, to be passed on promptly to their guardians.
 9e2c1d9ecd	Waiting for morning reading to start, you read two pages of a novel. The teacher takes the book, saying “a graduating class still reading idle books”; you didn’t catch when you get it back.
 dd344cf30d	Every second waiting for punishment makes you tenser.
 425e35968d	Wait for the teacher to come over and ask which step was actually wrong
@@ -1064,9 +1185,17 @@ edf692cc36	Food’s cold by the time I get it
 43dd39b2ed	The form is in, but now you worry more about what comes next.
 84cc8dfd31	The form is filled in, but the future feels a bit far from you.
 441c2cd1ea	You laughed it off on the surface, but it still stung inside.
+8d1b0edd7a	Improperly punished
+a9ac2fe84b	Physically punished
+cac34d071b	Hair cut by force
+bf58b49f27	Belittled in public
 a1784c7966	Being kept behind, stress reaching 100 or energy dropping to 0 all mean you’re out.
 1d7c7e8b82	Kept behind
+8a350d6d97	Made to stand
+73b82a2a26	Scolded
+771f74abcf	Harshly berated
 bd7171a151	Act like I don’t care and get through every paper tonight
+4d156d8b9a	strengthen checks on accuracy, rigorously verify the content of questions, and rule out errors of fact, concept and principle
 85a319ff5b	The corrections are in, but the Chinese monitor marks you down for a make-up dictation.
 5d5959763e	During corrections the teacher says you’re the only one with a different answer. You work it out again and find the question is missing a condition; your desk mate nods too.
 4ddf1cc01b	Just accept it; explaining only makes it worse
@@ -1145,8 +1274,10 @@ fcc765c279	Break
 715209e801	At break you’re called to the office: the teacher says your homework handwriting is too messy and makes you stand there and rewrite the whole page. Next lesson is PE, and your classmates are already heading downstairs.
 5e28cae9b0	At break you’re called into the year office. The head of year says you’ve dropped more than fifty places and must write an analysis and a pledge on the spot; if you’re late for the next lesson he’ll let the teacher know.
 801a8174f2	Move around at the break first, then raise it together after class
+2288372707	Go to the office in the break and explain
 d29e9f14f1	Break: walk around freely, and watch out for being stopped before the bell.
 00e9737975	The investigation confirmed banned weekly and monthly tests with public rankings, excessive orders of study materials and improper punishments by some teachers; it also recorded complaints such as short mealtimes.
+8d811f46d3	buy the necessary first-aid equipment and medicines and ensure that students’ common illnesses can be treated
 09881ae6e2	Sulk and say I won’t move, and leave my bag
 0851681d68	Go
 24179defdf	Corridor · teacher on duty
@@ -1175,9 +1306,10 @@ c8263d6814	Split it with my group: I’ll organise, you fill in
 77cf1716b4	List it with my group and ask together which part to make up
 d7fa13f5d0	Tell the teacher the more I look, the more I panic; I’d like to talk
 d5a9ab5585	Criticism notices on the way
-bfb89dd6a4	On the way, the teacher on duty stops you and tells you to explain in the office.
 3642a7f348	Even height is something to joke about
 18ecffaa2e	When it’s your turn to tap your card, you realise you didn’t bring your meal card. The teacher says you’re too old to be so scatterbrained; you stand at the counter holding your tray, stomach already rumbling.
+409d54e167	Counselling ethics
+5f3d42e1ba	Only after you lose
 13b4bc1fa2	Go and stand there, thinking once it’s over I can go back to my seat
 fc31a07600	On to day {7}
 8befab0dd7	Back to start
@@ -1186,7 +1318,6 @@ c3cc62d33c	Going back to the start page ends today's round. Leave anyway?
 41408fd328	I really can’t finish this huge scoop
 c38b34a159	You didn’t get home from school safely today.
 d7f71545c7	You’re only halfway through copying the board of formulas. The teacher picks up the board rubber; your desk mate didn’t get it all either, and you don’t really dare interrupt.
-3ea81584c0	It couldn’t be cleared up on the spot, and the teacher kept you behind.
 47a1043b5e	You got past this one for now, but you still feel awful.
 8c70920a0e	Get through these few minutes, then understand the question after class.
 a7b18cd2b1	These minutes are so hard; you just want them over.
@@ -1208,6 +1339,8 @@ f23e6eff35	According to the notice, a teacher surnamed Xiao at a secondary schoo
 d06d894d97	Go along and pose; deal with it after the photo
 a89f842694	Awake and still thinking about the entrance exam
 f17fc9b7f6	Start over
+6e3b095c57	guide students towards healthy eating according to local conditions and the nutritional needs of each age group.
+c3e21f2561	design homework precisely for different students, choose the content carefully according to how they are actually doing, and set a reasonable amount
 d6aca39587	The money’s paid, but the feeling of being forced to chip in remains.
 fe07ade35d	The bell rang, still on the way
 7c6183c7ab	The bell has already gone once, and the teacher says one more question. You haven’t fetched water or been to the toilet, and the other classes are already out.
@@ -1255,6 +1388,7 @@ f13e4dfdb2	Ask if the caretakers can hang it with a lift
 a99417d431	Ask which types of questions are missing, and I’ll add them
 f0c818af8f	Ask what the right approach is, so I can note it
 2cf6deb9d2	The problem is still hanging, and you keep thinking about how you’ll get home.
+dc08c61d24	Except on legal grounds, students’ letters, diaries, emails or other online communications must not be read.
 8199b863ce	Write anything so they stop pushing
 e48f20c2c2	Write some famous university, just get past this
 6be89b95bc	A bowl of soup through the railings
@@ -1289,9 +1423,20 @@ b6fa733910	Talking about university choices, the Year 12 teacher says with your 
 00d1edf1f8	The Year 12 planner is all red
 bc0df32161	Year 12 and still want to be in a show?
 3d8bc3738b	Things haven’t gone well in Year 12 lately, and at nap time you suddenly want to cry. The patrolling teacher asks if you’re being melodramatic; your desk mate quietly pushes a tissue over.
+57d2af63a6	Senior secondary
 63d66c4c83	The gaokao countdown is right next to the blackboard. The teacher says if you don’t give it everything now, it’ll be too late; staring at the number, you can’t take in a word of morning reading.
 cef78d8bb7	In May 2022, a teacher surnamed Ma at Ludian County No. 2 Middle School physically punished a student in class.
 35ed73dd65	Can’t read what’s on the blackboard
 00bc3efbc8	The board is wiped before I finish copying
+06bc8b215f	encourage students to experience and express emotions positively and to manage their own emotions well
 c26e383aaf	Five teachers at Longxi Middle School disciplined students in simple, crude ways with excessive punishment, amounting to corporal punishment.
-da49534e24	, then see the real case behind it.
+3232976e65	(1) corporal punishment that directly causes physical pain by hitting, pricking or similar means;
+98c46c53c8	(7) assigning students to discipline other students;
+617695bf4e	(3) snatching, extorting or deliberately damaging other people’s property;
+5f936c71f8	(3) organising or requiring students to attend paid tutoring outside school, or working with outside organisations or individuals to provide students with other paid services;
+d843571699	(3) verbally abusing students or violating their dignity with discriminatory or insulting words or acts;
+ec5fb5e4b4	(2) for profit, promoting particular study guides, workbooks or other goods and services to students, or requiring or telling them to buy these;
+ae4b9db1d7	(2) disguised corporal punishment that indirectly harms body or mind, such as standing or repeated copying beyond normal limits, forced uncomfortable movements or postures, and deliberate isolation;
+4a3aa55957	(5) disciplining students because of their academic results;
+443097c0ae	(4) punishing all students for the breaches of one or a few;
+5f67a4c55e	, do you see the basis and source.

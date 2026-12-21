@@ -201,12 +201,13 @@ h1,h2,h3{text-wrap:balance;margin:0}
   </div>
   <div id="stage">
     <canvas id="cv" aria-label="校园地图"></canvas>
-    <div id="toast"></div>
+    <div id="toast" role="status" aria-live="polite"></div>
     <div id="banner"></div>
     <div class="ctlhint" id="ctlhint">拖动屏幕移动 · 键盘用方向键</div>
-    <div id="pauseMsg" hidden>暂停中</div>
+    <div id="pauseMsg" hidden role="dialog" aria-modal="true" aria-labelledby="pauseTitle"><section class="pause-sheet"><h2 id="pauseTitle">暂停中</h2><p>时间和校园事件都已暂停。</p><button class="primary" id="resumeBtn">继续这一天</button><button class="ghost" id="homeBtn">返回首页</button><p class="pause-help">方向键 / WASD 移动 · Esc / P 暂停<br>事件选项按 1–3 · Enter 继续</p></section></div>
+    <div class="mobile-pad" id="mobilePad" aria-label="移动方向"><button data-dir="ArrowUp" aria-label="向上移动">↑</button><button data-dir="ArrowLeft" aria-label="向左移动">←</button><span aria-hidden="true">走</span><button data-dir="ArrowRight" aria-label="向右移动">→</button><button data-dir="ArrowDown" aria-label="向下移动">↓</button></div>
     <div id="shade" hidden></div>
-    <div id="modal" hidden></div>
+    <div id="modal" role="dialog" aria-modal="true" aria-labelledby="eventTitle" hidden></div>
   </div>
 </div>
 <div id="over" class="over" hidden></div>
@@ -216,8 +217,11 @@ h1,h2,h3{text-wrap:balance;margin:0}
 .real-note{font-size:12px;color:var(--muted);line-height:1.7}.source-link{overflow-wrap:anywhere}.card{min-height:48px}.card[disabled]{opacity:1;border-color:var(--ink);box-shadow:3px 3px 0 var(--ink);transform:none}.card:focus-visible{outline:1px dashed var(--blue);outline-offset:4px}.card:hover{transform:none;box-shadow:3px 3px 0 var(--ink)}.over .realbox .real-note{color:inherit;opacity:.7}.speak{min-height:30px}
 .bar.energy i{background:#9ac5ad}.bar.pressure i{background:#e9c46a}.bar.danger i{background:#ef7665}.meter-rule{font-size:10px;opacity:.78}.over .deltas span{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.25)}.over .deltas .ok{color:#9ac5ad}.over .deltas .bad{color:#ff8a7e}.over.win .deltas span{background:var(--paper);border-color:var(--rule)}
 @media(max-width:430px){.sheet{padding:15px 14px}.narr{font-size:16px}.mode button{padding:10px}}
+.card.picked,.card[disabled].picked{border-color:var(--blue);box-shadow:3px 3px 0 var(--blue);color:var(--blue)}
+#pauseMsg{z-index:8;letter-spacing:0;font-family:var(--f-ui);font-size:14px}.pause-sheet{background:var(--sheet);color:var(--ink);padding:26px;border-radius:14px;max-width:340px;width:calc(100% - 40px);box-shadow:0 16px 50px #0004;line-height:1.6;text-align:center}.pause-sheet h2{font-family:var(--f-display);font-size:30px;margin:4px 0 8px;letter-spacing:.2em}.pause-sheet p{color:var(--muted);margin:0 0 6px}.pause-sheet button{display:block;width:100%;padding:12px;margin-top:10px;border-radius:8px}.pause-help{font-size:12px;margin-top:18px!important}
+.mobile-pad{display:none;position:absolute;left:14px;bottom:18px;grid-template-columns:repeat(3,44px);grid-template-rows:repeat(3,44px);gap:4px;z-index:2;touch-action:none}.mobile-pad button{background:#1d2725ce;color:#fff;border:1px solid #ffffff65;border-radius:10px;font-size:22px;touch-action:none;user-select:none;-webkit-user-select:none;padding:0}.mobile-pad button.held{background:#f2d36b;color:#1d2725}.mobile-pad button:nth-child(1){grid-area:1/2}.mobile-pad button:nth-child(2){grid-area:2/1}.mobile-pad span{grid-area:2/2;display:grid;place-items:center;color:#fff;font-size:13px;background:#1d272575;border-radius:10px;pointer-events:none}.mobile-pad button:nth-child(4){grid-area:2/3}.mobile-pad button:nth-child(5){grid-area:3/2}
+@media(pointer:coarse),(max-width:680px){.mobile-pad:not([hidden]){display:grid}#toast{bottom:164px}.ctlhint{left:auto;right:10px;transform:none;max-width:calc(100% - 175px);text-align:right}}
 </style><script>
-'use strict';
 'use strict';
 // 出处只支持事实摘要或改编主题。游戏中的学生、对话、选项和数值均为创作。
 const SRC={
@@ -277,7 +281,7 @@ const ALL=[
  E('grade','M','退步就得长记性','成绩比上次低了十几分。老师指着卷子说要给你“长点记性”，你想解释昨晚真的改题到很晚。','grade','由成绩下滑后不当惩戒的通报改编。',[
   O('问能不能先讲错题，回家也跟爸妈说','你愿意把错题弄懂，也不想一个人扛这件事。',-4,4,1),
   O('先说下次一定考好，赶紧坐下','保证说出口了，心里又多背了一个包袱。',-8,16,.06,true),
-  O('先不说了，课间找朋友缓缓','你需要先缓过这阵难堪，再决定怎么沟通。',4,7,.18)
+  O('先不说了，课间找朋友缓缓','你需要先缓过这阵难堪，再决定怎么沟通。',4,-4,.18)
  ]),
  E('gift','M','教师节还得凑钱？','同学在收教师节礼物钱，说老师嫌班里“一点表示都没有”。收钱的人问到你这儿：“别人都交了。”','gift','由教师因未收礼训斥学生的通报改编，年级改为高三。',[
   O('说我先不交，晚上回家问问','你给自己留了时间，也准备把情况带回家。',-4,5,1),
@@ -417,7 +421,7 @@ const ALL=[
  ],'senior'),
  E('englishlisten','C','后排听不见听力','初三英语模拟训练开了录音，后排只听见一团嗡嗡声。老师说考场不会等人，让大家别再提音量。','exams','由日常考试质量及考务保障主题改编；不指中考考场规则。',[
   O('说后排确实听不清，能检查一下吗','你说明的是设备问题，等着核实。',-3,4,.16),
-  O('看前排选啥，先填满再说','答案填上了，你对自己到底会不会更没底。',-5,10,.18,true),
+  O('看前排选啥，先填满再说','答案填上了，你对自己到底会不会更没底。',-5,10,.18),
   O('先做听见的，下课让同学一起反馈','你把受影响的地方记下，准备一起说明。',-3,-2,.06)
  ],'junior'),
  E('pepractice','C','体育中考前还要加跑','初三体育训练刚跑完一组，你腿已经很沉。老师说怕累怎么拿分，要求没达标的再跑一轮。','fitness','由科学开展体育锻炼和体质健康管理主题改编，训练次数为虚构。',[
@@ -569,7 +573,7 @@ const ALL=[
  ]),
  E('line','L','老师让班干部插到前面','老师让你去替全班打汤，直接喊你站到队伍前面。后面有人说凭什么，你端着空桶有点尴尬。','teacher','由公平对待学生和公正处理事务的主题改编。',[
   O('先问窗口怎么排，按他们的安排来','你把顺序问明白，少一点两头受气。',5,-3,.08),
-  O('按老师说的插过去，赶紧打完','汤打完了，后面的议论让你不太自在。',-3,10,.1),
+  O('按老师说的插过去，赶紧打完','汤打完了，后面的议论让你不太自在。',-3,10,.03,true),
   O('找同学帮我拎桶，我去正常排队','你不再一个人忙，也让顺序容易说清。',6,-4,.04)
  ]),
  E('forgetmoney','L','饭卡忘在另一件衣服里','轮到你刷卡时才发现饭卡没带。老师说这么大的人还丢三落四，你拿着餐盘站在窗口，肚子已经叫了。','food','由保障学生用餐和营养健康的主题改编。',[
@@ -630,7 +634,7 @@ const ALL=[
  ]),
  E('lateawake','N','醒了还在想中考','初三午休醒来，你脑子里一直过最近错的几道题。老师说午休不能翻书，可你又怕浪费这点时间。','psychology','由初中升学压力与情绪调节主题改编。',[
   O('把想补的题记个编号，下午再看','你把担心放进清单，先停一会儿。',6,-6,.02),
-  O('偷偷翻卷子，能多看一题是一题','你眼睛更累了，脑子也没休息下来。',-9,10,.14,true),
+  O('偷偷翻卷子，能多看一题是一题','你眼睛更累了，脑子也没休息下来。',-9,10,.14),
   O('先闭眼缓缓，课后找老师排重点','你不再靠不停加时间来回应焦虑。',8,-5,.03)
  ],'junior'),
  E('pressurecry','N','眼泪怎么突然掉下来','高三这一阵没考好，午休时你突然想哭。巡班老师问你是不是矫情，同桌悄悄把纸巾推过来。','counsel','由心理辅导支持和尊重学生感受的主题改编。',[
@@ -671,7 +675,7 @@ const ALL=[
  ]),
  E('movebooks','K','整摞书都让我抱','新练习册送到了，老师让你一个人抱去办公室。那一摞把视线都挡住了，前面还有几级楼梯。','safety','由校园实践劳动中的风险防范主题改编。',[
   O('分两趟拿，慢一点也得看见路','你把数量降下来，脚下终于看得清。',-5,-2,.04),
-  O('一口气抱走，别让老师等','你走得很紧张，胳膊也越来越酸。',-13,11,.18),
+  O('一口气抱走，别让老师等','你走得很紧张，胳膊也越来越酸。',-13,11,.03,true),
   O('叫个同学搭把手，各拿一半','你们把任务分开，少一点硬扛。',-3,-4,.03)
  ]),
  E('chores','K','卫生不合格，要写检讨','初三值日区被挑出两片纸屑，老师让你们每人写一千字检讨，今晚交。你想到还没动的作业就头大。','punishment','由适当教育惩戒及避免机械、过量惩罚的主题改编，字数为虚构。',[
@@ -692,7 +696,7 @@ const ALL=[
  ]),
  E('homeworkparent','T','又要家长签字批改','初三老师让家长今晚批完一整张卷子再签字。你爸妈有晚班，也看不懂那些几何题，你已经在想怎么开口。','homework','由不得要求家长批改义务教育作业的要求改编。',[
   O('问能不能我先订正，明天请老师看','你想把学习任务放回自己和课堂里。',-3,3,.12),
-  O('自己模仿签一下，先糊弄过去','事情暂时盖住了，你却更怕被发现。',-6,14,.35,true),
+  O('自己模仿签一下，先糊弄过去','事情暂时盖住了，你却更怕被发现。',-6,14,.35),
   O('如实说家里没空，商量别的反馈办法','你说明实际情况，不再自己猜着扛。',-2,-3,.08)
  ],'junior'),
  E('nightphone','T','晚上还要手机打卡','老师让大家晚上用手机拍作业、打卡背书。你的手机放在家长那里，拍照上传每次都要折腾好一阵。','phone','由不用手机布置或要求完成作业的要求改编。',[
@@ -842,7 +846,7 @@ const ROOMS=[
  {id:'sci',loc:'sci',n:'实验室',x:18,y:1,w:7,h:5,dx:21,dy:5,c:'#9cc0b2',out:1},
  {id:'nur',loc:null,n:'医务室',x:26,y:1,w:4,h:5,dx:27,dy:5,c:'#ece6da',out:1},
  {id:'wc',loc:null,n:'厕所',x:31,y:1,w:2,h:5,dx:31,dy:5,c:'#b3cadb',out:1},
- {id:'shop',loc:'shop',n:'小卖部',x:34,y:1,w:3,h:5,dx:35,dy:5,c:'#e8bb62',out:1},
+ {id:'shop',loc:'shop',n:'食堂',x:34,y:1,w:3,h:5,dx:35,dy:5,c:'#e8bb62',out:1},
  {id:'off',loc:'off',n:'教师办公室',x:1,y:9,w:8,h:5,dx:4,dy:9,c:'#c1aad0',out:-1},
  {id:'adm',loc:'adm',n:'年级办公室',x:10,y:9,w:7,h:5,dx:13,dy:9,c:'#a6b0cc',out:-1},
  {id:'mtg',loc:null,n:'心理辅导室',x:1,y:16,w:8,h:5,dx:4,dy:16,c:'#9a7a6c',out:-1},
@@ -872,13 +876,13 @@ const PHASES=[
  {n:'早读',t:450,end:479,dest:'cls7',k:2,tag:'M',lim:45},
  {n:'上课',t:480,end:525,dest:'pick',k:2,tag:'C',lim:40},
  {n:'课间',t:525,end:535,free:15,tag:'B'},
- {n:'午餐',t:720,end:755,dest:'cls7',k:1,tag:'L',lim:40},
+ {n:'午餐',t:720,end:755,dest:'shop',k:1,tag:'L',lim:40},
  {n:'午休',t:760,end:800,dest:'cls7',k:1,tag:'N',lim:35},
  {n:'下午课',t:810,end:855,dest:'pick',k:2,tag:'C',lim:40},
  {n:'课间',t:855,end:865,free:15,tag:'B'},
- {n:'值日',t:925,end:940,dest:'fld',k:1,tag:'K',lim:40},
+ {n:'值日',t:925,end:940,dest:'cls7',k:1,tag:'K',lim:40},
  {n:'自习',t:950,end:995,dest:'cls8',k:1,tag:'T',lim:40},
- {n:'放学前',t:995,end:1020,dest:'gate',k:2,tag:'F',lim:40},
+ {n:'放学前',t:995,end:1020,dest:'cls7',k:2,tag:'F',lim:40},
  {n:'出校门',t:1020,end:1050,dest:'exit',k:0,tag:'Z',lim:50}
 ];
 const exitOpen=()=>S&&S.ph===10;
@@ -891,7 +895,7 @@ function destName(){return S.dest==='fld'?'操场':S.dest==='exit'?'校门口':r
 function destPoint(){if(S.dest==='fld')return{x:29,y:17};if(S.dest==='exit')return{x:19,y:27.5};const r=roomById(S.dest);return{x:r.dx+.5,y:r.dy+.5}}
 function initWorld(){P={x:19,y:26.1,fx:0,fy:-1,moving:false};NPCS=[];for(let i=0;i<5;i++){const p=randTile(null);NPCS.push({type:'student',...p,spd:1.3+R()*.5,cool:0,bag:BAGS[i],tgt:null,stuck:0})}}
 function spawnParent(n,fast){for(let i=0;i<n;i++)NPCS.push({type:'parent',x:18.5+R(),y:26.4,spd:1.7,cool:0,life:18,tgt:null,stuck:0,detour:0})}
-function spawnPaper(){const src={x:P.x+(R()<.5?-6:6),y:P.y-4};S.papers.push({...src,vx:0,vy:0,wait:1.1,life:3,rot:0});toast('值班老师的批评通知来了，可以走开。')}
+function spawnPaper(){const src={x:P.x+(R()<.5?-6:6),y:P.y-4};S.papers.push({...src,vx:0,vy:0,wait:1.1,life:3,rot:0});toast('批评通知飞过来了，快躲开！')}
 function updNPC(n,dt){if(n.type==='parent'){n.life-=dt;if(n.life<=0){n.gone=true;return}}if(!n.tgt||Math.hypot(n.tgt.x-n.x,n.tgt.y-n.y)<.3)n.tgt=randTile(n,6);const dx=n.tgt.x-n.x,dy=n.tgt.y-n.y,L=Math.hypot(dx,dy)||1,s=n.spd*dt,m=moveEnt(n,dx/L*s,dy/L*s,.28);n.walk=(n.walk||0)+m*3;n.fx=dx/L;n.fy=dy/L;if(m<s*.3){n.stuck+=dt;if(n.stuck>.5){n.tgt=randTile(n,4);n.stuck=0}}else n.stuck=0;if(n.cool>0)n.cool-=dt}
 function atDest(){if(S.dest==='fld')return P.x>FIELD.x&&P.x<FIELD.x+FIELD.w&&P.y>FIELD.y&&P.y<FIELD.y+FIELD.h;if(S.dest==='exit')return P.y>MH-1.15;const r=roomById(S.dest);return Math.hypot(P.x-r.dx-.5,P.y-r.dy-.5)<1.05}
 function startPhase(i){S.ph=i;const ph=PHASES[i];AU.bell();S.t=ph.t;S.phT=0;S.arrived=false;S.late=false;S.left=ph.k||0;S.papers=[];autoPath=[];S.dest=ph.free?null:(ph.dest==='pick'?pick(['cls8','sci','cls7']):ph.dest);if(ph.free)spawnParent(1);banner(`${fmt(ph.t)}　${ph.n}`,ph.free?'喝口水，活动一下。':`去 ${destName()}`);hud();if(routeAuto&&S.dest)planRoute(false)}
@@ -902,8 +906,9 @@ function phaseLimit(){const ph=PHASES[S.ph];return ph.free||ph.lim}
 function update(dt){let ix=0,iy=0;if(keys.ArrowLeft||keys.a)ix--;if(keys.ArrowRight||keys.d)ix++;if(keys.ArrowUp||keys.w)iy--;if(keys.ArrowDown||keys.s)iy++;if(joy){const jx=(joy.x-joy.ox)/42,jy=(joy.y-joy.oy)/42,L=Math.hypot(jx,jy);if(L>.15){ix=jx/Math.max(1,L);iy=jy/Math.max(1,L)}}const L=Math.hypot(ix,iy);P.moving=L>.1||autoPath.length>0;if(L>.1){const nx=ix/Math.max(1,L),ny=iy/Math.max(1,L);P.fx=nx;P.fy=ny;walkT+=moveEnt(P,nx*4.3*dt,ny*4.3*dt,.3);if(!hintShown){hintShown=1;$('ctlhint').style.opacity=0}}
  NPCS.forEach(n=>updNPC(n,dt));NPCS=NPCS.filter(n=>!n.gone);const ph=PHASES[S.ph];S.phT+=dt;const nt=Math.min(ph.end,ph.t+Math.floor(S.phT/phaseLimit()*(ph.end-ph.t)));if(nt!==S.t){S.t=nt;hud()}
  S.paperT-=dt;if(S.paperT<=0){S.paperT=rint(24,36);spawnPaper()}for(let i=S.papers.length-1;i>=0;i--){const p=S.papers[i];if(p.wait>0){p.wait-=dt;if(p.wait<=0){const dx=P.x-p.x,dy=P.y-p.y,L=Math.hypot(dx,dy)||1;p.vx=dx/L*5;p.vy=dy/L*5}continue}p.x+=p.vx*dt;p.y+=p.vy*dt;p.life-=dt;p.rot+=dt*8;if(Math.hypot(p.x-P.x,p.y-P.y)<.55){S.papers.splice(i,1);return renderLose(NOTICE,'路上的批评通知','你被值班老师叫住，要求到办公室说明情况。')}else if(p.life<=0||p.x<0||p.y<0||p.x>MW||p.y>MH)S.papers.splice(i,1)}
- grace-=dt;if(grace>0)return;if(ph.free&&S.phT>=ph.free)return nextPhase();for(const n of NPCS){if(n.cool>0)continue;if(Math.hypot(n.x-P.x,n.y-P.y)<.65){n.cool=22;return openCase(drawCard('B'),n.type==='parent'?'走廊 · 值班老师':'走廊 · 同学',()=>{})}}
- if(ph.free)return;if(!S.arrived&&atDest())return arrive();if(!S.arrived&&!S.late&&S.phT>=ph.lim&&S.dest!=='exit'){S.late=true;openCase(LATE,'还在路上',()=>{const d=destPoint(),r=roomById(S.dest);P.x=d.x;P.y=d.y+(r?r.out:0);arrive()})}}
+ grace-=dt;if(grace>0)return;if(ph.free&&S.phT>=ph.free){toast('上课铃响了。');return nextPhase()}for(const n of NPCS){if(n.cool>0)continue;if(Math.hypot(n.x-P.x,n.y-P.y)<.65){n.cool=22;if(n.type==='student')n.tgt=randTile(n,8);return openCase(drawCard('B'),n.type==='parent'?'走廊 · 值班老师':'走廊 · 同学',()=>{})}}
+ if(ph.free){for(const id of ['off','adm']){const r=roomById(id);if(Math.hypot(P.x-r.dx-.5,P.y-r.dy-.5)<1.05&&!(S.doorCool[id]>S.phT)){S.doorCool[id]=S.phT+8;return openCase(drawCard('B'),r.n,()=>pushOut(r))}}return}if(!S.arrived&&atDest())return arrive();if(!S.arrived&&!S.late&&S.phT>=ph.lim&&S.dest!=='exit'){S.late=true;openCase(LATE,'还在路上',()=>{const d=destPoint(),r=roomById(S.dest);P.x=d.x;P.y=d.y+(r?r.out:0);arrive()})}}
+function pushOut(r){P.x=r.dx+.5;P.y=r.dy+.5+r.out*1.35;if(blocked(P.x,P.y,.3)){const p=randTile(P,2);P.x=p.x;P.y=p.y}}
 function planRoute(enable=true){if(!S||paused)return;if(enable)routeAuto=true;if(!S.dest){toast('现在是课间，可以自由活动。');return}const d=destPoint(),r=roomById(S.dest),gx=Math.floor(d.x),gy=Math.floor(d.y)+(r?r.out:0),sx=Math.floor(P.x),sy=Math.floor(P.y);const q=[[sx,sy]],prev=new Map([[`${sx},${sy}`,null]]);for(let i=0;i<q.length;i++){const[x,y]=q[i];if(x===gx&&y===gy)break;for(const[dx,dy]of[[1,0],[-1,0],[0,1],[0,-1]]){const nx=x+dx,ny=y+dy,k=`${nx},${ny}`;if(!prev.has(k)&&walkable(nx+.5,ny+.5)){prev.set(k,[x,y]);q.push([nx,ny])}}}if(!prev.has(`${gx},${gy}`)){toast('这条路暂时走不通，请用方向键绕一下。');return}const rev=[];let at=[gx,gy];while(at){rev.push({x:at[0]+.5,y:at[1]+.5});at=prev.get(at.join(','))}autoPath=rev.reverse();toast('沿走廊带你过去；拖动或按方向键可接管。')}
 function followRoute(dt){if(!autoPath.length)return;const d=autoPath[0],dx=d.x-P.x,dy=d.y-P.y,L=Math.hypot(dx,dy);if(L<.08){autoPath.shift();return}const step=Math.min(4.3*dt,L);P.fx=dx/L;P.fy=dy/L;walkT+=moveEnt(P,dx/L*step,dy/L*step,.3)}
 function toast(m){$('toast').textContent=m;$('toast').classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>$('toast').classList.remove('on'),2400)}
@@ -924,7 +929,7 @@ function renderStart(){
   <div class="mode" aria-label="选择学生身份"><button data-mode="junior" aria-pressed="${mode==='junior'}"><b>初三学生</b></button><button data-mode="senior" aria-pressed="${mode==='senior'}"><b>高三学生</b></button></div>
   <p class="flowline">早读 → 上课 → 课间 → 午餐 → 午休 → 下午课 → 课间 → 值日 → 自习 → 放学前 → 出校门</p>
   <button class="primary big-btn" id="go">07:30 进校门</button>
-  <p class="best">拖动屏幕移动，跟着指示走到下一个地点。<br>每个选项都会改变精力和压力，选择后显示变化。</p>
+  <p class="best">拖动屏幕、方向键/WASD，或手机左下角方向键移动，跟着黄色箭头走到下一个地点。<br>每个选项都会改变精力和压力，选择后显示变化。<br>白衣是同学，紫衣是值班老师；红色的“批评通知”飞来时要躲开。课间路过办公室门口会被叫进去。<br>Esc / P 暂停，事件选项按 1–3，Enter 继续。</p>
  </section>`;
  $('go').onclick=()=>{newRun(1);startGame()};
  document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{mode=b.dataset.mode;document.querySelectorAll('[data-mode]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.mode===mode)))});
@@ -932,7 +937,7 @@ function renderStart(){
 }
 function startGame(){
  $('startWrap').hidden=true;$('over').hidden=true;$('over').innerHTML='';$('game').hidden=false;$('modal').hidden=true;$('shade').hidden=true;$('pauseMsg').hidden=true;$('pauseBtn').textContent='暂停';$('pauseBtn').setAttribute('aria-label','暂停');
- keys={};joy=null;hintShown=0;$('ctlhint').style.opacity=1;AU.init();AU.bgmStart();syncAudioBtns();initWorld();paused=false;userPaused=false;grace=.5;resize();startPhase(0);
+ keys={};joy=null;hintShown=0;$('ctlhint').style.opacity=1;$('mobilePad').hidden=false;AU.init();AU.pause(false);AU.duck(false);AU.bgmStart();syncAudioBtns();initWorld();paused=false;userPaused=false;grace=.5;resize();startPhase(0);
  if(!running){running=true;last=performance.now();rafId=requestAnimationFrame(frame)}
 }
 function hud(){
@@ -940,14 +945,14 @@ function hud(){
  $('energyBar').style.width=S.energy+'%';$('energyNum').textContent=S.energy+'/100';$('energyMeter').setAttribute('aria-valuenow',S.energy);$('energyMeter').classList.toggle('danger',S.energy<=20);
  $('stressBar').style.width=S.stress+'%';$('stressNum').textContent=S.stress+'/100';$('stressMeter').setAttribute('aria-valuenow',S.stress);$('stressMeter').classList.toggle('danger',S.stress>=75);
  $('goal').textContent=ph.free?'课间：自由走动，铃响前小心被叫住。':(S.arrived?`${ph.n}中`:`目标：走到 ${destName()}`);
- $('flow').innerHTML=PHASES.map((p,i)=>`<span class="${i<S.ph?'done':i===S.ph?'now':''}">${p.n}</span>`).join('');const cur=$('flow').querySelector('.now');if(cur)cur.scrollIntoView({block:'nearest',inline:'center'});
+ $('flow').innerHTML=PHASES.map((p,i)=>`<span class="${i<S.ph?'done':i===S.ph?'now':''}">${p.n}</span>`).join('');const flow=$('flow'),cur=flow.querySelector('.now');if(cur)flow.scrollLeft=Math.max(0,cur.offsetLeft-flow.offsetLeft-(flow.clientWidth-cur.offsetWidth)/2);
 }
 function openCase(c,locName,after){
- if(!c){after&&after();return}if(S.dead||S.won)return;if(c.id!=='late')S.used.add(c.id);paused=true;joy=null;keys={};hud();const m=$('modal');
+ if(!c){after&&after();return}if(S.dead||S.won)return;if(c.id!=='late')S.used.add(c.id);paused=true;joy=null;keys={};releasePad();$('mobilePad').hidden=true;hud();const m=$('modal');
  // 选项打乱显示，游戏没有标出的正确答案。
  const options=c.ch.slice();for(let i=options.length-1;i>0;i--){const j=Math.floor(R()*(i+1));[options[i],options[j]]=[options[j],options[i]]}
- m.innerHTML=`<section class="sheet fade-in"><div class="sheet-head"><span>${fmt(S.t)} · ${esc(locName)}</span>${VO.ok?'<button class="speak" id="speakBtn">朗读</button>':''}</div><h2>${esc(c.ti)}</h2><p class="narr">${esc(c.tx)}</p><div class="choices">${options.map((x,i)=>`<button class="card" data-i="${i}"><span class="k">${'ABCD'[i]}</span><span class="t">${esc(x.l)}</span></button>`).join('')}</div><div id="res" aria-live="polite"></div></section>`;
- $('shade').hidden=false;m.hidden=false;m.scrollTop=0;m.querySelectorAll('.card').forEach(b=>b.onclick=()=>choose(c,options[+b.dataset.i],b,after));AU.duck(true);AU.click();
+ m.innerHTML=`<section class="sheet fade-in"><div class="sheet-head"><span>${fmt(S.t)} · ${esc(locName)}</span>${VO.ok?'<button class="speak" id="speakBtn">朗读</button>':''}</div><h2 id="eventTitle" tabindex="-1">${esc(c.ti)}</h2><p class="narr">${esc(c.tx)}</p><div class="choices">${options.map((x,i)=>`<button class="card" data-i="${i}"><span class="k">${'ABCD'[i]}</span><span class="t">${esc(x.l)}</span></button>`).join('')}</div><div id="res" aria-live="polite"></div></section>`;
+ $('shade').hidden=false;m.hidden=false;m.scrollTop=0;$('eventTitle').focus({preventScroll:true});m.querySelectorAll('.card').forEach(b=>b.onclick=()=>choose(c,options[+b.dataset.i],b,after));AU.duck(true);AU.click();
  if($('speakBtn'))$('speakBtn').onclick=()=>VO.speak(cardSpeech({...c,ch:options}));if(VO.auto)VO.speak(cardSpeech({...c,ch:options}));
 }
 function effectLabels(change){
@@ -955,14 +960,14 @@ function effectLabels(change){
 }
 function meterLoss(){return S.energy<=0&&S.stress>=100?'both':S.energy<=0?'energy':S.stress>=100?'stress':null}
 function choose(c,x,btn,after){
- if(btn.disabled||S.dead||S.won)return;document.querySelectorAll('#modal .card').forEach(b=>b.disabled=true);btn.blur();VO.stop();
+ if(btn.disabled||S.dead||S.won)return;document.querySelectorAll('#modal .card').forEach(b=>b.disabled=true);btn.classList.add('picked');VO.stop();
  const before={energy:S.energy,stress:S.stress};S.energy=clamp(S.energy+x.energyDelta,0,100);S.stress=clamp(S.stress+x.stressDelta,0,100);const change={energy:S.energy-before.energy,stress:S.stress-before.stress};hud();
  const cause=meterLoss();if(cause)return renderLose(c,`${PHASES[S.ph].n} · ${x.l}`,cause==='both'?'精力已经耗尽，压力也到了极限。':cause==='energy'?'精力已经降到 0，今天先到这里。':'压力已经达到 100，今天先到这里。',cause,change);
  const eliminated=!!x.rep||(x.p!=null&&R()<x.p);
  if(eliminated)return renderLose(c,`${PHASES[S.ph].n} · ${x.l}`,x.z,'event',change);
  if(x.skip)S.skips.push(c.ti);
  hud();$('res').innerHTML=`<div class="result fade-in"><p class="narr">${esc(x.r||'这次你没有被留下。')}</p>${effectLabels(change)}<button class="go" id="next">继续</button></div>`;
- $('next').onclick=()=>{VO.stop();AU.duck(false);$('modal').hidden=true;$('shade').hidden=true;paused=userPaused;grace=1.2;hud();after&&after()};$('res').scrollIntoView({behavior:'smooth',block:'nearest'});
+ $('next').onclick=()=>{VO.stop();AU.duck(false);$('modal').hidden=true;$('shade').hidden=true;$('mobilePad').hidden=false;paused=userPaused;grace=1.2;hud();after&&after();if($('modal').hidden&&!$('game').hidden)$('cv').focus({preventScroll:true})};$('next').focus({preventScroll:true});$('res').scrollIntoView({behavior:'smooth',block:'nearest'});
 }
 function renderLose(c,what,reason,cause='event',change=null){
  if(S.dead||S.won)return;running=false;if(rafId)cancelAnimationFrame(rafId);rafId=null;S.dead=true;S.lossCause=cause;paused=true;autoPath=[];keys={};joy=null;AU.bgmStop();AU.duck(false);AU.doom();VO.stop();
@@ -979,7 +984,8 @@ function renderWin(){
  $('tomorrow').onclick=()=>{newRun(S.day+1);startGame()};$('again').onclick=renderStart;o.scrollTop=0;
 }
 
-function setUserPause(v){userPaused=v;AU.pause(v);if(v)VO.stop();keys={};joy=null;if($('modal').hidden)paused=v;$('pauseMsg').hidden=!v;$('pauseBtn').textContent=v?'继续':'暂停';$('pauseBtn').setAttribute('aria-label',v?'继续':'暂停');hud()}
+function releasePad(){document.querySelectorAll('#mobilePad .held').forEach(b=>b.classList.remove('held'))}
+function setUserPause(v){userPaused=v;AU.pause(v);if(v)VO.stop();keys={};joy=null;releasePad();if($('modal').hidden)paused=v;$('pauseMsg').hidden=!v;$('pauseBtn').textContent=v?'继续':'暂停';$('pauseBtn').setAttribute('aria-label',v?'继续':'暂停');hud();if(v)$('resumeBtn').focus({preventScroll:true});else if($('modal').hidden)$('cv').focus({preventScroll:true});else ($('next')||$('eventTitle'))?.focus({preventScroll:true})}
 /* 繪圖 */
 function resize(){const st=$('stage');if(!st)return;const r=st.getBoundingClientRect();dpr=Math.min(2,window.devicePixelRatio||1);
   cvW=Math.max(1,r.width);cvH=Math.max(1,r.height);const cv=$('cv');cv.width=Math.round(cvW*dpr);cv.height=Math.round(cvH*dpr);
@@ -1080,16 +1086,23 @@ function draw(){
 function frame(ts){if(!running)return;const dt=Math.max(0,Math.min(.05,(ts-last)/1000||0));last=ts;if(!paused){followRoute(dt);update(dt)};draw();if(running)rafId=requestAnimationFrame(frame)}
 function bindInput(){
   const cv=$('cv');
-  cv.addEventListener('pointerdown',e=>{autoPath=[];if(paused)return;cv.setPointerCapture(e.pointerId);const r=cv.getBoundingClientRect();joy={id:e.pointerId,ox:e.clientX-r.left,oy:e.clientY-r.top,x:e.clientX-r.left,y:e.clientY-r.top}});
+  cv.tabIndex=0;cv.addEventListener('pointerdown',e=>{autoPath=[];if(paused||joy)return;try{cv.setPointerCapture(e.pointerId)}catch{}const r=cv.getBoundingClientRect();joy={id:e.pointerId,ox:e.clientX-r.left,oy:e.clientY-r.top,x:e.clientX-r.left,y:e.clientY-r.top}});
   cv.addEventListener('pointermove',e=>{if(!joy||e.pointerId!==joy.id)return;const r=cv.getBoundingClientRect();joy.x=e.clientX-r.left;joy.y=e.clientY-r.top});
   const end=e=>{if(joy&&e.pointerId===joy.id)joy=null};cv.addEventListener('pointerup',end);cv.addEventListener('pointercancel',end);
   const K={ArrowLeft:1,ArrowRight:1,ArrowUp:1,ArrowDown:1,a:1,d:1,w:1,s:1,A:1,D:1,W:1,S:1};
-  addEventListener('keydown',e=>{autoPath=[];if($('game').hidden)return;if(K[e.key]){if(!$('modal').hidden)return;keys[e.key.length===1?e.key.toLowerCase():e.key]=true;e.preventDefault()}
-    if(e.key==='p'||e.key==='Escape'){if($('modal').hidden)setUserPause(!userPaused)}});
+  addEventListener('keydown',e=>{if($('game').hidden)return;if(K[e.key]){autoPath=[];if(!$('modal').hidden||userPaused)return;keys[e.key.length===1?e.key.toLowerCase():e.key]=true;e.preventDefault()}
+    if((e.key.toLowerCase()==='p'||e.key==='Escape')&&!e.repeat){e.preventDefault();setUserPause(!userPaused)}});
+  // 事件和暂停窗口：1–3 选项、Enter 继续、Tab 只在窗口内循环
+  addEventListener('keydown',e=>{if($('game').hidden||e.repeat)return;const root=!$('pauseMsg').hidden?$('pauseMsg'):!$('modal').hidden?$('modal'):null;if(!root)return;
+    if(e.key==='Tab'){const nodes=[...root.querySelectorAll('button:not([disabled]),a[href]')].filter(n=>n.getClientRects().length);if(!nodes.length)return;const first=nodes[0],lastN=nodes[nodes.length-1];if(e.shiftKey&&(document.activeElement===first||!nodes.includes(document.activeElement))){e.preventDefault();lastN.focus()}else if(!e.shiftKey&&(document.activeElement===lastN||!nodes.includes(document.activeElement))){e.preventDefault();first.focus()}}
+    if(root===$('modal')){if(/^[1-4]$/.test(e.key)){const b=root.querySelectorAll('.card')[Number(e.key)-1];if(b&&!b.disabled){e.preventDefault();b.click()}}else if(e.key==='Enter'&&document.activeElement?.tagName!=='BUTTON'){const next=$('next');if(next){e.preventDefault();next.click()}}}});
   addEventListener('keyup',e=>{keys[e.key.length===1?e.key.toLowerCase():e.key]=false});
-  addEventListener('blur',()=>{keys={};joy=null});
-  document.addEventListener('visibilitychange',()=>{if(document.hidden&&!$('game').hidden&&$('modal').hidden)setUserPause(true)});
+  addEventListener('blur',()=>{keys={};joy=null;releasePad()});
+  document.addEventListener('visibilitychange',()=>{if(document.hidden&&!$('game').hidden&&!userPaused)setUserPause(true)});
   $('pauseBtn').onclick=()=>setUserPause(!userPaused);
+  $('resumeBtn').onclick=()=>setUserPause(false);
+  $('homeBtn').onclick=()=>{if(confirm('返回首页会结束今天这一局，确定离开？')){setUserPause(false);renderStart()}};
+  $('mobilePad').querySelectorAll('button').forEach(button=>{const dir=button.dataset.dir;button.addEventListener('pointerdown',e=>{if(paused)return;e.preventDefault();autoPath=[];try{button.setPointerCapture(e.pointerId)}catch{}keys[dir]=true;button.classList.add('held')});const end=()=>{keys[dir]=false;button.classList.remove('held')};['pointerup','pointercancel','lostpointercapture'].forEach(t=>button.addEventListener(t,end))});
   $('sndBtn').onclick=()=>{AU.init();AU.setOn(!AU.on);syncAudioBtns()};
   $('voBtn').onclick=()=>{VO.setAuto(!VO.auto);syncAudioBtns()};
   syncAudioBtns();

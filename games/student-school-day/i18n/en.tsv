@@ -335,7 +335,6 @@ e57cced4ed	The countdown board loses another day
 d20412b30b	Borrow my desk mate’s book and quickly fill in the blanks
 50001fd51b	Cleaning duty
 962fedfd94	The teacher on duty gets physical with you while checking discipline, saying otherwise you won’t remember. You look at the office door, wanting to find help, but afraid of being called a snitch.
-a0fb44ff61	A criticism notice from the teacher on duty is coming; you can step away.
 042fd6cb2d	Stop and call the teacher to look at this power strip
 9d5fd34385	Sneak a look at the paper; every extra question counts
 23f8869d3a	Stay stiff until the photo’s taken; don’t add talking back to the list
@@ -521,7 +520,6 @@ a324975712	The lab equipment seems faulty
 7e0164b39d	They want to know how much my family earns too?
 46e4fc75b6	Your family said today’s pick-up might change, and you want to call to check. Phones are kept centrally; the teacher says you get it back after school, but you’re afraid you won’t reach anyone by then.
 e62de650b8	A teacher surnamed Xu at Suzhou Boya Experimental School beat 25 students who missed their target score in the monthly English test with the wooden handle of a broom.
-bf7d94f1b6	Tuck shop
 b621a280a2	Quietly remind the teacher the bell has gone
 3302d770c9	Say quietly that I’ll correct my mistakes; please don’t hit
 5e5d0050c9	Say quietly I can’t sleep, but I’ll stay quiet
@@ -567,7 +565,6 @@ df2c9ff1e9	Adapted from news reports
 a222ec3515	Get my desk mate to have a look, and straighten out the formula first
 05ffaa27d7	The photos are scheduled in, and rest is squeezed a bit more.
 1debe3dfe8	Drag the screen to move · arrow keys on a keyboard
-e70a1b18fa	Drag the screen to move, and follow the arrow to the next place.
 bca40da967	Grab the broom and get on with it; saying more sounds like slacking
 de9ec71937	Show the teacher how long yesterday took; this really doesn’t fit
 18610248e2	Show the teacher this week’s schedule and explain there isn’t enough time
@@ -1083,3 +1080,20 @@ cef78d8bb7	In May 2022, a teacher surnamed Ma at Ludian County No. 2 Middle Scho
 00bc3efbc8	The board is wiped before I finish copying
 c26e383aaf	Five teachers at Longxi Middle School disciplined students in simple, crude ways with excessive punishment, amounting to corporal punishment.
 da49534e24	, then see the real case behind it.
+db079885ec	Esc / P to pause, 1–3 to pick an option, Enter to continue.
+eeb6b6b769	The bell for class is ringing.
+24034a2154	Options: 1–3 · Enter to continue
+5f7a8f52e2	Move up
+247bc78d83	Move down
+162e9aef9b	Move right
+658a272f0d	Move left
+bb51eccb48	A criticism notice is flying at you, dodge it!
+1ceefa41bb	Drag the screen, use the arrow keys/WASD, or the arrow pad at the bottom left on a phone, and follow the yellow arrow to the next place.
+6ef704c2a2	Arrow keys / WASD to move · Esc / P to pause
+45d5dfcbe3	Time and school events are paused.
+3023d2a8f4	Students wear white, teachers on duty wear purple; dodge the red “criticism notices” flying at you. Walking past an office door during a break gets you called in.
+4f014fa726	Move direction
+3d798cf4b8	Continue the day
+0851681d68	Go
+c3cc62d33c	Going back to the start page ends today's round. Leave anyway?
+a203225b03	Canteen

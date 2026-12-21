@@ -335,7 +335,6 @@ e57cced4ed	Die Countdown-Tafel zählt wieder einen Tag weniger
 d20412b30b	Das Heft vom Banknachbarn leihen und schnell die Lücken füllen
 50001fd51b	Putzdienst
 962fedfd94	Die Aufsichtslehrkraft wird bei der Disziplinkontrolle handgreiflich und sagt, sonst merkst du es dir nicht. Du schaust zur Bürotür und willst Hilfe holen, hast aber Angst, als Petze zu gelten.
-a0fb44ff61	Eine Rüge der Aufsichtslehrkraft fliegt heran; du kannst ausweichen.
 042fd6cb2d	Anhalten und die Lehrkraft wegen der Steckdosenleiste rufen
 9d5fd34385	Heimlich ins Blatt schauen, jede Aufgabe mehr zählt
 23f8869d3a	Steif bleiben, bis das Foto gemacht ist; nicht noch Widerworte dazu
@@ -521,7 +520,6 @@ a324975712	Die Laborgeräte scheinen kaputt zu sein
 7e0164b39d	Wie viel meine Familie verdient, geht sie auch etwas an?
 46e4fc75b6	Zu Hause hieß es, das Abholen heute könnte sich ändern, und du willst anrufen, um sicherzugehen. Die Handys werden gesammelt aufbewahrt; die Lehrkraft sagt, nach der Schule bekommst du es zurück, aber du hast Angst, dann niemanden mehr zu erreichen.
 e62de650b8	Eine Lehrkraft namens Xu an der Boya-Versuchsschule in Suzhou (Anhui) schlug 25 Schüler, die im monatlichen Englischtest ihr Ziel verfehlt hatten, mit dem Holzstiel eines Besens.
-bf7d94f1b6	Kiosk
 b621a280a2	Die Lehrkraft leise daran erinnern, dass schon Pause ist
 3302d770c9	Leise sagen, dass ich die Fehler verbessere – bitte nicht schlagen
 5e5d0050c9	Leise sagen, dass ich nicht schlafen kann, aber still bleibe
@@ -567,7 +565,6 @@ df2c9ff1e9	Nach Presseberichten
 a222ec3515	Den Banknachbarn draufschauen lassen und erst die Formel klären
 05ffaa27d7	Das Fotografieren ist eingeplant, und die Pause wird noch etwas knapper.
 1debe3dfe8	Zum Bewegen über den Bildschirm ziehen · Pfeiltasten auf der Tastatur
-e70a1b18fa	Zieh über den Bildschirm, um dich zu bewegen, und folge dem Pfeil zum nächsten Ort.
 bca40da967	Den Besen nehmen und loslegen; wer viel redet, gilt als faul
 de9ec71937	Der Lehrkraft zeigen, wie lange es gestern gedauert hat – das passt wirklich nicht
 18610248e2	Der Lehrkraft den Wochenplan zeigen und erklären, dass die Zeit nicht reicht
@@ -1083,3 +1080,20 @@ cef78d8bb7	Im Mai 2022 bestrafte eine Lehrkraft namens Ma an der Mittelschule Nr
 00bc3efbc8	Die Tafel wird gewischt, bevor ich fertig abgeschrieben habe
 c26e383aaf	Fünf Lehrkräfte der Longxi-Mittelschule erzogen Schüler mit groben, simplen Methoden und überzogenen Strafen, was Körperstrafe darstellte.
 da49534e24	, dann sieh dir den echten Fall dahinter an.
+db079885ec	Esc / P pausiert, 1–3 wählt eine Option, Enter geht weiter.
+eeb6b6b769	Es klingelt zum Unterricht.
+24034a2154	Optionen: 1–3 · Enter zum Weitergehen
+5f7a8f52e2	Nach oben gehen
+247bc78d83	Nach unten gehen
+162e9aef9b	Nach rechts gehen
+658a272f0d	Nach links gehen
+bb51eccb48	Eine Rüge fliegt auf dich zu, weich aus!
+1ceefa41bb	Zieh über den Bildschirm, nutze Pfeiltasten/WASD oder auf dem Handy das Steuerkreuz unten links, und folge dem gelben Pfeil zum nächsten Ort.
+6ef704c2a2	Pfeiltasten / WASD zum Gehen · Esc / P pausiert
+45d5dfcbe3	Zeit und Ereignisse in der Schule sind angehalten.
+3023d2a8f4	Schüler tragen Weiß, Aufsichtslehrer Lila; weich den roten „Rügen“ aus, die auf dich zufliegen. Wer in der Pause an einer Bürotür vorbeigeht, wird hereingerufen.
+4f014fa726	Bewegungsrichtung
+3d798cf4b8	Den Tag fortsetzen
+0851681d68	Los
+c3cc62d33c	Zurück zur Startseite beendet die heutige Runde. Trotzdem verlassen?
+a203225b03	Kantine

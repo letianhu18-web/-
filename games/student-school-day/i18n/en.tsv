@@ -1,6 +1,7 @@
 437b4c38b6	07:30 through the school gate
-15df2442dd	100 school situations, adapted from public cases, education documents and news reports.
+2a9cf85d9c	122 school situations, adapted from public cases, education documents and news reports.
 8aa7f90144	In July 2021, a teacher surnamed Li at Huhaitang Middle School in Jinhua and two teachers at Jinhua No. 4 Middle School took part in banned paid tutoring.
+db079885ec	Esc / P to pause, 1–3 to pick an option, Enter to continue.
 0d72b6a956	{0} in progress
 87229fdc30	{0} student · {1} · {2}
 bc57f01cee	{0} student · day {1} · {2}
@@ -8,16 +9,21 @@ c6bcb2fcc5	{0} student · day {1} · out of the gate at {2}
 58cbb9fe30	Even “for your own good” doesn’t mean hitting
 564bfb76dd	“You just don’t fit in”
 348b0c0b26	“I saw what just happened”
+3d142f5b8d	A “voluntary” cram lesson after school
 32e9519717	Reading out marks one by one
 22d1f3adbd	One person left, the whole group sweeps again
 3a6ebfd454	Carry them all in one go; don’t keep the teacher waiting
 0f20bc0819	It hurts every time you open your mouth, so your morning reading is quieter. The teacher comes over and knocks on your desk: “You’re the only one I can’t hear. Gaming again last night?”
 7478f90100	A book that isn’t for class gets taken away
 d9a298b957	Copy it out over and over; do the other homework tonight
+133ff119f3	Three columns for every wrong answer
 6a5b806055	Even before seven counts as late
+46d17b19f0	Three tasks squeezed into twenty minutes
 8dc10fc1b8	Sanming No. 1 Middle School confirmed that the head of its junior section had spoken inappropriately to students.
+f8dd464c5b	Rush all three and do a bit of each
 14f4569aeb	Class
 a47cc777a0	Really needing the toilet during class
+eeb6b6b769	The bell for class is ringing.
 e64245ffdf	The bell has already rung and you’re still in the corridor. The teacher on duty stops you, and the students behind you are hurrying to class too.
 e1764cd54f	Afternoon lessons
 8b9df6f13e	Stretch at the break first, then say something
@@ -26,19 +32,30 @@ da468dc97a	At the break, tell your family clearly that you can’t see the board
 9bf8ee478e	At the break, take the report card and talk to the teacher again
 f7c6cbf85f	Ask my desk mate at the break, so I know where I’m stuck
 c4a83056cf	Ask the teacher at the break whether they could tell me privately next time
+80ba14653c	Ask the teacher after class how far off I am and which subjects I can catch up on
 20f4e4c091	At the break, ask where the video was posted, then talk it over at home together
 acaa4f3a37	Keep replying, promise I’ll make the top ten next time
 9db2f5e70a	Don’t push into the crowd; report again with a classmate
 4e4eab2be7	Too scared to ask; imagine the worst all the way
-91b42ee4ab	Say plainly that I feel unwell; ask a classmate to come to the school clinic
 5734099be9	Stop explaining, just eat the rice
+72ff0b28fd	Do both sheets at once and take home what I don’t finish
+f815d8dc9d	Two teachers both claim this lesson
+5897425cc2	You get through both, but you still owe the form teacher an explanation.
 a6ec3d3991	Put my hand up and walk through how I worked it out
+b7ac53306a	Signal with a raised hand and ask the counter for another spoon
+807eb3f21e	Raise my hand and ask the teacher for a new cap
 834d0ceaa8	Just nod too, and stew over it alone at home
 2485385669	You’ve gone through your bag twice: your Chinese textbook really isn’t there. The teacher is already at your row, saying a graduating class can’t even bring its books.
 928c07a9be	A phone rings in your bag
+d97c5860ee	Book piles that are too high get cleared away
+3a05f9e2b9	Your books have somewhere to go, but the teacher says to ask the form teacher first.
+35eded7904	Your books aren’t cleared away, but you sit with your legs tucked up all afternoon.
 b90cbda38f	Someone who knows your situation helps explain the reason clearly.
 d72429b874	The argument is stuck, and you feel even worse.
+24034a2154	Options: 1–3 · Enter to continue
 4b3ce64510	It’s covered up for now, but you’re more afraid of being found out.
+c1b227a4ce	A twenty-five-minute nap break
+a582733933	Twenty minutes later, all three are only half done.
 413a569cce	Hand it in; don’t start trouble first thing in the morning
 5c450bd622	You’re back in the classroom, but feel a bit shaky in the afternoon.
 0af9fa28fe	You’re not even home yet, and you’ve scared yourself all the way.
@@ -61,6 +78,7 @@ c4be2b5ad7	Who’s picking me up today?
 8eb352f1e9	The job’s done, but walking is harder now.
 f5bb97e93b	Grab it back and say it’s mine
 328cce3a36	Head down and keep scrolling; I’m used to sitting anyway
+860ff033a5	Keep my head down and think: that’s just how it is
 323c402a04	Extra running before the PE entrance exam
 468c41b103	PE turns into going over test papers again
 13aaad83da	Your exercise book is thrown back on the desk, with “attitude problem” in red pen. You worked it out three times; you just kept using the wrong formula.
@@ -76,12 +94,13 @@ f47d7a2230	For now you just want less conflict, but you’re still tense inside.
 aac6f6e4f7	You’re not surrounded alone any more, and there’s time to talk.
 b8e036d5a3	You’re not on your own any more; you found someone to be with you.
 36596eb4d9	You stop answering anxiety by just piling on more hours.
-642a27ae93	You don’t decide in a rush under pressure; you’ll talk it over with someone.
 d0785f66ba	You don’t want to face this conversation alone as it gets heavier.
+1853d7d2fc	You don’t want one remark to overturn your whole plan.
 b1e7dd8273	You don’t want to waste food, and you want the right portion.
 e0db6318d2	You don’t want to be left out, but you feel a bit pushed along.
 5403385686	You don’t have to say it all at once; you took a small first step.
 e9465fd31e	You don’t have to say everything perfectly; someone is willing to listen.
+164a732db7	You rush between the two and do neither properly.
 aca80c6f39	You ask for a little time to write it down later, sounding a bit rushed.
 9b6c7a62bc	You got a little time to eat lunch properly.
 1da4c32096	You try to get this small thing done without pushing into the queue again.
@@ -89,15 +108,18 @@ aca80c6f39	You ask for a little time to write it down later, sounding a bit rush
 1336526fbe	You stop going round in circles and make a little progress again.
 2237563fc4	First you make clear what wasn’t done well, so there’s less guessing.
 8eae95aca1	You’ll check the conditions together when you’re not in a hurry.
+8e7a131cea	You plan to spell out exactly what’s wrong with the schedule.
+3fa31325a9	You’ll work out the times and hand them in, but today you still haven’t slept enough.
 7c57df6fe6	You’ll sort out how the time is spent, and eat properly first.
 790970d041	You try to bring it back to specific people and things.
 b06e5b3fe3	You want to say thank you, but with less pressure to chip in money.
 e0b026b506	You split the work up, so there’s less to carry alone.
 00e13e8b49	You say out loud what you all need.
 28e8080fee	You spell out the work and plan to fill in what’s missing.
-1d4e4e0808	Your group has cleaned half the room when someone grabs their bag and leaves. The teacher says nobody leaves, everyone cleans it all again, and everyone left looks at you, the group leader.
+8515b73d58	Your group has cleaned half the room when someone grabs their bag and leaves. The teacher says nobody leaves, everyone cleans it all again, and everyone left looks at you, since you’re the group leader.
 936ed13874	You try to leave a graduation keepsake that doesn’t need everyone to chip in.
 b3b4cf0e0c	You asked about what everyone was wondering, and will keep checking.
+b5b099b9ef	You keep your sleep, but if they check a page you didn’t finish, who knows.
 f46d685914	You protected your privacy, but still worry about being asked for details.
 695121809c	You kept time to decide and will talk it over at home.
 1096fe3833	You stop to explain what happened; the teacher sends you to class first.
@@ -108,6 +130,8 @@ ab414d9c05	You get through morning reading first and plan to explain properly.
 b87066c3f9	You sort out this meal first and remember what to make up.
 caec28ddc9	You get through this lesson first and plan to find someone who will listen.
 46640fd32b	First you check what the form is for, then think about how to fill it in.
+bad99c1802	You check what the paper is for first; the form teacher doesn’t give a straight answer.
+c1922fcbda	You get away from the danger first, then explain why.
 02c74c7920	You end the argument first, and remember to ask how to get it back.
 b9a5a87710	You stop the tug-of-war first and plan to agree together on how it’s kept.
 4b916cb37e	You give your body a little room to move first, then think about how to say it.
@@ -115,17 +139,20 @@ b9a5a87710	You stop the tug-of-war first and plan to agree together on how it’
 fd2a3e7481	First you sort out the tools, then wipe the last line clean.
 174aef4349	You let the person in charge deal with the equipment instead of putting it off.
 288d866154	You explain how the surroundings affect you first, hoping it’s fixed early.
+2beb242f60	You write a score you think is realistic, and get ready to be talked to alone tomorrow.
+a59aae5688	You set out where you lost marks; the head of year isn’t very pleased.
 929942435b	You’re ready to give up the whole evening, and just thinking about it is tiring.
+0a2942df1f	You’ll let your working speak for you, without a stand-off in class.
 92cd6d99d0	You’ll find out how far it has spread, so it doesn’t keep hanging over you.
 6b36466f3e	You’ll get your family to help explain the details.
 5101e2b8dc	You’ll talk about specific things, not just say you don’t want to switch.
 797e86cd57	You’ll adjust your evening plans; today is still a bit tiring.
 0a91a3238a	You’ve just planned tonight’s work when the teacher hands out another paper: do it all, hand it in tomorrow. Your bag is already stuffed, and the more you look, the less time for sleep you see.
 820fe85869	You’ve just taken out a steamed bun when the teacher says no eating during morning reading. Your stomach is empty, and next is a two-hour double lesson.
+ff373051f8	You’ve only just put your head down when the teacher calls you to the office to help staple exam papers, saying it’ll only take ten-odd minutes. The first lesson this afternoon is a test, and you didn’t sleep enough last night either.
 12657eee04	You try to keep one test paper apart from who you are.
 170d65e2c1	You manage to say it, palms sweating.
 cb969dd591	You try to end the conflict in front of you, voice shaking a little.
-70e76386a5	You’ve had your head on the desk so long at nap time that your arm has gone numb, and you want to shift. The teacher just said anyone who sits up hasn’t rested. You stare at the edge of the desk, hesitating.
 4b4f1c6ae2	You’ve filled the whole evening again; thinking of the rankings makes your heart race.
 674035c073	You squeezed another task into the evening; you’re already a bit tired.
 6618f0d30e	You stand in the breeze for a while, and the body that sat all morning loosens a little.
@@ -133,6 +160,7 @@ a7fc184dd7	You and your desk mate solved a question the same way, and the teache
 15bd529472	You’re back in your seat, mouth still terribly dry.
 21dc507366	Sitting in your seat, the worry about going home grows and grows.
 12b581c88b	You sit in the back row, and the projector is glaring. The teacher says seats go by marks: get your marks up first, then you can move. Half a page of your notes is already blank.
+25a6258f0f	You wait a bit longer, and the teacher grumbles that you’re dawdling.
 5898140840	You asked one more question and understood a little more.
 c0bf09a23a	You try to carry on the experiment with safe equipment.
 0aa8387e6a	You try to explain clearly what your body needs, and wait for a clear answer.
@@ -146,9 +174,12 @@ c0bf09a23a	You try to carry on the experiment with safe equipment.
 d1dff63fe0	You’re afraid of falling behind, but your body is getting more and more tired.
 7ce82f83c7	You want a way to rest that doesn’t disturb anyone else.
 ee2acd3859	You want to sort out what matters most first, and chase less at random.
+12b9d2dc92	You want to find out whether an invitation is allowed before deciding whether to ask.
 9e1301d215	You want to limit how far it spreads first, and say exactly what it’s about.
 11eec3d6a9	You want to go to the counselling room to talk about your recent anxiety, but you’re afraid the teacher will then tell the class you have “mental problems”. Right now there’s no one queuing at the door.
+52c89946c0	You want to understand the rule itself, not be ruled out by one remark.
 63cdf1dee2	You want to explain clearly instead of carrying it alone.
+bef616d47a	You want to base your analysis on the paper; the head of year says then come back after school.
 984d0c6a65	You want to plan both your study tasks and your rest more concretely.
 3080c099a5	You want to bring the study tasks back to yourself and the classroom.
 dcd292d251	You want to turn a forgotten book into a problem you can solve today.
@@ -159,6 +190,7 @@ dcd292d251	You want to turn a forgotten book into a problem you can solve today.
 db415d3a2c	You want to know what to improve, not just run more and more anxiously.
 544adbddc4	You want to know how to learn it, not just take the test again.
 7c0dffd93a	You want the pressure to end, but you curl up tighter and tighter inside.
+0d66e9f64b	You want to understand the choice yourself, not have it decided by one remark.
 4f5a288adc	You want another adult to know what’s going on.
 e9d6be1f1e	You want your study tasks in an order you can actually finish.
 6a73289175	You want them to see how many tasks you’re already carrying.
@@ -178,10 +210,16 @@ cf8367639e	You got help, and avoided getting drawn in alone.
 cc158c982d	You found a way to take part without it all landing on you.
 af1d08af77	You found a way to contact home without grabbing your phone.
 48c722ea17	You admit you forgot it, and found a way to follow today’s lesson.
+d23e9881a7	You turn a vague piece of advice into concrete numbers.
+99141a8121	You turn a label into a few questions that can be answered.
+035ec4389e	You hand back a task that isn’t yours; your mum is a bit annoyed.
+9b0dbb273a	You lay out both arrangements, but you still end up rushing.
 13d8b309c4	You hand the task back to be done in a safe way.
+4bcdbd92a5	You make clear what you know and what you don’t; the group leader makes a note.
 562ffcab88	You keep the information, and don’t let anxiety sign you up on the spot.
 044c7b2f7c	You lay out your interests and your studies, looking for a plan you can manage.
 db1584b0c1	You tell someone who can deal with it exactly where it is and what’s happening.
+900bcbfb72	You hand the clash to someone who can sort it out, and wait for the result.
 b68a8e7d42	You lay out who does what and hope everyone sticks to it.
 3bb82b96bd	You say the pressure out loud; at least you don’t have to pretend you’re fine.
 8baf13e457	You explain the reason clearly, hoping it’s dealt with case by case.
@@ -207,34 +245,42 @@ ed923ac295	You bring your focus back to the question and try not to follow the l
 e014b8fa1d	You said out loud that you need to see the lesson clearly.
 5ab70af05c	You put the problem on the table instead of forcing yourself to take it on.
 cb411cd7ef	You hold back the tears, but your chest still feels tight.
+6ed66eca5b	You say what your eyes need, and wait for the teacher’s answer.
 dc20918aa1	You passed your stress on to a classmate, and still feel uneasy.
 0e56c934d3	You gave the answer backwards, and someone at the back laughs. The teacher adds a sarcastic remark; you don’t know whether to sit or stand, and your face burns.
 63a50ba0d0	You separate clearly what you can help with and what you don’t want to do.
+6718bad2e4	You explain your situation, and the teacher goes to find someone else.
 41f205d8f3	You make your wishes clear, still a bit nervous.
 0e3643d7bf	You turn the demand into a specific scope, with less blind copying.
+7527989004	You narrow the demand down to the real problem.
 eeea5f0e16	You say briefly and clearly what needs checking.
 d49ca6b4dd	You take the blame on yourself and feel even more wronged.
 6bbace9a6f	You put your physical safety first and stop holding out alone.
+453130e34f	You explain how you feel, and the teacher lets you go out first.
 4f40efff09	You said where your limit is, but your heart keeps pounding.
 c83f8859d3	You shared this little thing lightly.
-e9fe918348	You keep this mealtime for yourself.
+dfc266d560	You keep this mealtime for yourself, but the call-out in the group chat keeps hanging over you.
 681ec660c6	You put the question away, and at least agreed on time to rest.
 cafe9abb0c	You explain the amount problem, hoping it won’t repeat every day.
 77b6c61d75	You narrowed the problem down to one specific step and finally spoke up.
 479d92c4c8	You ask about the order, so you’re squeezed from both sides a bit less.
 98a38d46e5	You say your concerns up front, hoping to know the limits of the conversation.
+227b68c446	You leave the work at height to people with the right equipment; the teacher says then it waits until tomorrow.
+27d994cae0	You take the bin out to empty it and spot a hornets’ nest in the tree beside the rubbish point, with a few hornets circling the bin. The teacher shouts from upstairs to hurry up and come back.
 117c8bc942	You mop your way to the corner of the classroom, where a power strip lies on the floor. The teacher at the door says hurry up and mop everything, not noticing this patch is already wet.
+c6fbde82c8	You stop as the procedure says, and the group next to you passes over a cap.
 45d4a1163c	You check against the book, and don’t treat guesses as facts.
+6d8a15511b	You suggest a way that doesn’t eat into the nap, and wait for the teacher’s reply.
 1521cd245e	You suggest a way to check whether you’ve understood.
 6dfdedb3eb	You named a specific direction, hoping to talk the choice through.
 64c10191fd	You name a specific need instead of staying stuck in complaining.
 d3a803ee85	You ask to have your health checked, and wait for the teacher to answer.
-ff91f7159c	You suggest another way to rest, and wait for the teacher to answer.
 74f312f7ac	You offer a task you can manage instead of straining to carry it.
 8a33755874	You didn’t wipe the blackboard properly, and the teacher says you’re just careless. Chalk dust is everywhere, and your eyes hurt a bit too.
 93c91b632c	You corrected the book, but the question is still stuck.
 1607e61cad	You have to catch the last bus home after school. The teacher keeps the class back to go over papers, saying no one may leave. You’ve already looked at the clock twice.
 0c6339544b	You are an ordinary secondary school student in China.
+5c8afb8adc	You’re the class welfare monitor, and the teacher tells you to fetch soup for the whole class, calling you straight to the front of the queue. Someone behind asks why you get to; you stand there with the empty pot, a bit awkward.
 85713ca028	You stop hesitating for now, but have one more thing to worry about.
 102a8a062d	You keep quiet for now, but the embarrassment piles up bit by bit.
 cf580579d2	For now no one is asking, but your wet clothes stick to you horribly.
@@ -243,8 +289,10 @@ fda4e9e1a0	You get a little relief for now, and remember to eat something at the
 9a7f9cc444	You stop arguing, but this meal isn’t really enough.
 74e679e9f9	You stop explaining, but your body still feels heavy in waves.
 6a6bd155c2	You stop talking and keep hoping this part will end.
-c807299acd	You didn’t drop the question; you made time to deal with it.
+50db436597	You didn’t make a sound, and you got a spoon you can use.
+bd057710d8	You didn’t drop the question, but the next few steps get blurry too.
 7964ff518c	You don’t speak again, but the discomfort doesn’t go away.
+863426e265	You didn’t take the risk, and the step didn’t hold you up for long.
 84720232d2	You didn’t block the doorway arguing, and left room to talk.
 2657b3c3bb	You didn’t speak up, but that letter keeps making you uneasy.
 81d46a448e	You didn’t agree on the spot; you’ll look at the books you already have.
@@ -255,39 +303,49 @@ ddf74f3032	You didn’t solve every step alone, and feel a little lighter.
 b2e49223f2	You didn’t go far, and looked up from the questions for a while.
 3f679c6318	You didn’t touch the equipment, but still worry someone will step there.
 a170203e4c	No one pushed you further, but the hurt is still pressing on you.
-108db2d44b	You took care of your body, and tried not to bother anyone else.
+827a9f2484	Your dad has brought soup he simmered all morning, but the gatekeeper says parents can’t come in at Year 12 lunchtime, and the teacher says students can’t leave the teaching area at lunch. Your dad waves at you from behind the railings.
 9a9ddb4b87	You keep the information and plan to add your own ideas too.
+c2b70ca0ef	You watch him walk away with the flask, and it doesn’t sit right with you.
 730ba04708	Your eyes are more tired, and your mind hasn’t rested either.
+d247c11c78	You sleep for a little while, then the teacher on patrol knocks you awake and asks why you aren’t listening.
 1317c880aa	You leave the counter, and going hungry makes the afternoon harder.
 c24ff17c2a	You wait until it’s quiet to explain, and don’t argue on the spot.
 be327583bf	At last you have someone to tell how embarrassing that was.
 bd463cab3a	You picked another time to fetch water; no need to rush for now.
+63f6ca9cee	You put the two sheets in order.
 542606e862	You made room for today’s small progress.
 9cac0bd911	You put your tasks in order, and left your body some slack.
+9f893cbf44	You schedule the work, but you still have to go and ask.
+aff8220621	You make time for both resting and helping.
 dece7d4cbb	You set a time to rest, and stop chasing the livestream.
 a082ddfa25	You left a bit of room to handle both the essay and your privacy.
 2c9b27a5cd	You left both sides a buffer and plan to explain your difficulties.
 f7c5f009f3	You kept a record for later talks and stop questioning for now.
+0d1b8eb0c7	You give your eyes a moment, and you don’t miss much of the dictation.
 156008beca	You give yourself a little quiet, and let people know you’re struggling.
 570f569ae5	You win yourself time to prepare and take on part of the task.
 adfeea1415	You set yourself a scope instead of taking on everything at once.
 19db9171cf	You set yourself an order, and noted the problem with the surroundings.
 89d8710b00	You found an order you can act on, instead of cramming everything together.
+47e98b02ae	You give yourself some space, without snapping at him.
 bcd3bac843	You kept time for yourself and plan to take it home to talk about.
+2e53cccec0	You find time to rewrite it, without giving up PE.
 31f416ae77	You keep your head down; your neck is stiffer than before.
+3d226faf03	You recite most of it, and now you have a lead on the line you were stuck on.
 ba6aecaff3	You said what you hoped for, trying to keep this exercise time.
-83f1e03ae1	You say thank you, and explain you won’t be paying into this.
 9347b61cff	The teacher on duty stops you and tells you to explain in the office.
 a8a6e55719	You’re called into the corridor, and the teacher’s words get nastier and nastier; passing students all look over. The small thing you wanted to explain gets no hearing at all.
-9cf11c2feb	You explain your discomfort carefully, and the people around you know too.
 240dd0319f	You describe how your body feels, not just report a number.
+eddb2b4a10	You keep others away from there, and leave it to people who can deal with it.
 7615dd4b2c	You let others see the actual amount and plan to adjust it together.
 690281484b	You let others know how your body is instead of holding out alone.
 b4a587c55d	You let another adult know what happened.
 1da137882d	You tell classmates to avoid that spot and plan to deal with it together.
+17a54a5a11	You let your family confirm it, so you’re not caught in the middle.
 5549a5f098	You let the person who looks after you know the time has changed.
 e165304584	You let the adult who looks after you know what’s going on.
 e7ae9078a6	You slow your pen down, and your mind finally keeps up for a stretch.
+8458400bc5	You memorise the model answer, and don’t dare use your own method again.
 9cea3231d5	You noted the counter and the time, and plan to explain later.
 664647d306	You stick to the facts and don’t make up reasons for others.
 241719519c	You explain the specific steps instead of just arguing right or wrong.
@@ -300,6 +358,7 @@ be21a9912b	You try to set limits on the topic and plan to write down what happen
 86ab7f6efa	You said where you were going, and made it to class this time.
 776e4e06b9	You explained the situation and moved the questions to another time.
 c6c39305c6	You said how you feel; you don’t want to keep smiling it off.
+c356e324a2	You explain your actual plans, and the teacher lets you leave on time.
 3ba1648bc0	You explained what happened and will check your routine at home together.
 3a85e6f399	You explained your health and stopped straining your voice.
 903850f2ee	You explain the reason, wanting to pull yourself out of the fog first.
@@ -322,6 +381,7 @@ bf783f4370	You run after the line; it’s harder on your body and your mind.
 561f62ea48	You took a step back, but the problem isn’t solved.
 be86abe49a	You avoided the doorway, but the problem is still following you.
 8a9e8100c4	You asked about the thing everyone was worried about.
+6492a83a04	You find out exactly how far off you were, but you’re also told “don’t overthink it”.
 6e24083e7b	You found out the actual mistake, which feels better than staring at that red line.
 a54860ec55	You need to get over this embarrassment first, then decide how to talk.
 ba43f5986d	Scrub it again hard, just stop going on at me
@@ -330,11 +390,14 @@ ba43f5986d	Scrub it again hard, just stop going on at me
 45696c5a8a	Adapted from official documents
 4187b7be0b	Written on the theme of school meals and healthy nutrition; the steamed-bun plot is fictional.
 cd4985faf2	Written on the theme of school discipline. Flying notices and being out on contact are game mechanics from the original.
+3a089e989e	The pledge is handed in, and that number weighs on you.
 b75f84e9f4	The promise is out, and now there’s one more weight on your mind.
 e57cced4ed	The countdown board loses another day
 d20412b30b	Borrow my desk mate’s book and quickly fill in the blanks
 50001fd51b	Cleaning duty
+5f140890b6	On cleaning duty the teacher has you hang a banner in the corridor: “One more mark, a thousand rivals beaten.” The ladder wobbles, and only one classmate is holding it.
 962fedfd94	The teacher on duty gets physical with you while checking discipline, saying otherwise you won’t remember. You look at the office door, wanting to find help, but afraid of being called a snitch.
+9ae90958d1	The teacher on duty says Year 9 lunchtime is precious: anyone who talks eats standing against the wall with their bowl. You want to borrow a spoon from your deskmate, but the words stop in your mouth.
 042fd6cb2d	Stop and call the teacher to look at this power strip
 9d5fd34385	Sneak a look at the paper; every extra question counts
 23f8869d3a	Stay stiff until the photo’s taken; don’t add talking back to the list
@@ -343,14 +406,17 @@ fcbfd7c837	Get down first and say the chair wobbles; we need another way
 84da0de65e	Say nothing for now; ask family to help after school
 44ae2fc010	Drop it for now; calm down with friends at the break
 dad449dec3	Scribble a few words for now and guess later
+3bf99aa8d9	Hand in the corrections first and tell the Chinese monitor I’ll do the dictation later
 20e01e2fc1	Hand it over first, and ask where it’s kept and when I get it back
 b0e2c24783	Just pay, so no one says I don’t care
+3e52e0f6f7	Do the sheet due today first and mark the other one to ask about
 e09d361218	Do what I know first; tonight, only look at the key mistakes
 c97915ef67	Do what I heard first; at the break, give feedback together with classmates
 69ff6916dd	Do the most urgent things first, keep my sleep time
 dbf449cda3	Do the questions I can focus on first, give feedback after the test
 15ddab08f8	Stop first and show the teacher this cable
 8e02996f7d	Write the parts that aren’t sensitive first, check before it’s made public
+426bd6d8d6	Do three in full, and ask if I can hand in over two days
 9b866a314d	Just sign my name; I’m afraid of being treated differently later
 c84efa3581	Mark the three most important things first, negotiate the rest
 b2ddd1dcce	Don’t argue now; ask my parents to help at home
@@ -363,7 +429,6 @@ f8b2eeabae	Eat first, talk about the question back in class
 ce0722b246	Catch my breath first, then explain what held me up
 c9859f4d65	Have a couple of sips of water first, catch up after class
 08f5c494fb	Have some water first and sit with him a while
-b5719f826f	Explain at home first, then talk it over together tomorrow
 dd99a01608	Back to class first; come back after the rush at the break
 a966aac806	Sit down for now, vent to friends at the break
 86d7d93a7d	Stuff it in my bag; out of sight, out of mind
@@ -380,6 +445,7 @@ d0ebc5e31c	Cover that board first, deal with it after this page
 b174b993a4	Focus on morning reading, ask when I get it back at the break
 2bacd90958	Take the blame for everyone and beg the teacher to let us go early
 d622e9c0fc	Correct it from the answers; don’t make the whole class wait for me
+486a1b3ebe	Climb up and hang it, get it done fast
 f2bc47929f	Circle it, and have my desk mate break it down at the break
 6d0601b596	Keep a record, ask together with my family at home
 48dcce5b18	Sleep now, ask tomorrow if there’s a replay I can pick from
@@ -388,6 +454,7 @@ f2bc47929f	Circle it, and have my desk mate break it down at the break
 78e3c08e02	Stand up first, say I wasn’t involved after class
 973eb2386d	Agree to cut it short, so the class stops staring
 cc59312f74	Go around that spot; if I say something, they’ll think I’m a fusser
+2b7824e00d	Recite the two parts I know, and ask the group leader for a hint on the stuck line
 d34c90cfca	Accept it for now; have my desk mate explain it at the break
 db735aeaf7	Admit it; the more I explain, the more it sounds like excuses
 06e17adadc	Let everyone revise first; I’ll talk to the teacher privately
@@ -401,14 +468,19 @@ ccb0c8d7de	Say I’ll definitely do well next time, and sit down quickly
 5f36e116f0	Walk away; I’m afraid I’ll be next
 57732373d1	Walk away; I’m afraid people will see me go in
 0b1aece511	Tell my family the requirements first, and ask together about alternatives
+3e839482dd	Tell the form teacher about the appointment first and ask if I can do the second half
 1303d4393d	Talk to the person in charge first, swap for a lighter task
 94508d9aee	Go into class first; after school, have my parents ask about the time
+25c2404dbb	Step back and tell the teacher there are hornets there
 0972d09c39	Back away first and ask another teacher to come over
+fda2613df6	Close my eyes and rub them first, then write the ones I know
 53613cc2c3	Close my eyes and rest first; after class, ask the teacher to sort out priorities
 f97eff5509	Ask what stays confidential first, then decide how much to say
 e4f771d190	Ask which matter it is first, then tell them honestly at home
 74da6cb829	Ask how the counter queue works first, and follow their arrangement
 1af055517a	Ask first if we can talk privately, without projecting the screenshot
+52ef8f8099	Do the two dictations first, and tell the form teacher I’ll hand in the corrections at break
+7fdee16916	Shove them all under my feet and make do
 20fd84c9db	Sleep only when it’s all done, whatever time that is
 2866a7fe1f	Copy a few more pages to make the book look thicker
 3f4b44ddbc	Ten more minutes and there’s no bus
@@ -416,7 +488,9 @@ e4f771d190	Ask which matter it is first, then tell them honestly at home
 348687495a	One more question, then the break
 4c1029daa3	Say it again: it’s really urgent, can I go out first?
 4fc8e6ef99	Describe the symptoms again and have my desk mate come with me
+e91beee839	Write 600, so I’m not kept back alone
 52fdcf8414	Farmers’ Daily · forwards the notice on forced haircuts at Dianjiang No. 1 Middle School
+3aea43a198	You sit through the cram lesson, and your tooth keeps aching.
 47390d0c18	Make do and eat it; saying more just means trouble
 a17a68b264	A few people have your friend cornered and keep grabbing his things. You tell a teacher, who says boys messing about is normal and you shouldn’t stir things up.
 222a723c0a	Source: {5}
@@ -429,9 +503,12 @@ ffb5ded096	Last week’s paper was barely gone over when the teacher hands out t
 11b1b99ca1	Year 9
 b95b15cb67	In Year 9 PE training you’ve just finished a set of runs and your legs are heavy. The teacher says if you’re afraid of getting tired, how will you score, and anyone who didn’t make the mark runs another round.
 5a76cd2c0e	Two scraps of paper were found in the Year 9 cleaning area, and the teacher wants a thousand-character self-criticism from each of you, due tonight. Thinking of the homework you haven’t touched makes your head spin.
+4fabfad565	In Year 9 chemistry practical practice, your group’s spirit-lamp cap has gone missing. The teacher says the exam won’t wait: stop looking and just blow it out for the next step.
 8132c6f224	Waking from the Year 9 midday nap, you keep going over the questions you got wrong recently. The teacher says no books during nap time, but you’re afraid of wasting the time.
+3c0b3da1d5	At Year 9 nap time, the teacher has the speakers play English listening tests for the entrance exam over and over, saying you’ll take it in even asleep. You toss and turn and can’t get to sleep.
 f08f7861ba	Year 9 student
 a17b882d89	The Year 9 parents’ group is collecting money for a graduation dinner and teachers’ presents; some classmates say not paying means you don’t fit in. You’d like to get together with everyone, but don’t want to be forced to buy presents.
+c08c2cf337	The Year 9 morning reading checks recitation of classical poems; the group leader says anyone who can’t recite goes to stand in the corridor and recite there. You know the first two parts well, but keep sticking on the same line in the last.
 f07c713ee6	The Year 9 teacher checks the mistake books and says yours is too thin. You grouped mistakes of the same type together, but the teacher only looked at the page count.
 5fb47f4c04	The Year 9 teacher wants parents to mark a whole paper tonight and sign it. Your parents work the late shift and can’t follow the geometry anyway; you’re already thinking about how to bring it up.
 15b8729330	In the Year 9 English mock listening, the back rows hear only a buzz. The teacher says the exam won’t wait for anyone, and tells everyone to stop asking about the volume.
@@ -440,24 +517,32 @@ cdd3c446e7	No one else can tell, but you still feel a bit unwell.
 2b2cd13874	You twisted your ankle a few days ago, but the teacher on duty makes you carry desks with everyone, saying others can’t do it all. It hurts every time you step.
 25d3fb9e59	Energy left
 6719a61b33	Why do haircuts have to happen on the spot?
+3bf94faf5e	You get the spoon, and the teacher on duty glances your way.
 f10556f313	The bun has gone cold, and you start thinking about lunch.
 a8464c2b60	More tasks in your bag, and more worry about keeping up.
 415332f647	School clinic
+68b35164c4	Do all eleven in the full format
 8ca0cbca72	Midday nap
 91e5ad671b	You just can’t sleep at nap time, and your neck aches from lying on the desk. You’ve only just lifted your head to shift when the patrolling teacher writes your name down at the door.
 17a50c2dfa	Let’s talk after the nap; I wasn’t involved
 af02400f01	Tell the teacher after the nap that my sleep has been off lately
+ca1d02824f	After the nap, raise it with the class monitor: move listening to study period
+368e08c28d	Listening tests on loop at nap time
 b3f3314e34	At nap time you feel dizzy and want to go to the school clinic. The teacher says everyone else is asleep, don’t make a fuss; the first afternoon lesson has important content.
+36af6567ee	Called away at nap time to staple papers
+c46775c59c	Nap time is over: you didn’t take in a word, and didn’t sleep either.
 284a465d91	Nap time is over, but your shoulders are even tighter.
 1c5c8e8bb3	During the midday dorm check, the teacher finds a letter your friend wrote and gets ready to read it out to a few people nearby. You stand by the bed, wanting the letter back.
 663529e2e8	Lunch
 893d183fd7	Halfway through lunch your stomach feels bad, and the teacher thinks you’re trying to leave early again and tells you to sit back down. The classmate next to you sees you don’t look well.
 d546d5ce25	You’re only halfway through lunch when the teacher at the door tells everyone back to class to correct papers. Your stomach is still empty; as you stand up with your lunch box, all you can smell is food.
 6c725ca2d5	“Study photos” even at lunchtime
+35d51a2198	The words are written, but your eyes ache even more.
 bfa62ec2a8	Failed cleanliness, write a self-criticism
 e8c4ce5a5c	Half a page into the paper, it gets harder and harder to concentrate.
 4a109f0c19	There’s a note tucked into your paper. The teacher wrote: “This step is clearer than last time; keep correcting like this.” You read it twice; for once you don’t want to hide it right away.
 f2a12be71e	Spread out the paper; saying anything is pointless anyway
+3ddd244fa4	You finish every paper, but you still can’t let go of that list.
 aef4cb9d00	Stress
 8bd09d8fa0	Stress {3}
 f1945f85bf	Stress reaches 100 or energy drops to 0: you’re out
@@ -465,40 +550,57 @@ f1945f85bf	Stress reaches 100 or energy drops to 0: you’re out
 12cd0b10ea	Stress overload
 3bd116fe41	Toilets
 2afa6b5f3c	Go to {0}
+2c778b6e4b	Go; being sleepy won’t kill me
 a158ac6ad9	Will it get out if I go to the counselling room?
 046cd6a1d0	Go find another teacher and say where they are
+f7e845a74c	Go to the Q&A and make up the test later
 a51c55267d	Go say thank you, and ask about something I didn’t get
 deb1250994	Take a short walk, back when the bell rings
+f045ac3b2f	Ask the teacher which subjects let me down and how it’s worked out next time
 515d6d4768	Parents have to mark and sign again
 3328521414	Buying a matching set again?
 04051fa72a	At the hair check, the teacher says your hair breaks the rules and takes out scissors to deal with it on the spot. People gather round; you just don’t want them to cut it.
 b55e50d7ff	Being hurt is not the student’s fault.
 2062d62706	Another classroom
+0064c749ad	Write only the analysis, no promise about rankings
 828324b23a	Just say stop rushing me, and let the classmate next to me fill up first
 68091bf421	Ask a classmate to help, half each
+0ff92bf650	Not a word allowed at lunch
 fc640c2d0f	Stomach upset during lunch
 54c984b2a7	The same notice records secondary-school cases such as a teacher surnamed Li tutoring for pay in the holidays, Liu running a tutoring centre, and Jia tutoring for pay over a long period.
 a37db0ff12	A classmate is collecting money for a Teachers’ Day present, saying the teacher complained the class “shows no appreciation at all”. The collector gets to you: “Everyone else has paid.”
 b85b139e70	Your desk mate points at a sign, and you finally see where your working went wrong.
 91d6c4c664	You’re off the list, and feel a bit empty.
-dce68bbeec	Your name is added, but this thank-you doesn’t feel very light.
 f6b4c61599	Two people at the back keep talking. The teacher shuts the book: “Since no one wants to listen, the whole class stands up.” You haven’t said a word.
 904cabb3f1	The back rows can’t hear the listening test
+5f7a8f52e2	Move up
+247bc78d83	Move down
+162e9aef9b	Move right
+658a272f0d	Move left
+2fdb632997	Do as the teacher says and set that subject aside
 a7e817c58f	Only one morning left of the weekend
 d6f4232ac5	Grit my teeth and carry it; don’t get accused of special treatment
 61b800cb29	Have a drink of water and move around.
 5d50722a5f	Reading aloud even with a hoarse voice
 aee10884bf	Reply “eating, I’ll do it in my book later”
+5253d47fb2	Check the school rules at home first and explain them to my family
+be321fcbea	Go home and look up both paths with my parents
+c8e8774537	Go home and fill it in honestly with my parents
 875565eee4	Ask about the costs at home; count the dinner and the presents separately
+aea3677d21	Rewriting a whole page in the office
 35b2a6c8cc	The floor is clean, but you get home a bit later again.
 20cfce78ae	The mood tenses up, and the book problem gets even harder to explain.
 ef2c555797	An hour later, still the same question
 c6e95bcf22	Go back and pretend nothing’s wrong, so I don’t get told off again
 6c9b9bfa00	Sit up and write; make up the nap later
+7a861da81a	Sit through the broadcast, then lie down
+518256259d	The rubbish is emptied, and you get stung on the back of your hand.
+03975500f6	Hornets by the rubbish point
 1747403738	Put it back in my bag; deal with it at lunch
 d33375c152	It looks nice on the wall, but you feel even less sure of yourself.
 c222630bd2	Sound off
 54320afd67	Sound on
+949668e84f	In a revision lesson the teacher says your year “will definitely lose out” on the elective subjects, and advises a few of you to move all your time to Chinese, maths and English. But your elective is exactly your steadiest subject.
 da3dfb4cb2	CCTV News · notice on inappropriate remarks by the head of Sanming No. 1 Middle School’s junior section
 31d8e0abef	CCTV News · investigation notice on corporal punishment at Jinan Yuying Middle School
 40bdd6ab89	CCTV News · investigation notice on Hengshui Taocheng Middle School
@@ -508,6 +610,8 @@ ed1cf8c2db	Head down, hoping the scolding ends soon
 7ed3aad7da	Tuck it into a book; I want to keep today’s words
 4e4ad77a27	Just put the wet jacket on; don’t explain in front of everyone
 ddf00980d9	Say honestly that my family has no time, and discuss other ways to give feedback
+621d751669	Mum wants me to invite the teacher to dinner
+4b80a383eb	The writing is neat now, and you’re half a PE lesson late.
 353551a091	The words are copied, but you still haven’t caught up with which step they’re on.
 99f3028f45	I’ll talk about studying; other things next time, with my family
 a95d0a8f7a	The school suspended him pending investigation and ordered him to apologise sincerely to students and parents.
@@ -519,35 +623,42 @@ a324975712	The lab equipment seems faulty
 4ae2c4c7e7	Lab
 7e0164b39d	They want to know how much my family earns too?
 46e4fc75b6	Your family said today’s pick-up might change, and you want to call to check. Phones are kept centrally; the teacher says you get it back after school, but you’re afraid you won’t reach anyone by then.
+12c89f2b99	A target pledge to sign at the parents’ meeting
 e62de650b8	A teacher surnamed Xu at Suzhou Boya Experimental School beat 25 students who missed their target score in the monthly English test with the wooden handle of a broom.
 b621a280a2	Quietly remind the teacher the bell has gone
 3302d770c9	Say quietly that I’ll correct my mistakes; please don’t hit
 5e5d0050c9	Say quietly I can’t sleep, but I’ll stay quiet
+ce49e5a4eb	Borrow one quietly from my deskmate, then not say another word
 8164ac400f	In group discussion you want to think before you speak. The teacher names you as never keen, and your group immediately hands you a big chunk of the presentation.
 2e16e9ea88	Just fill it in, so I don’t look difficult
+75ae3db3c6	Two places short of the sprint class
 b4ebb992e9	Safe
 f8045afa7e	Home from school safely
 93f896947c	Year office
+09d6e52d86	By the time the broadcast ends, only ten-odd minutes of nap time are left.
 cdd4f3a611	Your seats changed, but you kept a way to help each other.
 cf0ed3dfd2	Before the test, say it’s a bit noisy and ask if that can change
 c465757116	Current stress
 24d9c37443	Counselling room
 b22990fbf9	Keep quiet; I’m afraid of being watched even more
 20e0df7dc3	Grit my teeth and write; explain if I do badly
-c4faa8c5e4	Hold still; only ten-odd minutes left
 39709886b6	Another weekly test?
-321ccf601d	Quietly transfer the money, so my line isn’t blank
 19838332b2	Your mark is ten-odd points lower than last time. The teacher points at the paper and says you need “something to remember it by”; you want to explain you really were correcting questions until late last night.
+c83cc1a154	Put in earplugs and sleep
 298bb9039f	Put the phone away; tonight I’ll go through my mistakes with them
 619ba4250c	Your hand never stopped, but what was said is getting blurrier.
+f5d8901254	Ask a day student to bring it in on the way
 6d90932f38	The scolding stopped, but you feel really resentful.
 21f84011c4	Criticism notice
+bb51eccb48	A criticism notice is flying at you, dodge it!
 fd5f978207	Ask a classmate to carry the bucket for me, and queue normally
 8dfdc8dfc8	Borrow one from a classmate I know, give it back after school
 44e7d3ed36	Ask a teacher I know to help confirm what the talk is about
 e4466aab12	Check it with my group members, so I’m not explaining alone
+690536cb00	The pledge is handed in, and that number becomes a new burden.
 48e7fee4ae	List the tasks and discuss them with my family or the teacher
 7b4731895e	Make the jobs clear; if someone left, say who left
+64d01ec3e4	Show the teacher my appointment slip and leave today
 74a580b4c2	Note the numbers of the questions I want to redo, look at them in the afternoon
 189ce65128	Write out the rehearsal times and see if there can be fewer
 34f84c935b	Show the teacher my wet jacket and explain I just got caught in the rain
@@ -557,6 +668,7 @@ f4e6382dfa	Explain about my foot; can I do a lighter job?
 74aa8ac484	Take out my scrap paper and explain how I thought it through
 e592010d52	Say which bus I need and ask if I can leave now and catch up later
 f0e937c09c	List the points not yet confirmed and talk to the teacher privately
+1844e2be47	Take what I don’t need this week back to the dorm
 5ba7d962e3	Hold on tight and say I need it after school
 c8ccf605f8	Sign up; rest can always wait
 d5e0f825f3	After the marks are read out, look at my mistakes; ignore what others say
@@ -564,14 +676,21 @@ df2c9ff1e9	Adapted from news reports
 5932299b9f	The report describes Beijing lengthening breaks and getting secondary-school students moving between lessons. It is a report on local practice, not a national rule on break length.
 a222ec3515	Get my desk mate to have a look, and straighten out the formula first
 05ffaa27d7	The photos are scheduled in, and rest is squeezed a bit more.
+1ceefa41bb	Drag the screen, use the arrow keys/WASD, or the arrow pad at the bottom left on a phone, and follow the yellow arrow to the next place.
 1debe3dfe8	Drag the screen to move · arrow keys on a keyboard
+c744e254ef	Stop the classmates behind me and go together to get the caretakers
 bca40da967	Grab the broom and get on with it; saying more sounds like slacking
 de9ec71937	Show the teacher how long yesterday took; this really doesn’t fit
+16f113a547	Take the book and go stand in the corridor to recite
+8fd25eb553	Take my last three results and work it out with the teacher after class
 18610248e2	Show the teacher this week’s schedule and explain there isn’t enough time
+732ad44e5f	Only one person holding the banner ladder
 29ca439cca	Point to the rota, say I’ve done my turn, and ask for a new one
 9466a36b74	Do as the teacher says, so I don’t get told off too
 3cad4bf4ab	Push in as the teacher said and get my food fast
+d8056b647e	Do the five most typical in full, and just the cause for the rest
 0247f47d3a	Ask classmates one by one who sent it, getting more and more anxious
+19c417c906	Cover my head, rush over, empty it and run
 5141457d42	A different desk mate will raise my marks?
 6166817111	Queuing takes up most of lunch
 c1bd2a5bff	Just as it’s your turn at the water point, the warning bell goes. The teacher on duty tells everyone to go straight back to class, and your cup is still empty.
@@ -585,9 +704,11 @@ c99ecedba1	A paid tutoring sign-up list is going round
 6c991efeee	Related adaptation: {0}
 ead24ee60f	End of school
 b4f1169110	Before going home
+0f4f608b97	Before the end of the day, the form teacher says there’s a parents’ meeting tomorrow and parents must sign a “gaokao target pledge”; anyone whose target is below 600 will be kept back for a talk.
 6d13035dbb	Before going home, the teacher recommends paid tutoring they’re involved in. The sign-up form is already on your desk, a few people near you have written their names, and you haven’t talked to your family yet.
 b576cf3446	Going home
 46a3c81137	Tell my friend after school: something good happened today too
+8599d636e3	The bell has gone, and the teacher says Year 9 can voluntarily stay for an extra cram lesson; anyone who doesn’t needs a note from their parents. You have a dental check-up at the hospital today.
 98cc589afa	Staff room
 7b1138a79f	Chipping in for Teachers’ Day too?
 e427c1af35	The teacher had performance pay docked, was barred from awards for three years, and had to make a public self-criticism and apology.
@@ -633,18 +754,23 @@ c6ee61e2f2	The document sets out how phones may be brought to school and kept, e
 63d0d2eda5	For compulsory education, the document calls for limiting the total amount of written homework in junior secondary, avoiding mechanical repetition and punitive homework, and not giving parents homework or asking them to mark it.
 cc52af0a07	Xinhua · Note: the “10-minute break” has changed!
 e43a874ff3	The new workbooks have arrived, and the teacher has you carry them to the office alone. The stack blocks your view, and there are stairs ahead.
+6ef704c2a2	Arrow keys / WASD to move · Esc / P to pause
 846bc635b9	Morning reading
 dc38921598	Morning reading → class → break → lunch → nap → afternoon lessons → break → cleaning → study hall → before going home → out of the gate
 e819c0e47e	Only one bite of breakfast
-7811bb9165	It’s not long, but your body feels worse the longer you wait.
+45d5dfcbe3	Time and school events are paused.
+0c856cd3d7	You free up the time, but feel less and less sure.
 0bde93c3b8	Time keeps passing, and you blame yourself more and more.
 35c82e1344	Time crawls, and you stay tense the whole time.
 42b90083b1	The target score I wrote down yesterday
 5fb42bacc3	You worked until nearly midnight last night and still couldn’t do the last two maths questions. The subject monitor is already at your desk with a pile of books, and the teacher is looking your way.
 637ee31b61	The teacher posted a screenshot of last night’s marks in the parents’ group chat. Your parents asked three times this morning “How did you drop so much?”, and you’re still reading the messages as you walk into class.
 2b7822f812	Phone check-ins at night too
+621714b953	During evening study, the year group posts next week’s “sprint class” list. You missed it by two places; your deskmate made it. He wants to comfort you, but you don’t want to hear a word.
+8922970046	At evening study, the form teacher springs a science test on you. But last week you arranged this very period with the physics teacher for a Q&A, about the hard final question you got stuck on yesterday.
 130448bce6	Pause
 86a833b9c8	Paused
+c6bfa06b59	Harder: more stress, everything costs more
 64b963c6ab	The last line just won’t wipe clean
 df262465ee	The last two questions are still blank
 bc102900a8	You didn’t reach the target score you wrote down for the monthly test. The teacher holds the list and tells everyone who missed it to line up by the podium; you see a broom leaning nearby.
@@ -663,36 +789,53 @@ afb5578cf8	Your friend got you through this one, and you make a note to pay it b
 a8f5b1e9c7	Read-aloud on
 d83f8d6bac	“Attitude problem” in the exercise book
 8c88c03d2c	Hand in the book and tell the teacher I really can’t do these two
+6c03169374	The notebook looks great; you get to bed after midnight.
 565e0d73b2	The book is put away, but those words keep going round in your head.
 fad675ee00	Our classroom
 8635b185dd	The letter in the cupboard gets found
+9d9da959f1	Standard difficulty
 6970eee7b0	School map
 c6d4a3c11b	Out-of-school classes run very late
 1cc1d0acff	Principal’s office
 0fbf31db39	School gate
 0e9707accb	At the school gate
+5dd61855ac	Your desk is clear, but you’ll have to run back when you need something.
 930f51c7c0	A discipline check turns physical
 d36de92b3d	Pad out the self-criticism first, rush the homework tonight
 017551f4f4	The mock exam got moved by the door
+3c801f7373	The banner is up, and your legs are a bit shaky coming down the ladder.
 042a890cb6	Grind away at it; if I can’t do it, I’m just not trying hard enough
 d9001d8a11	Every option changes your energy and stress; the change is shown after you choose.
 1a5456b67d	Chipping in for the graduation dinner too
 caee2cfe7b	The mood eased, but you took on other people’s problem too.
+d20a956f4a	You get the soup, but your classmate gets extra questions from the gatekeeper.
 39e491cea1	You got your soup, but the muttering behind you makes you uncomfortable.
+692fc36518	You get the soup, come back a few minutes late, and get noted down.
 9b94c41446	You’re led down the corridor; drag or use the arrow keys to take over.
+c88ef5d01a	You finish the test, and that hard question is still stuck.
 e6d88b876f	The education and sports bureau of Jinan’s Shizhong District reported that a Year 7 teacher surnamed Tian at Yuying Middle School had physically punished a student surnamed Lin.
 9b9de1525d	The teacher received a demerit and was moved out of teaching, the school’s Party secretary was formally warned, and the teacher was required to apologise to the student and parents.
 332beb1de2	After being out
 7ea7494f7d	Being out in the game doesn’t mean your choice would be wrong in real life.
+2e199a62fc	The flame flickers before going out, and your heart races for ages.
+fb38cd19de	The cap has gone missing
 6f2b4dfbd5	More dust flies, and you get more tired.
+fa012e1460	Write it his way: promise to be in the top 100 next time
+1b24bb9983	Do it; one puff and it’s done
+2cc9307906	Rewrite it with the standard steps and just remember it
 4e0116f2a1	The photo’s done, but lunch gets colder as you wait.
 5884cfc8e7	Copy my desk mate like mad so the book isn’t empty
 1ecad5e0fd	Wolf down a few mouthfuls and go; put up with hunger in the afternoon
 1904dd00cd	Don’t want to talk now; walk home together after school
 aa52ed7427	It’s break time; you can move around freely.
+2488ef09cb	Named at the class meeting: “consider vocational school”
+7374f3c92b	At the class meeting, the teacher says students near the bottom could start thinking about vocational school, and reads out a few names on the spot – yours among them. A few people turn round to look at you.
+737f21f99c	The meeting is over, but those names keep going round in your head.
 feb0d17d25	The class group chat only said last night: Year 9 comes in early for extra practice. You arrived at the usual time, and the teacher at the gate already has the lateness list out.
+4222688096	Make do with chopsticks and don’t make a sound
 044bc47b83	Adapted from the rule that phones must not be used to set or require homework.
 bf2c99a7b3	Adapted from the theme that a whole class or group must not be punished for one student’s behaviour.
+5dee3744b5	Adapted from the rule against disciplining students for their academic results.
 f31c8267e4	Adapted from the rule that students must not be disciplined for their marks.
 46eca77055	Adapted from the rule that students must not be told to carry out discipline on others.
 1803fc2a9a	Adapted from the rule that parents must not be asked to mark compulsory-education homework.
@@ -700,10 +843,11 @@ f31c8267e4	Adapted from the rule that students must not be disciplined for their
 46ca61b370	Adapted from the rule against using phones to set or require homework.
 a705600f3d	Adapted from reports on secondary students exercising and relaxing at break time.
 7e12875d9f	Adapted from a notice on discriminating against and insulting a student over parents’ income.
-bf7808274b	Adapted from the theme of protecting rest and physical health.
 4d73aa72a4	Adapted from the theme that homework should not eat into reasonable sleep.
+a7edae8c3a	Adapted from the theme that homework shouldn’t cut into sleep; the error-notebook format is fictional.
 8cbc0b05af	Adapted from the theme of ensuring exercise and physical health.
 564cf28824	Adapted from the theme of ensuring participation in learning and the reasonable expression of needs.
+97c77ab7e7	Adapted from the theme of protecting students’ midday rest and a sensible routine; the listening broadcast is fictional.
 268cb8f7f8	Adapted from the requirement to make sure students can reasonably contact their parents.
 64e34b92cf	Adapted from the theme of ensuring students’ meals and nutrition.
 0450db9d65	Adapted from reports on protecting breaks and exercise; it doesn’t correspond to any one news story about overrunning lessons.
@@ -734,16 +878,24 @@ eae78439d0	Adapted from the theme of adjusting to study and guidance on study me
 b62e892065	Adapted from the theme of school safety arrangements and safe journeys to and from school; the bus times are fictional.
 9e40838e13	Adapted from a notice about a school’s inappropriate forced haircuts.
 b69a43fcbe	Adapted from the theme of school meal management and feedback; it doesn’t refer to a food safety incident.
+ac51196a04	Adapted from the theme of school meal management and nutrition; eating while standing as a punishment is fictional.
+216b8722eb	Adapted from the theme of school meal management and nutrition; the delivered meal is fictional.
 52f242ee2b	Adapted from the theme of managing school facilities and work safety.
+1d869105a3	Adapted from the theme of protecting students’ rest and physical and mental health; the cram lesson is fictional.
+fba8a6df89	Adapted from the theme of protecting students’ rest and physical health; stapling the papers is fictional.
 d643593640	Adapted from the theme of permission for students’ pictures, rest and protection of dignity.
+e981ae4233	Adapted from the theme of protecting students’ health and a reasonable learning environment; the inspection rule is fictional.
 4057e098d9	Adapted from the theme of protecting students’ physical and mental health and basic needs.
 240e772b78	Adapted from the theme of protecting students’ privacy, property and dignity.
 f790d3e361	Adapted from the theme of student privacy and home–school communication; not a separate news case.
 56b37acfc4	Adapted from the theme of home–school communication, students speaking up and being informed.
 fa9bc767a2	Adapted from the requirement to respect students and not insult or discriminate against them.
 5321510e1f	Adapted from the professional requirement to respect and treat students fairly.
+d62f6602d7	Adapted from the themes of respecting students’ dignity, equal treatment and guidance on further education; it doesn’t rank general or vocational high school.
 79f389f1e5	Adapted from the theme of respecting differences between students and reasonable communication.
 98ab34d6af	Adapted from the theme of respecting differences between students and equal participation.
+ff326d6418	Adapted from the themes of respecting students’ wishes, home–school communication and easing exam pressure; the pledge is fictional.
+6afeae1a53	Adapted from the themes of equal treatment and avoiding the pressure of public rankings; the class split is fictional.
 f1e029ba15	Adapted from the requirement to provide all PE lessons and ensure exercise.
 95615e81c2	Adapted from the theme of counselling support and respecting students’ feelings.
 a54c18c8dd	Adapted from the counselling principles of informed consent, voluntariness, confidentiality and the safety exception.
@@ -751,24 +903,31 @@ a54c18c8dd	Adapted from the counselling principles of informed consent, voluntar
 de8a95de85	Adapted from the requirements on applying to bring phones, keeping them centrally, and home–school contact.
 1360645aaf	Adapted from the theme of better-designed homework and less mechanical repetition.
 161b219f86	Adapted from the requirement to improve the setting and review of routine exam questions.
+c9884e816f	Adapted from the requirement to improve the quality of routine exam questions and result analysis; it doesn’t describe the real gaokao marking rules.
 e87b20ed4e	Adapted from a notice about teachers taking part in banned paid tutoring.
 ce95f02dda	Adapted from a notice about a teacher scolding students for not giving presents; the year group is changed to Year 12.
 9515142e40	Adapted from cases of teachers’ banned paid tutoring; the QR code is fictional.
+3348ccaa51	Adapted from the theme that discipline must be proportionate and never disguised corporal punishment; the group leader’s check is fictional.
 e011cdb551	Adapted from the requirements on safety in teaching activities.
+13ee38a91d	Adapted from the requirements for safety in teaching activities; the practical is fictional.
 be0443f3e8	Adapted from the theme of well-organised routine exams and sensible analysis of results.
 edb6a7202b	Adapted from the theme of routine exam quality and proper exam arrangements; not the rules for the zhongkao exam hall.
 5f00a14ce6	Adapted from the requirement that confiscated items be kept safely and returned.
 9ba6ea4b56	Adapted from a case of physical punishment after students missed their monthly test target.
 2fd0a99867	Adapted from the theme of school chores and protecting physical health.
+bcf4732aa3	Adapted from the theme of safety and risk prevention in school chores.
+c60ae8142a	Adapted from the requirements for safety in school chores; hanging the banner is fictional.
 f08495e380	Adapted from the requirement that school chores suit students’ bodies and be managed safely.
 1dc24e060a	Adapted from the theme of preventing risks in practical school work.
 d5d2ba3628	Adapted from the theme of nutrition and meal management at school.
 db3ff34011	Adapted from the theme of handling school discipline with appropriate educational measures.
-c83dd1605a	Adapted from the ban on teachers accepting gifts or money from parents; it doesn’t correspond to news about a particular class.
+353fb4d51f	Adapted from the ban on teachers accepting meals paid for by parents; it doesn’t correspond to news about a particular class.
 3d3971111f	Adapted from the theme of banning disguised corporal punishment such as mechanical repeated copying; the specific number is fictional.
 bf68eb6cf1	Adapted from the theme of sensible exercise and fitness management; the number of training runs is fictional.
+c5c72f79d4	Adapted from the requirement to keep total homework in check and coordinate it across subjects.
 97ab873186	Adapted from the theme of nutrition and meal feedback; the punishment for leftovers is fictional.
 5518f8097f	Adapted from the theme of eyesight care; seating by marks is fictional.
+a566df983f	Adapted from the theme of eye health and protecting time for eye exercises.
 4a2df14d1d	Adapted from a notice about physical punishment of a student in class.
 6b2d458c5d	Adapted from the theme of breaks and basic daily needs.
 fc60b98226	Adapted from an investigation finding excessive orders of supplementary study materials.
@@ -778,6 +937,7 @@ a1536abf76	Adapted from complaints recorded in an investigation, such as short m
 83163b7562	Adapted from an investigation into banned weekly and monthly tests and public rankings.
 b9de9a1a75	Adapted from the theme of appropriate educational discipline and respect for students.
 199df2a1e8	Adapted from the theme of appropriate discipline and avoiding mechanical, excessive punishment; the word count is fictional.
+d250a2b363	Adapted from the requirement to avoid mechanical repetition and homework as punishment.
 23cd5c9013	Adapted from the theme of avoiding collective punishment and handling students’ issues fairly.
 af3317f083	Adapted from the theme of protecting privacy and respecting students’ dignity.
 f156125679	Adapted from the theme of privacy and permission to publish students’ work.
@@ -786,10 +946,17 @@ f156125679	Adapted from the theme of privacy and permission to publish students�
 4460df3002	Adapted from the theme of guidance on further study and careers in senior secondary, and understanding oneself.
 b25cda8745	Adapted from the theme of planning further study and self-understanding in senior secondary; it doesn’t involve real university application rules.
 7703507537	Adapted from the theme of planning further study and self-understanding in senior secondary.
+1312322bbc	Adapted from the theme of choices for further study and knowing your own strengths; it doesn’t explain how scores are scaled.
 0d495ee64d	Adapted from the theme of developing interests and balancing study with other parts of life in senior secondary.
+6aa4a8c96a	Adapted from the theme of senior-high study pressure and time management; the three tasks are fictional.
+73c0fdd473	Adapted from the themes of study methods, coping with pressure and communication in senior high.
 20947ea7f4	Adapted from the theme of study plans, coping with pressure and self-understanding in senior secondary.
 909460b2d6	Adapted from the theme of sleep and a sensible routine in senior secondary; the quiz plot is fictional.
 4dc41b02d5	Adapted from the theme of sleep time in senior secondary and homework giving way to sleep.
+bfac1000b4	Adapted from the theme of senior-high sleep time and a sensible routine; the broadcast is fictional.
+460d336e9f	Stay for the test and rearrange the Q&A
+6a3fe9b1e3	Stay; the tooth can wait till next week
+3023d2a8f4	Students wear white, teachers on duty wear purple; dodge the red “criticism notices” flying at you. Walking past an office door during a break gets you called in.
 df05dc5fa6	Names on the goals wall
 4d5349d037	Goal: {0}
 c536913077	Stared at questions all day and still have to sit
@@ -800,18 +967,23 @@ a81a5feaaf	The related cases involved dismissal, refunds, warnings, demotion, tr
 e3d69a8166	See what the front row chose and just fill it in for now
 2943c88698	Adapted from real cases
 632d689188	Squint and copy my desk mate, as much as I can
+01ff3bab90	Eye exercises turned into a dictation
+b264c140a2	The eye-exercise music has just started when the teacher says Year 9 can’t spare these minutes and has everyone write vocabulary instead. Your eyes are already dry and stinging.
 bf315afe20	Why are tears suddenly falling?
 8d6dcd0047	Eyelids really can’t stay open
 10d350f4ad	Can’t sleep, but can’t lift my head either
 625910ad13	Force it down so I don’t get kept behind
 2a56f372fb	Force myself to sit back down, so I’m not taken for skipping class
+33b63e8e7f	Grit my teeth and ask, so Mum isn’t disappointed
 b07e09e887	Force myself to shout, so I’m not singled out
 21fed58440	Swallow hard and ask: could you explain step two again?
 f203d061f7	Nine teachers at Fuzhou Hualun Middle School attended a Year 9 graduation dinner paid for by parents and accepted gifts worth over 400 yuan each.
+4f014fa726	Move direction
 2101757c9f	The blanks are filled, but if asked about these two questions you still couldn’t do them.
 79c986db08	Take the empty cup back; going thirsty is only one lesson
 d5fc1133ae	Suddenly they want to call in my parents
 428c12c2ed	The counter served a huge portion and you’re already full; checking trays, the teacher says anyone who leaves food stays behind to recite. You stare at the last big lump of rice, worried.
+d8f096a219	Stand in the office and rewrite the whole page
 de76342818	Fine, I’ll stand, hold the desk and keep reading
 5fd4a8ecab	Stand there quietly, don’t single myself out
 eb3f9920b9	Stand and wait for the reading to end, pretend it’s nothing to do with me
@@ -824,7 +996,7 @@ b99ed0dc07	A few words made it into your notes; you’ll have to piece the reaso
 dd344cf30d	Every second waiting for punishment makes you tenser.
 425e35968d	Wait for the teacher to come over and ask which step was actually wrong
 0781517e9f	The answers are filled in, but you’re even less sure whether you understand.
-ca671b6333	The answer seems to be misprinted
+dff1739bdf	Q&A and a test in the same period
 897ab18a99	Wrong answer, the whole class laughs
 8123e7ef51	Put the chopsticks down and work it out on the phone fast
 8dd90860e8	Forget it, I’ll take my chances outside the gate
@@ -837,10 +1009,12 @@ f3addb02e1	Energy has dropped to 0. That’s it for today.
 17636a3966	Find a time when no one’s around and talk through the last few days slowly
 425113d5ea	The plan looks great on paper, but you’re more afraid of not finishing.
 8d3a98ce80	Finally my turn for water
+2e2217bbe9	Right answer, wrong steps
 1504cb50da	Show the teacher the food I just got, ask if I can come back a bit later
 1fc1afc5c5	Continue
 12506bbf54	Keep copying; I don’t dare leave first anyway
 a56f4c5d17	Keep waiting; if I miss it, I’ll figure something out
+3d798cf4b8	Continue the day
 8f28c1b0fa	Make up a story so real family matters don’t get out
 6c0467a85f	Show the teacher I grouped them by type of mistake
 494f23d624	Teacher
@@ -858,8 +1032,8 @@ bcc59c15ab	The teacher checks the dictation, and you got three words wrong. The 
 4b38dd0b5b	The teacher’s tutoring group QR code
 b4e05aedca	The teacher looked at your revision plan and added tasks to every slot. The time you’d kept for meals and rest is almost gone, and your notes are full of red arrows.
 1623e90b69	The teacher wants to split you and your friend up, saying nothing good comes of you two together. You do chat, but you also always explain questions to each other and remind each other about homework.
+4f8bd780bd	The teacher wants every question in the error notebook to have “cause, correct solution, three similar questions”, with spot checks tomorrow. You got eleven wrong today; in that format you’ll be up till midnight.
 a8aa258ea1	The teacher tells you to explain in the office.
-d378f0d967	The teacher tells you to fetch soup for the whole class, calling you straight to the front of the queue. Someone behind asks why you get to; you stand there with the empty pot, a bit awkward.
 b63ab715be	The teacher tells you to bring a parent tomorrow but doesn’t say why. The bell has gone, and you’re already picturing being yelled at at home.
 5167cd936a	The teacher has you, the class officer, watch the ones who haven’t memorised the text: whoever gets it wrong has to squat. A few friends look at you, and suddenly you don’t know what to say.
 69be1b289d	The teacher has the whole class report their marks in turn, to see who’s dragging the class down. Before it’s your turn, people next to you are already guessing your score.
@@ -878,11 +1052,13 @@ f921566114	The teacher asks why you aren’t coming to the paid extra class this
 09392ccfc5	The teacher asks who hasn’t handed in the worksheet, and no one answers. You’re the subject monitor, but yesterday some people just stuffed theirs into the pile without being checked off.
 0c4d2406fd	For once the teacher didn’t run over, and your friend pulls you out for a lap of the sports ground. Half a test paper is still on your desk, and thinking of it makes you hesitate.
 f60037321d	A chat screenshot got passed around
+d4f6810891	Can’t recite it? Go recite in the corridor
 eb2d113fa6	Carrying desks even with a sore foot
 37d37eb33e	Your legs start to ache, and you feel hard done by.
 d841315f21	Study hall
 716ca997cb	There was supposed to be a short activity break before study hall, but the teacher says today you’ll do another set of multiple-choice questions. Your neck and shoulders are stiff, and your feet won’t keep still.
 7c1adede52	An hour into study hall and you’re still stuck on the same question. The teacher comes over and says no daydreaming; you grip your pen as your mind feels more and more blocked.
+62ade0c292	In study period, the maths teacher and then the English teacher come in, each says the lesson is theirs, and each hands out a sheet due at the end. You stare at the two sheets.
 b64b60663c	Fake the signature myself, get away with it for now
 49a2935d44	You’re on the arts festival rehearsal list. The form teacher says why is a Year 12 still thinking about this, and tells you to cross your own name off; you just wanted to be on stage one last time.
 edf692cc36	Food’s cold by the time I get it
@@ -891,24 +1067,32 @@ edf692cc36	Food’s cold by the time I get it
 441c2cd1ea	You laughed it off on the surface, but it still stung inside.
 a1784c7966	Being kept behind, stress reaching 100 or energy dropping to 0 all mean you’re out.
 1d7c7e8b82	Kept behind
+bd7171a151	Act like I don’t care and get through every paper tonight
+85a319ff5b	The corrections are in, but the Chinese monitor marks you down for a make-up dictation.
 5d5959763e	During corrections the teacher says you’re the only one with a different answer. You work it out again and find the question is missing a condition; your desk mate nods too.
 4ddf1cc01b	Just accept it; explaining only makes it worse
+32e00bbb23	Told to drop your steadiest subject
 2f2a62ab15	Have a classmate stay with me, and contact home first
 62646b6b10	Have everyone report the parts they’ve already finished
 fa4379ce1f	Have everyone check their desks and help me fill in the list
 9a81f01ce0	Me, punishing other students?
+bcb6b63107	Tell Dad to take it home; the canteen is fine
 09e2f56741	Stand on a chair to clean the outside window?
-40d00e7d4c	Have the teacher contact my family, so they know about this
 7769e07429	Fine, write me up; I’ll get up half an hour earlier tomorrow
 f877a1aded	I’m in the video on the podium screen
+ef1e993df9	The papers are stapled, and by the time you get back to your seat nap time is over.
+2b91d9dc9f	You ask, and the form teacher’s expression makes it even more awkward.
 180363e33c	Chinese textbook left at home
+95ee9ac9be	Say I have a test this afternoon and want to sleep; ask if someone else can go
 aba1e2c136	Say a few words; bottling it up is awful
 dc747ce64d	Say don’t cut it here; I’ll talk it over at home
 f6b6a567d5	Say don’t hit me, and have my desk mate take me out
+31c771790a	Say I know the first two parts; can I recite the last one at break?
 033a778835	Say the back really can’t hear; could it be checked?
+c810a18b55	Say blowing it out isn’t safe; borrow a cap first
 c7f26f3c63	Say my throat hurts; could I read quietly today?
 55c5d20d5e	Say my family hasn’t decided yet; don’t put me down for now
-1da0326562	Say I won’t buy a card, but I can write a thank-you letter
+5816d644c6	Say I’d like to go through the paper with the form teacher first
 8d595b99b5	Say I don’t want to be filmed; could you put the phone down?
 3a55b00e5e	Say I don’t dare climb up; let a classmate try first
 b74b8f9136	Say I won’t pay yet; I’ll ask at home tonight
@@ -923,17 +1107,21 @@ fe80dab5ab	Say I haven’t finished eating; could I have a few more minutes?
 5ca67108a4	Explain I just need to fill my cup; could I have half a minute more?
 edf13c79fb	Say I slept too late last night; could I wash my face?
 dd9b262c6c	Say I forgot it; can I share with my desk mate?
+54af177f8c	Say the ladder needs two people holding it, and get someone else
 6fb5f02f00	Say where it hurts, and ask a classmate to take me to the school clinic
 d72b55f0b1	Explain the health reason and ask for a suitable portion instead
 56c213de0b	Say I really can’t see; could I move closer for now?
 4f462a7d97	Say give me a minute, I’ll present one of the points
+220959f2e9	Say my stomach really hurts and ask the teacher to let me out
 f0e974a3cf	Say if we’re going over questions, go over questions; leave my family out of it
 74c2dcf4bd	Say I really don’t like hearing this; please stop
+212bcb1686	Say this isn’t mine to ask; the parents should talk to the teacher themselves
 2070ec375c	Say this portion is too big; could I get less next time?
 ab3e771117	Say it’s a private letter; please don’t read it out
 b95aa5d7b2	Ask another teacher to come, and put the letter away first
 95f08a8d36	Ask my desk mate to come with me; after class, arrange a talk with the counsellor
 8071e61f53	Ask my group to help; I’ll go wash a clean cloth
+01465e32e7	Have my parents call the teacher directly to explain
 d178c9f58c	Ask the classmate next to me to help explain
 260cca9999	Ask a class officer to ask whether only the ones talking can be dealt with
 1fa11ddd58	Ask a class officer to ask if we can move for a few minutes first
@@ -942,37 +1130,48 @@ dbf7993374	Ask group members to keep people away while I tell the teacher
 438fec7a3c	Ask the teacher to contact my family and confirm the pick-up
 0a62b75b5b	Ask the teacher to check my technique, not just add more reps
 7f3fd2aca1	Ask the teacher to pass on a message and confirm who’s picking me up
+066b03e67e	Ask the teacher to call home; my family knows my situation
 8aa4039088	Ask the teacher to phone my family and explain
 00152c0ee0	Ask the teacher to contact his family to confirm, then share the jobs again
 20f546fd6c	Ask the teacher to contact my family and tell them what happened
 90801cebca	Ask the subject monitor to ask if we can carry on next lesson
 5984ae2572	Even the subject monitor doesn’t know who hasn’t handed in
+9d4057e11f	After class, take both methods to the subject team together
 f1c1a54918	After class, ask the teacher what I must focus on noting
 511a197f3e	After class, ask the teacher if marks can be given privately
 a9c152b21f	After class, ask the teacher to leave some time to go over questions
 fcc765c279	Break
 3e44e708e5	The break slips away bit by bit, and your shoulders stiffen the longer you sit.
 20fb1fd265	You’re sitting staring into space at the break when a friend pulls up a stool: “What was said just now was pretty nasty. Are you OK?” He doesn’t rush to tell you to look on the bright side.
+715209e801	At break you’re called to the office: the teacher says your homework handwriting is too messy and makes you stand there and rewrite the whole page. Next lesson is PE, and your classmates are already heading downstairs.
+5e28cae9b0	At break you’re called into the year office. The head of year says you’ve dropped more than fifty places and must write an analysis and a pledge on the spot; if you’re late for the next lesson he’ll let the teacher know.
 801a8174f2	Move around at the break first, then raise it together after class
 d29e9f14f1	Break: walk around freely, and watch out for being stopped before the bell.
 00e9737975	The investigation confirmed banned weekly and monthly tests with public rankings, excessive orders of study materials and improper punishments by some teachers; it also recorded complaints such as short mealtimes.
 09881ae6e2	Sulk and say I won’t move, and leave my bag
+0851681d68	Go
 24179defdf	Corridor · teacher on duty
 3cf9679c7c	Corridor · classmate
 b20f2b9177	Told off again in the corridor
+5c270f6ea1	The corridor is windy, you stumble over the lines, and every class passing by stares.
 a3d8f3f9b6	Quickly put my hand up and say I’m two lines short
 ada1900eb8	Quickly put my head back down and lie still until the bell
-7cf77693b3	Arm numb from lying on it
+e0c853c063	Lie there and listen; call it rest
+e2aec76d35	Tell the teacher on duty and go to the railings to get it
 76d2d51a53	Ask with classmates whether not signing up affects lessons
+082f34cdad	Club together with classmates for a book box at the back of the room
 734f7cc270	Suggest to classmates that a message book can thank the teacher too
 bc232d68e6	Note queuing times with classmates, raise it together after class
 24c45ae150	Even getting close to a classmate means questioning
 166e8df09f	Say it with my desk mate: we’d like to finish this meal
 9403f6b4a3	Suggest to my desk mate: why don’t we all write a card?
+059b410ea1	Tell my deskmate I’d like to be alone for a bit
 18355fb211	Tell my family it’s too late, and adjust the classes together
 eb60dd68d6	Arrange with my friend for the next break; finish this up first
+5450987102	Work out the schedule with the class officers and ask if the year can change it
 2706b4191d	Run again with them; can’t drag everyone down
 117cda43d1	Laugh along so I don’t look petty
+2ca2ef2806	Write along, not even daring to close my eyes
 c8263d6814	Split it with my group: I’ll organise, you fill in
 77cf1716b4	List it with my group and ask together which part to make up
 d7fa13f5d0	Tell the teacher the more I look, the more I panic; I’d like to talk
@@ -980,10 +1179,10 @@ d5a9ab5585	Criticism notices on the way
 bfb89dd6a4	On the way, the teacher on duty stops you and tells you to explain in the office.
 3642a7f348	Even height is something to joke about
 18ecffaa2e	When it’s your turn to tap your card, you realise you didn’t bring your meal card. The teacher says you’re too old to be so scatterbrained; you stand at the counter holding your tray, stomach already rumbling.
-3c7dceddd6	Say quietly my arm is numb; I’ll sit a moment, then lie back down
 13b4bc1fa2	Go and stand there, thinking once it’s over I can go back to my seat
 fc31a07600	On to day {7}
 8befab0dd7	Back to start
+c3cc62d33c	Going back to the start page ends today's round. Leave anyway?
 388fcf9f78	Still on the way
 41408fd328	I really can’t finish this huge scoop
 c38b34a159	You didn’t get home from school safely today.
@@ -999,6 +1198,8 @@ cb59edd90d	Why is it my turn again this week?
 fd9d04770a	I really can’t eat this dish
 21f1916d60	Still didn’t understand this question
 1eb8ba30bd	You force this meal down, and it sits a bit heavy.
+1a5fac85c2	The meal is slow, and you barely touch the soup.
+3073ba1010	Dropped places? Write a pledge
 44e1334366	Falling behind means learning a lesson
 0441268f35	Choose your student
 e777f11ec6	The notice found the conduct broke the professional code for teachers and recorded the penalties.
@@ -1019,8 +1220,11 @@ de83075c26	Is a thicker mistake book always better?
 6267e7e71c	Gatehouse
 8e8f46cd6b	“Always you who’s special” at the door
 9f1be4fe0c	Ask whether those who don’t sign up miss lesson content
+83d9ed6b75	Ask which lines are hard to read, and just fix those
 b216af1499	Ask for a clean cloth and try another tool
+cf0f69ca54	Find out the rules, then work it out with my own scores
 9d14469f3e	Ask whether this is only an intention, and if I can take it home to discuss
+3868ae914d	Ask the form teacher whether the pledge really needs a score
 5cae3175d0	Ask the counter if there’s any hot food left I could swap for
 32e7aa3a4c	Ask if it can be explained next time, so we can go out and move today
 cf4d4ec986	Ask if I can borrow one at the break to catch up
@@ -1029,31 +1233,41 @@ cf4d4ec986	Ask if I can borrow one at the break to catch up
 f37ce9da8f	Ask if I can use the office phone
 950ca0f3dc	Ask if I can rest first and do these questions in the afternoon
 bac9ff665a	Ask if I can borrow something dry and bring it back after school
+edccd6308e	Ask if I can finish the exercises and do the dictation after
 1af8bde5e7	Ask if I can go to the school clinic first
 e47762c259	Ask if I can finish the cleaning first, then explain the problem
 9bb4d8692f	Ask if I can use up the two sets I have first
 9508cd3206	Ask if I can be noted down and make it up next time
+0fdf4a923d	Ask if I can sleep twenty minutes first, then help
 e455ccb5a6	Ask if we can go over my mistakes first; I’ll tell my parents at home too
 b48cd18282	Ask if I can finish eating by the door in two minutes
 5ac1e7d555	Ask if I can note it in my book and have it checked in person tomorrow
+a4bad34c92	Ask if it can be quieter, or the listening moved to another time
 6f62afc698	Ask if I can correct it first and ask the teacher to look tomorrow
 020d2824a6	Ask if another teacher can listen in
 fb955f76db	Ask if I can take an angle that doesn’t involve family matters
 b5a3fc93ec	Ask if we can go somewhere else and talk about what actually happened
 7091a5e8a5	Ask if we can swap the cable and redo this step
 08cc42c007	Ask if I can redo the dictation after correcting
+a91c8253f7	Ask if I can rewrite it and hand it in before the end of the day
 8e24fd94c0	Ask if there’s a long-handled tool, or if a staff member can do it
-d71521aa35	Ask if I can rest quietly leaning on the chair back
+f13e4dfdb2	Ask if the caretakers can hang it with a lift
+0d990a69a1	Ask whether the marking scheme gives credit for this method
+811685443f	Ask the subject monitor to get the two teachers to sort it out
 a99417d431	Ask which types of questions are missing, and I’ll add them
 f0c818af8f	Ask what the right approach is, so I can note it
 2cf6deb9d2	The problem is still hanging, and you keep thinking about how you’ll get home.
 8199b863ce	Write anything so they stop pushing
 e48f20c2c2	Write some famous university, just get past this
-c4b9a243b2	The rain was so heavy your school jacket is soaked. During the uniform check the teacher picks you out: everyone wears it as required, only you have to be special.
+6be89b95bc	A bowl of soup through the railings
+50c734f800	The rain was so heavy your school jacket is soaked, so you’ve hung it over your chair. During the uniform check the teacher picks you out: everyone wears it as required, only you have to be special.
 84080519e2	The page count is fine, but you spent a lot of time on repetition.
 87feff0bf8	More and more pages, and you’re already thinking about what you still have to do tonight.
+6703fef974	You understand the question now, but the form teacher says you’ll have to find your own time to make up the test.
 416fbb2bc7	You did a few more questions, but your body is tenser.
+3126cb64c1	The question seems to be misprinted
 2d19af1f6e	The working isn’t finished, and the food has gone cold.
+a203225b03	Canteen
 50f91e0996	Your tray is empty, but your body doesn’t feel great.
 ba48a9d6af	Meal card left in another jacket
 ea4c33c80a	You ate in a hurry and still don’t feel right.
@@ -1062,13 +1276,16 @@ f81ce4f89c	Put the lunch box down and go back to class so I don’t get written 
 53aaa57e4d	Year 12
 6e721a3676	In Year 12 it’s already one o’clock when you finish homework. At morning reading your head keeps nodding, and the teacher makes you stand, saying you won’t be sleepy standing up.
 36f451b9d8	Year 12 nap time becomes a quiz
+82b9c34715	The Year 12 nap break has been cut to twenty-five minutes, and the first ten are taken up by a year-group broadcast giving a “final sprint” pep talk. You’ve just put your head down when the speaker crackles on.
 b2dbd9a809	Another question in the Year 12 lunch chat
 1dd294ae73	The Year 12 revision lesson moves fast. The teacher asks “Everyone got it?”, everyone nods, and you still don’t understand why step two was transformed like that.
 2ba230c3e7	Year 12 student
 a119c22885	In a Year 12 lab revision lesson you notice a wire with broken insulation. The teacher tells your group to hurry and connect it; other groups are waiting to use it.
-d87306e39f	One last present in Year 12
+0e4d54bb6e	The Year 12 parents’ group chat is planning to take the teachers out to dinner before the gaokao. Your mum wants you to ask the form teacher tomorrow “which day suits”, and the thought of saying it makes you panic.
+1ce2825290	Year 12 morning reading lasts just twenty minutes: Chinese has a dictation, English has a dictation, and the form teacher wants last night’s maths corrections handed in too. Three subject monitors are waiting for you.
+41b79be8ea	The books on Year 12 desks are piled higher than heads. The duty check says any pile “too high” gets cleared away, so your books can only go under your feet, and there’s nowhere left for your legs.
+bd4a17a243	Going over a Year 12 mock paper, you solved one long question by a different method and got the right result. The teacher says not following the standard steps means zero marks, just like in the gaokao.
 c2ec474a67	Before the Year 12 mock exam, the teacher suddenly moves you next to the door. Noise from the corridor keeps coming in, and you worry you’ll be told again you don’t try hard enough because of your marks.
-47a2bf7791	Someone in the Year 12 class suggests giving the teacher a shopping voucher, and says don’t let the teacher know who didn’t pay. Looking at the payment list, even saying no takes a lot of thought.
 2df72e3c2b	The Year 12 teacher wants the further-study form in, saying once you sign today, no going back and forth. You haven’t looked properly at the schools and subjects yet, and your family hasn’t agreed either.
 b6fa733910	Talking about university choices, the Year 12 teacher says with your marks, forget the subject you like. Before you can say what your family thinks, you’re told to fill in the recommendation list.
 00d1edf1f8	The Year 12 planner is all red
@@ -1080,20 +1297,3 @@ cef78d8bb7	In May 2022, a teacher surnamed Ma at Ludian County No. 2 Middle Scho
 00bc3efbc8	The board is wiped before I finish copying
 c26e383aaf	Five teachers at Longxi Middle School disciplined students in simple, crude ways with excessive punishment, amounting to corporal punishment.
 da49534e24	, then see the real case behind it.
-db079885ec	Esc / P to pause, 1–3 to pick an option, Enter to continue.
-eeb6b6b769	The bell for class is ringing.
-24034a2154	Options: 1–3 · Enter to continue
-5f7a8f52e2	Move up
-247bc78d83	Move down
-162e9aef9b	Move right
-658a272f0d	Move left
-bb51eccb48	A criticism notice is flying at you, dodge it!
-1ceefa41bb	Drag the screen, use the arrow keys/WASD, or the arrow pad at the bottom left on a phone, and follow the yellow arrow to the next place.
-6ef704c2a2	Arrow keys / WASD to move · Esc / P to pause
-45d5dfcbe3	Time and school events are paused.
-3023d2a8f4	Students wear white, teachers on duty wear purple; dodge the red “criticism notices” flying at you. Walking past an office door during a break gets you called in.
-4f014fa726	Move direction
-3d798cf4b8	Continue the day
-0851681d68	Go
-c3cc62d33c	Going back to the start page ends today's round. Leave anyway?
-a203225b03	Canteen

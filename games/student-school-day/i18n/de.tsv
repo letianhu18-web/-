@@ -1,6 +1,7 @@
 437b4c38b6	07:30 durchs Schultor
-15df2442dd	100 Schulsituationen, nach öffentlichen Fällen, Bildungsdokumenten und Presseberichten.
+2a9cf85d9c	122 Schulsituationen, nach öffentlichen Fällen, Bildungsdokumenten und Presseberichten.
 8aa7f90144	Im Juli 2021 beteiligten sich eine Lehrkraft namens Li von der Huhaitang-Mittelschule in Jinhua und zwei Lehrkräfte der Mittelschule Nr. 4 in Jinhua an verbotener bezahlter Nachhilfe.
+db079885ec	Esc / P pausiert, 1–3 wählt eine Option, Enter geht weiter.
 0d72b6a956	{0} läuft
 87229fdc30	{0} Schüler · {1} · {2}
 bc57f01cee	{0} Schüler · Tag {1} · {2}
@@ -8,16 +9,21 @@ c6bcb2fcc5	{0} Schüler · Tag {1} · um {2} aus dem Schultor
 58cbb9fe30	Auch „nur zu deinem Besten“ heißt nicht, dass man schlagen darf
 564bfb76dd	„Du passt einfach nicht dazu“
 348b0c0b26	„Ich habe gesehen, was eben passiert ist“
+3d142f5b8d	Eine „freiwillige“ Zusatzstunde nach Schulschluss
 32e9519717	Noten einzeln vorlesen
 22d1f3adbd	Einer geht, die ganze Gruppe fegt nochmal
 3a6ebfd454	Alles auf einmal tragen, die Lehrkraft nicht warten lassen
 0f20bc0819	Jedes Mal, wenn du den Mund aufmachst, tut es weh, also liest du morgens leiser. Die Lehrkraft kommt und klopft auf deinen Tisch: „Nur dich höre ich nicht. Gestern Abend wieder gezockt?“
 7478f90100	Ein Buch, das nicht zum Unterricht gehört, wird weggenommen
 d9a298b957	Immer wieder abschreiben, die anderen Hausaufgaben heute Abend
+133ff119f3	Drei Spalten für jede falsche Aufgabe
 6a5b806055	Auch vor sieben gilt als zu spät
+46d17b19f0	Drei Aufgaben in zwanzig Minuten
 8dc10fc1b8	Die Mittelschule Nr. 1 in Sanming bestätigte, dass der Leiter ihrer Unterstufe sich Schülern gegenüber unangemessen geäußert hatte.
+f8dd464c5b	Alle drei hetzen und von jedem ein bisschen machen
 14f4569aeb	Unterricht
 a47cc777a0	Im Unterricht dringend aufs Klo müssen
+eeb6b6b769	Es klingelt zum Unterricht.
 e64245ffdf	Es hat schon geklingelt, und du bist noch im Flur. Die Aufsichtslehrkraft hält dich an, und hinter dir eilen auch andere in die Klasse.
 e1764cd54f	Nachmittagsunterricht
 8b9df6f13e	In der Pause erst strecken, dann Bescheid sagen
@@ -26,19 +32,30 @@ da468dc97a	In der Pause zu Hause klar sagen, dass ich die Tafel nicht sehe
 9bf8ee478e	In der Pause mit dem Zeugnis noch einmal mit der Lehrkraft reden
 f7c6cbf85f	In der Pause den Banknachbarn fragen, damit ich weiß, wo ich hänge
 c4a83056cf	In der Pause die Lehrkraft fragen, ob sie es mir nächstes Mal unter vier Augen sagen kann
+80ba14653c	Nach der Stunde fragen, wie viel mir fehlt und in welchen Fächern ich aufholen kann
 20f4e4c091	In der Pause fragen, wo das Video gepostet wurde, und zu Hause gemeinsam besprechen
 acaa4f3a37	Weiter antworten und versprechen, nächstes Mal unter die besten zehn zu kommen
 9db2f5e70a	Nicht ins Gedränge, mit einem Mitschüler noch einmal melden
 4e4eab2be7	Nicht zu fragen wagen und sich den ganzen Weg das Schlimmste ausmalen
-91b42ee4ab	Offen sagen, dass es mir nicht gut geht, und mit einem Mitschüler zur Krankenstation gehen
 5734099be9	Nicht mehr erklären, nur Reis essen
+72ff0b28fd	Beide Blätter gleichzeitig machen und den Rest mit nach Hause nehmen
+f815d8dc9d	Zwei Lehrkräfte beanspruchen dieselbe Stunde
+5897425cc2	Beides hast du geschafft, aber der Klassenlehrkraft schuldest du noch eine Erklärung.
 a6ec3d3991	Melden und den Rechenweg erklären
+b7ac53306a	Mit erhobener Hand zeigen und an der Ausgabe nach einem Löffel fragen
+807eb3f21e	Die Hand heben und die Lehrkraft um eine neue Kappe bitten
 834d0ceaa8	Auch nicken und zu Hause allein grübeln
 2485385669	Du hast die Tasche zweimal durchsucht: Dein Chinesischbuch ist wirklich nicht da. Die Lehrkraft ist schon an deiner Reihe und sagt, eine Abschlussklasse kriegt nicht mal ihre Bücher mit.
 928c07a9be	Ein Handy klingelt in der Tasche
+d97c5860ee	Zu hohe Bücherstapel werden abgeräumt
+3a05f9e2b9	Die Bücher haben einen Platz, aber die Lehrkraft sagt, erst die Klassenlehrkraft fragen.
+35eded7904	Deine Bücher werden nicht abgeräumt, aber du sitzt den ganzen Nachmittag mit angezogenen Beinen.
 b90cbda38f	Jemand, der deine Lage kennt, hilft, den Grund klar zu erklären.
 d72429b874	Der Streit steckt fest, und du fühlst dich noch schlechter.
+24034a2154	Optionen: 1–3 · Enter zum Weitergehen
 4b3ce64510	Es ist erst mal zugedeckt, aber du hast mehr Angst, entdeckt zu werden.
+c1b227a4ce	Eine Mittagsruhe von fünfundzwanzig Minuten
+a582733933	Nach zwanzig Minuten ist alles nur zur Hälfte fertig.
 413a569cce	Abgeben, bloß kein Ärger schon am Morgen
 5c450bd622	Du bist zurück in der Klasse, aber am Nachmittag etwas wacklig.
 0af9fa28fe	Du bist noch nicht mal zu Hause und hast dich schon den ganzen Weg verrückt gemacht.
@@ -61,6 +78,7 @@ c4be2b5ad7	Wer holt mich heute ab?
 8eb352f1e9	Die Aufgabe ist erledigt, aber das Gehen fällt jetzt schwerer.
 f5bb97e93b	Zurückschnappen und sagen, dass es meins ist
 328cce3a36	Kopf runter und weiter üben, ich bin das Sitzen ja gewohnt
+860ff033a5	Den Kopf senken und denken: Es ist eben so
 323c402a04	Vor der Sportprüfung zur Aufnahmeprüfung zusätzlich laufen
 468c41b103	Aus Sport wird wieder Testbesprechung
 13aaad83da	Dein Heft wird auf den Tisch zurückgeworfen, mit Rotstift steht da „Einstellungsproblem“. Du hast dreimal gerechnet, nur immer die falsche Formel benutzt.
@@ -76,12 +94,13 @@ f47d7a2230	Du willst gerade nur weniger Streit, bist innerlich aber noch angespa
 aac6f6e4f7	Du stehst nicht mehr allein umringt da, und es bleibt Zeit zum Reden.
 b8e036d5a3	Du bist nicht mehr allein; du hast jemanden gefunden, der bei dir ist.
 36596eb4d9	Du antwortest auf Angst nicht mehr damit, immer mehr Zeit draufzupacken.
-642a27ae93	Du entscheidest nicht übereilt unter Druck; du willst es mit jemandem besprechen.
 d0785f66ba	Du willst dieses immer schwerere Gespräch nicht allein führen.
+1853d7d2fc	Du willst nicht wegen eines Satzes deinen ganzen Plan umwerfen.
 b1e7dd8273	Du willst nichts verschwenden und die richtige Portion finden.
 e0db6318d2	Du willst nicht ausgeschlossen werden, fühlst dich aber etwas gedrängt.
 5403385686	Du musst nicht alles auf einmal sagen; du hast einen kleinen ersten Schritt gemacht.
 e9465fd31e	Du musst nicht alles perfekt sagen; jemand hört dir zu.
+164a732db7	Du hetzt zwischen beiden hin und her und machst keins richtig.
 aca80c6f39	Du bittest um etwas Zeit zum Nachtragen, etwas hastig.
 9b6c7a62bc	Du hast etwas Zeit gewonnen, um in Ruhe zu Mittag zu essen.
 1da4c32096	Du versuchst, die Kleinigkeit zu erledigen, ohne dich wieder in die Schlange zu drängen.
@@ -89,15 +108,18 @@ aca80c6f39	Du bittest um etwas Zeit zum Nachtragen, etwas hastig.
 1336526fbe	Du kommst aus dem Im-Kreis-Drehen heraus und machst wieder ein bisschen Fortschritt.
 2237563fc4	Ihr klärt zuerst, was nicht gut gemacht wurde, damit weniger gerätselt wird.
 8eae95aca1	Ihr wollt die Bedingungen in Ruhe gemeinsam prüfen.
+8e7a131cea	Ihr wollt genau erklären, was an der Planung nicht stimmt.
+3fa31325a9	Ihr wollt die Zeiten ausrechnen und abgeben, aber heute hast du trotzdem zu wenig geschlafen.
 7c57df6fe6	Ihr wollt klären, wofür die Zeit draufgeht, und erst mal richtig essen.
 790970d041	Ihr versucht, es wieder auf konkrete Personen und Vorfälle zu bringen.
 b06e5b3fe3	Ihr wollt Danke sagen, aber mit weniger Druck, Geld zu sammeln.
 e0b026b506	Ihr teilt die Arbeit auf, damit weniger allein getragen wird.
 00e13e8b49	Ihr sprecht aus, was ihr alle braucht.
 28e8080fee	Ihr benennt die Arbeit genau und wollt ergänzen, was fehlt.
-1d4e4e0808	Deine Gruppe hat das Zimmer halb geputzt, als jemand seine Tasche nimmt und geht. Die Lehrkraft sagt, keiner geht, alles wird nochmal geputzt – und alle, die noch da sind, schauen dich an, den Gruppenleiter.
+8515b73d58	Deine Gruppe hat das Zimmer halb geputzt, als jemand seine Tasche nimmt und geht. Die Lehrkraft sagt, keiner geht, alles wird nochmal geputzt – und alle, die noch da sind, schauen dich an, denn du bist der Gruppenleiter.
 936ed13874	Ihr versucht, ein Abschlussandenken zu schaffen, für das nicht alle Geld zusammenlegen müssen.
 b3b4cf0e0c	Ihr habt gefragt, was alle wissen wollten, und wollt weiter nachprüfen.
+b5b099b9ef	Du rettest deinen Schlaf, aber wenn eine unfertige Seite kontrolliert wird, sieht es schlecht aus.
 f46d685914	Du hast deine Privatsphäre geschützt, fürchtest aber noch, nach Details gefragt zu werden.
 695121809c	Du hast dir Zeit für die Entscheidung genommen und willst es zu Hause besprechen.
 1096fe3833	Du bleibst stehen und erklärst, was passiert ist; die Lehrkraft schickt dich erst mal in den Unterricht.
@@ -108,6 +130,8 @@ ab414d9c05	Erst bringst du das Morgenlesen hinter dich, dann willst du es genau 
 b87066c3f9	Erst kümmerst du dich um diese Mahlzeit und merkst dir, was nachzuholen ist.
 caec28ddc9	Erst überstehst du diese Stunde, dann suchst du jemanden, der dir zuhört.
 46640fd32b	Erst klärst du, wozu das Formular dient, dann überlegst du, wie du es ausfüllst.
+bad99c1802	Du fragst erst, wozu das Blatt dient; die Klassenlehrkraft antwortet ausweichend.
+c1922fcbda	Du gehst erst aus der Gefahr und erklärst dann den Grund.
 02c74c7920	Erst beendest du den Streit und merkst dir, nachzufragen, wie du es zurückbekommst.
 b9a5a87710	Erst hörst du mit dem Gezerre auf und willst gemeinsam klären, wie es aufbewahrt wird.
 4b916cb37e	Erst gibst du deinem Körper etwas Bewegung, dann überlegst du, wie du es sagst.
@@ -115,17 +139,20 @@ b9a5a87710	Erst hörst du mit dem Gezerre auf und willst gemeinsam klären, wie 
 fd2a3e7481	Erst löst du das Werkzeugproblem, dann wischst du die letzte Zeile sauber.
 174aef4349	Du lässt die zuständige Person das Gerät regeln, statt es weiter aufzuschieben.
 288d866154	Du erklärst erst, wie dich die Umgebung stört, und hoffst auf eine frühe Lösung.
+2beb242f60	Du schreibst eine Punktzahl, die du für machbar hältst, und stellst dich auf das Einzelgespräch morgen ein.
+a59aae5688	Du schreibst genau auf, wo du Punkte verloren hast; die Jahrgangsleitung ist nicht zufrieden.
 929942435b	Du willst den ganzen Abend opfern, und schon der Gedanke macht müde.
+0a2942df1f	Du willst deinen Rechenweg sprechen lassen, ohne im Unterricht zu streiten.
 92cd6d99d0	Du willst klären, wie weit es sich verbreitet hat, damit es nicht ständig über dir schwebt.
 6b36466f3e	Du willst deine Familie bitten, beim Erklären der Einzelheiten zu helfen.
 5101e2b8dc	Du willst konkrete Dinge ansprechen, nicht nur sagen, dass du nicht wechseln willst.
 797e86cd57	Du willst den Abend anders planen; heute ist trotzdem anstrengend.
 0a91a3238a	Du hast gerade den Abend durchgeplant, da teilt die Lehrkraft noch ein Blatt aus: alles machen, morgen abgeben. Deine Tasche ist schon voll, und je länger du hinsiehst, desto weniger Zeit zum Schlafen siehst du.
 820fe85869	Du holst gerade ein Dampfbrötchen heraus, da sagt die Lehrkraft, beim Morgenlesen wird nicht gegessen. Dein Magen ist leer, und als Nächstes kommt eine Doppelstunde von zwei Stunden.
+ff373051f8	Du hast gerade den Kopf hingelegt, da ruft dich die Lehrkraft ins Büro, um Prüfungsbögen zu heften – nur gut zehn Minuten, sagt sie. Die erste Stunde am Nachmittag ist ein Test, und letzte Nacht hast du auch zu wenig geschlafen.
 12657eee04	Du versuchst, ein Testblatt und dich als Mensch auseinanderzuhalten.
 170d65e2c1	Du schaffst es, es auszusprechen, mit schweißnassen Händen.
 cb969dd591	Du versuchst, den Streit zu beenden, die Stimme zittert ein wenig.
-70e76386a5	Du liegst in der Mittagsruhe so lange mit dem Kopf auf dem Tisch, dass dein Arm eingeschlafen ist, und willst dich anders hinlegen. Die Lehrkraft hat gerade gesagt, wer sich aufsetzt, hat nicht geruht. Du starrst auf die Tischkante und zögerst.
 4b4f1c6ae2	Du hast den ganzen Abend wieder vollgepackt; beim Gedanken an die Rangliste klopft dein Herz.
 674035c073	Du hast noch eine Aufgabe in den Abend gequetscht und bist schon ziemlich müde.
 6618f0d30e	Du stehst eine Weile im Wind, und der Körper, der den ganzen Vormittag gesessen hat, lockert sich etwas.
@@ -133,6 +160,7 @@ a7fc184dd7	Du und dein Banknachbar habt eine Aufgabe gleich gelöst, und die Leh
 15bd529472	Du bist zurück auf deinem Platz, der Mund noch furchtbar trocken.
 21dc507366	Auf deinem Platz wird die Sorge vor dem Heimweg immer größer.
 12b581c88b	Du sitzt in der letzten Reihe, und der Beamer spiegelt. Die Lehrkraft sagt, die Plätze gehen nach Noten: erst die Noten hoch, dann umsetzen. Deine Mitschrift ist schon eine halbe Seite leer.
+25a6258f0f	Ihr wartet etwas länger, und die Lehrkraft meckert, dass ihr trödelt.
 5898140840	Du hast eine Frage mehr gestellt und ein bisschen mehr verstanden.
 c0bf09a23a	Du versuchst, das Experiment mit sicherer Ausrüstung fortzusetzen.
 0aa8387e6a	Du versuchst klar zu sagen, was dein Körper braucht, und wartest auf eine klare Antwort.
@@ -146,9 +174,12 @@ c0bf09a23a	Du versuchst, das Experiment mit sicherer Ausrüstung fortzusetzen.
 d1dff63fe0	Du hast Angst, zurückzufallen, aber dein Körper wird immer müder.
 7ce82f83c7	Du willst eine Art auszuruhen, die niemanden stört.
 ee2acd3859	Du willst erst klären, was wichtig ist, und weniger wahllos hinterherrennen.
+12b9d2dc92	Du willst erst klären, ob so eine Einladung erlaubt ist, bevor du entscheidest, ob du fragst.
 9e1301d215	Du willst erst die Verbreitung eindämmen und klar sagen, worum es geht.
 11eec3d6a9	Du willst in den Beratungsraum, um über deine Ängste in letzter Zeit zu reden, fürchtest aber, dass die Lehrkraft dann vor der Klasse sagt, du hättest „psychische Probleme“. Gerade wartet niemand vor der Tür.
+52c89946c0	Du willst die Regel selbst verstehen, statt mit einem Satz abgetan zu werden.
 63cdf1dee2	Du willst es klar erklären, statt es allein durchzustehen.
+bef616d47a	Du willst die Analyse auf die Arbeit stützen; die Jahrgangsleitung sagt, dann komm nach Schulschluss wieder.
 984d0c6a65	Du willst Lernaufgaben und Pausen konkreter planen.
 3080c099a5	Du willst die Lernaufgaben wieder zu dir und in den Unterricht holen.
 dcd292d251	Du willst aus dem vergessenen Buch ein Problem machen, das sich heute lösen lässt.
@@ -159,6 +190,7 @@ dcd292d251	Du willst aus dem vergessenen Buch ein Problem machen, das sich heute
 db415d3a2c	Du willst wissen, was du verbessern kannst, statt immer hektischer zu laufen.
 544adbddc4	Du willst wissen, wie man es lernt, nicht nur den Test wiederholen.
 7c0dffd93a	Du willst, dass der Druck aufhört, ziehst dich innerlich aber immer mehr zusammen.
+0d66e9f64b	Du willst die Wahl selbst verstehen, statt sie von einem Satz entscheiden zu lassen.
 4f5a288adc	Du willst, dass noch ein Erwachsener weiß, was hier los ist.
 e9d6be1f1e	Du willst deine Lernaufgaben in eine Reihenfolge bringen, die du schaffen kannst.
 6a73289175	Sie sollen sehen, wie viele Aufgaben du schon trägst.
@@ -178,10 +210,16 @@ cf8367639e	Du hast Hilfe geholt und dich nicht allein hineinziehen lassen.
 cc158c982d	Du hast eine Art gefunden, mitzumachen, ohne dass alles an dir hängt.
 af1d08af77	Du hast einen Weg gefunden, zu Hause Bescheid zu geben, ohne ums Handy zu streiten.
 48c722ea17	Du gibst zu, es vergessen zu haben, und hast eine Lösung für den heutigen Unterricht.
+d23e9881a7	Du machst aus einem vagen Rat eine konkrete Rechnung.
+99141a8121	Du machst aus einem Etikett ein paar Fragen, die sich klären lassen.
+035ec4389e	Du gibst eine Aufgabe zurück, die nicht deine ist; deine Mutter ist etwas verärgert.
+9b0dbb273a	Du legst beide Termine offen, musst am Ende aber trotzdem hetzen.
 13d8b309c4	Du gibst die Aufgabe zurück, damit sie sicher erledigt wird.
+4bcdbd92a5	Du trennst klar, was du kannst und was nicht; der Gruppenleiter macht sich eine Notiz.
 562ffcab88	Du behältst die Infos und lässt dich nicht von der Angst sofort anmelden.
 044c7b2f7c	Du legst Interessen und Lernen offen hin und suchst einen machbaren Plan.
 db1584b0c1	Du sagst jemandem, der es regeln kann, genau wo und was passiert.
+900bcbfb72	Du gibst den Konflikt an jemanden, der vermitteln kann, und wartest auf das Ergebnis.
 b68a8e7d42	Du legst die Aufgabenteilung offen und hoffst, dass sich alle daran halten.
 3bb82b96bd	Du sprichst den Druck aus; wenigstens musst du nicht mehr so tun, als wäre alles gut.
 8baf13e457	Du erklärst den Grund klar und hoffst, dass nach der Lage entschieden wird.
@@ -207,34 +245,42 @@ ed923ac295	Du holst deine Aufmerksamkeit zur Aufgabe zurück und versuchst, dem 
 e014b8fa1d	Du hast ausgesprochen, dass du den Unterricht klar sehen musst.
 5ab70af05c	Du legst das Problem offen, statt es dir mit Gewalt aufzuladen.
 cb411cd7ef	Du hältst die Tränen zurück, aber die Brust ist noch eng.
+6ed66eca5b	Du sagst, was deine Augen brauchen, und wartest auf die Antwort der Lehrkraft.
 dc20918aa1	Du hast deinen Stress an einen Mitschüler weitergegeben und fühlst dich trotzdem unwohl.
 0e56c934d3	Du hast die Antwort verkehrt herum gesagt, und hinten lacht jemand. Die Lehrkraft setzt eine spitze Bemerkung drauf; du weißt nicht, ob du sitzen oder stehen sollst, und dein Gesicht glüht.
 63a50ba0d0	Du trennst klar, wobei du helfen kannst und was du nicht machen willst.
+6718bad2e4	Du erklärst deine Lage, und die Lehrkraft sucht sich jemand anderen.
 41f205d8f3	Du sagst klar, was du willst, bist aber noch etwas nervös.
 0e3643d7bf	Du machst aus der Forderung einen klaren Umfang, mit weniger blindem Abschreiben.
+7527989004	Du grenzt die Forderung auf das eigentliche Problem ein.
 eeea5f0e16	Du sagst kurz und klar, was geprüft werden muss.
 d49ca6b4dd	Du nimmst die Schuld auf dich und fühlst dich noch ungerechter behandelt.
 6bbace9a6f	Du stellst deine körperliche Sicherheit an erste Stelle und hältst nicht mehr allein durch.
+453130e34f	Du erklärst, wie es dir geht, und die Lehrkraft lässt dich zuerst hinaus.
 4f40efff09	Du hast deine Grenze ausgesprochen, aber dein Herz klopft die ganze Zeit.
 c83f8859d3	Du hast diese Kleinigkeit locker geteilt.
-e9fe918348	Diese Essenszeit nimmst du dir für dich.
+dfc266d560	Diese Essenszeit nimmst du dir für dich, aber die Aufforderung im Gruppenchat geht dir nicht aus dem Kopf.
 681ec660c6	Du legst die Aufgabe weg und hast wenigstens eine Pause vereinbart.
 cafe9abb0c	Du erklärst das Mengenproblem und willst vermeiden, dass es sich täglich wiederholt.
 77b6c61d75	Du hast das Problem auf einen konkreten Schritt eingegrenzt und endlich etwas gesagt.
 479d92c4c8	Du fragst nach der Reihenfolge und wirst weniger von beiden Seiten angefahren.
 98a38d46e5	Du sprichst deine Bedenken vorab an und willst die Grenzen des Gesprächs kennen.
+227b68c446	Du überlässt die Arbeit in der Höhe Leuten mit Werkzeug; die Lehrkraft sagt, dann eben morgen.
+27d994cae0	Du bringst den Mülleimer raus und entdeckst im Baum neben dem Müllplatz ein Hornissennest; ein paar Hornissen kreisen um den Eimer. Die Lehrkraft ruft von oben, du sollst dich beeilen.
 117c8bc942	Du wischst bis in die Ecke des Klassenzimmers, wo eine Steckdosenleiste auf dem Boden liegt. Die Lehrkraft an der Tür sagt, schnell alles wischen, und merkt nicht, dass die Stelle schon nass ist.
+c6fbde82c8	Du hältst dich an den Ablauf und wartest; die Nachbargruppe reicht dir eine Kappe.
 45d4a1163c	Du vergleichst mit dem Heft und hältst Vermutungen nicht für Tatsachen.
+6d8a15511b	Du schlägst etwas vor, das nicht die Mittagsruhe kostet, und wartest auf die Antwort.
 1521cd245e	Du schlägst einen Weg vor, um zu prüfen, ob du es verstanden hast.
 6dfdedb3eb	Du nennst eine konkrete Richtung und willst die Wahl gründlich besprechen.
 64c10191fd	Du nennst ein konkretes Bedürfnis, statt beim Klagen stehenzubleiben.
 d3a803ee85	Du bittest darum, deinen Zustand prüfen zu lassen, und wartest auf die Antwort der Lehrkraft.
-ff91f7159c	Du schlägst eine andere Art auszuruhen vor und wartest auf die Antwort der Lehrkraft.
 74f312f7ac	Du bietest eine machbare Aufgabe an, statt dich beim Tragen zu überfordern.
 8a33755874	Du hast die Tafel nicht sauber gewischt, und die Lehrkraft sagt, du arbeitest eben schlampig. Überall ist Kreidestaub, und deine Augen tun auch etwas weh.
 93c91b632c	Du hast das Heft verbessert, aber die Frage hängt noch.
 1607e61cad	Du musst nach der Schule den letzten Bus nach Hause erwischen. Die Lehrkraft behält die Klasse kurzfristig da, um Tests zu besprechen, und sagt, keiner geht. Du hast schon zweimal auf die Uhr geschaut.
 0c6339544b	Du bist ein ganz normaler Mittelschüler in China.
+5c8afb8adc	Du bist für die Versorgung der Klasse zuständig, und die Lehrkraft schickt dich, Suppe für alle zu holen, und ruft dich direkt nach vorn in der Schlange. Hinten fragt jemand, warum du darfst; du stehst etwas verlegen mit dem leeren Topf da.
 85713ca028	Du zögerst gerade nicht mehr, hast aber eine Sorge mehr.
 102a8a062d	Du sagst erst mal nichts, aber die Peinlichkeit häuft sich nach und nach.
 cf580579d2	Gerade fragt niemand nach, aber die nasse Kleidung klebt furchtbar.
@@ -243,8 +289,10 @@ fda4e9e1a0	Du bekommst eine kleine Atempause und merkst dir, in der Pause etwas 
 9a7f9cc444	Du streitest nicht mehr, aber diese Mahlzeit reicht nicht wirklich.
 74e679e9f9	Du erklärst nichts mehr, aber dein Körper fühlt sich immer wieder schwer an.
 6a6bd155c2	Du sagst nichts mehr und hoffst nur, dass das bald vorbei ist.
-c807299acd	Du hast die Frage nicht fallen lassen und dir Zeit dafür genommen.
+50db436597	Du hast keinen Ton gesagt und trotzdem einen Löffel bekommen.
+bd057710d8	Du hast die Frage nicht fallen lassen, aber die nächsten Schritte werden auch unklar.
 7964ff518c	Du sagst nichts mehr, aber das Unwohlsein geht nicht weg.
+863426e265	Du bist kein Risiko eingegangen, und der Schritt hat dich nicht lange aufgehalten.
 84720232d2	Du hast nicht in der Tür gestritten und Raum für ein Gespräch gelassen.
 2657b3c3bb	Du hast nichts gesagt, aber der Brief macht dich die ganze Zeit unruhig.
 81d46a448e	Du hast nicht sofort zugesagt und willst dir erst die Bücher ansehen, die du schon hast.
@@ -255,39 +303,49 @@ ddf74f3032	Du hast nicht jeden Schritt allein gelöst und fühlst dich etwas lei
 b2e49223f2	Du bist nicht weit weggegangen und hast den Blick kurz von den Aufgaben gehoben.
 3f679c6318	Du hast das Gerät nicht angefasst, fürchtest aber noch, dass jemand dorthin tritt.
 a170203e4c	Niemand hat weiter nachgefragt, aber die Kränkung sitzt noch fest.
-108db2d44b	Du hast auf deinen Körper geachtet und versucht, andere nicht zu stören.
+827a9f2484	Dein Vater hat dir eine Suppe gebracht, die den ganzen Morgen gekocht hat. Der Pförtner sagt, Eltern dürfen in der Mittagspause der 12. Klasse nicht herein, und die Lehrkraft sagt, Schüler dürfen das Unterrichtsgebäude mittags nicht verlassen. Dein Vater winkt dir hinter dem Zaun zu.
 9a9ddb4b87	Du behältst die Infos und willst deine eigenen Gedanken einbringen.
+c2b70ca0ef	Du siehst ihm nach, wie er mit der Thermoskanne geht, und fühlst dich mies.
 730ba04708	Deine Augen sind müder, und dein Kopf hat sich auch nicht erholt.
+d247c11c78	Du schläfst kurz, dann weckt dich die Aufsicht und fragt, warum du nicht zuhörst.
 1317c880aa	Du gehst von der Ausgabe weg, und mit leerem Magen wird der Nachmittag härter.
 c24ff17c2a	Du wartest, bis es ruhig ist, um es zu erklären, statt vor Ort zu streiten.
 be327583bf	Endlich hast du jemanden, dem du erzählen kannst, wie peinlich das eben war.
 bd463cab3a	Du holst dein Wasser nächstes Mal zu einer anderen Zeit; erst mal keine Eile.
+63f6ca9cee	Du bringst die beiden Blätter in eine Reihenfolge.
 542606e862	Du hast dem kleinen Fortschritt von heute einen Platz gegeben.
 9cac0bd911	Du hast deine Aufgaben geordnet und deinem Körper etwas Luft gelassen.
+9f893cbf44	Du teilst die Arbeit ein, musst aber trotzdem fragen gehen.
+aff8220621	Du planst Zeit fürs Ausruhen und fürs Helfen ein.
 dece7d4cbb	Du hast eine Pausenzeit festgelegt und jagst nicht mehr dem Livestream hinterher.
 a082ddfa25	Du hast dir etwas Raum für den Aufsatz und für deine Privatsphäre gelassen.
 2c9b27a5cd	Du hast beiden Seiten einen Puffer gelassen und willst deine Schwierigkeiten erklären.
 f7c5f009f3	Du hast den Hergang für spätere Gespräche festgehalten und fragst erst mal nicht weiter.
+0d1b8eb0c7	Du gönnst deinen Augen eine Pause und verpasst beim Diktat nicht viel.
 156008beca	Du gönnst dir etwas Ruhe und lässt andere wissen, dass es dir schlecht geht.
 570f569ae5	Du verschaffst dir Vorbereitungszeit und übernimmst einen Teil der Aufgabe.
 adfeea1415	Du hast dir einen Rahmen gesetzt, statt alles auf einmal zu schultern.
 19db9171cf	Du hast dir eine Reihenfolge gemacht und das Umgebungsproblem notiert.
 89d8710b00	Du hast eine machbare Reihenfolge gefunden, statt alles zusammenzuquetschen.
+47e98b02ae	Du nimmst dir etwas Abstand, ohne ihn anzufahren.
 bcd3bac843	Du hast dir Zeit gelassen und willst die Sache zu Hause besprechen.
+2e53cccec0	Du findest Zeit fürs Neuschreiben, ohne den Sportunterricht zu opfern.
 31f416ae77	Du hältst weiter den Kopf unten; dein Nacken ist steifer als vorher.
+3d226faf03	Du sagst das meiste auf, und für die hängende Zeile hast du jetzt einen Anhaltspunkt.
 ba6aecaff3	Du hast gesagt, was du dir wünschst, und versuchst, die Sportzeit zu retten.
-83f1e03ae1	Du bedankst dich und erklärst, dass du dich an dem Geld nicht beteiligst.
 9347b61cff	Die Aufsichtslehrkraft hält dich an und verlangt, dass du im Büro erklärst, was los ist.
 a8a6e55719	Du wirst auf den Flur gerufen, und die Lehrkraft wird immer gemeiner; vorbeigehende Schüler schauen herüber. Die Kleinigkeit, die du erklären wolltest, hört niemand an.
-9cf11c2feb	Du erklärst dein Unwohlsein ernsthaft, und die Umstehenden wissen es nun auch.
 240dd0319f	Du beschreibst, wie sich dein Körper anfühlt, statt nur eine Zahl zu nennen.
+eddb2b4a10	Du hältst andere davon fern und überlässt es denen, die sich darum kümmern können.
 7615dd4b2c	Du zeigst den anderen die tatsächliche Menge und willst sie gemeinsam anpassen.
 690281484b	Du lässt andere wissen, wie es deinem Körper geht, statt allein durchzuhalten.
 b4a587c55d	Du sorgst dafür, dass noch ein Erwachsener weiß, was passiert ist.
 1da137882d	Du sagst den Mitschülern, sie sollen die Stelle meiden, und willst es gemeinsam regeln.
+17a54a5a11	Deine Familie bestätigt es, und du stehst nicht mehr dazwischen.
 5549a5f098	Du sagst der Person, die sich um dich kümmert, dass sich die Zeit geändert hat.
 e165304584	Du sagst dem Erwachsenen, der sich um dich kümmert, was los ist.
 e7ae9078a6	Du schreibst langsamer, und dein Kopf kommt endlich ein Stück mit.
+8458400bc5	Du merkst dir die Musterlösung und traust dich nicht mehr an deinen eigenen Weg.
 9cea3231d5	Du hast dir Ausgabe und Uhrzeit gemerkt und willst es später erklären.
 664647d306	Du bleibst bei den Fakten und erfindest keine Gründe für andere.
 241719519c	Du erklärst die einzelnen Schritte, statt nur um richtig oder falsch zu streiten.
@@ -300,6 +358,7 @@ be21a9912b	Du versuchst, dem Thema Grenzen zu setzen, und willst den Hergang auf
 86ab7f6efa	Du hast gesagt, wohin du gehst, und es diesmal in die Klasse geschafft.
 776e4e06b9	Du hast die Lage erklärt und die Aufgaben auf eine andere Zeit verschoben.
 c6c39305c6	Du hast gesagt, wie es dir geht; du willst nicht mehr alles weglächeln.
+c356e324a2	Du erklärst deine Termine, und die Lehrkraft lässt dich pünktlich gehen.
 3ba1648bc0	Du hast den Hergang erklärt und willst zu Hause gemeinsam deinen Tagesablauf prüfen.
 3a85e6f399	Du hast deinen Zustand erklärt und schreist dir nicht mehr die Stimme aus dem Hals.
 903850f2ee	Du erklärst den Grund und willst dich erst mal aus dem Nebel holen.
@@ -322,6 +381,7 @@ bf783f4370	Du rennst der Reihe hinterher; für Körper und Kopf wird es schwerer
 561f62ea48	Du bist zurückgewichen, aber das Problem ist nicht gelöst.
 be86abe49a	Du hast die Tür gemieden, aber das Problem verfolgt dich weiter.
 8a9e8100c4	Du hast nach dem gefragt, worüber sich alle Sorgen gemacht haben.
+6492a83a04	Du erfährst genau, wie viel gefehlt hat, bekommst aber auch ein „Denk nicht so viel nach“ zu hören.
 6e24083e7b	Du weißt jetzt den genauen Fehler; das ist besser, als auf die rote Zeile zu starren.
 a54860ec55	Erst musst du diese Peinlichkeit verdauen, dann entscheiden, wie du redest.
 ba43f5986d	Nochmal kräftig wischen, Hauptsache, sie hört auf zu schimpfen
@@ -330,11 +390,14 @@ ba43f5986d	Nochmal kräftig wischen, Hauptsache, sie hört auf zu schimpfen
 45696c5a8a	Nach amtlichen Dokumenten
 4187b7be0b	Zum Thema Schulessen und gesunde Ernährung geschrieben; die Geschichte mit dem Dampfbrötchen ist erfunden.
 cd4985faf2	Zum Thema Schuldisziplin geschrieben. Anfliegende Mitteilungen und Ausscheiden bei Berührung sind Spielmechaniken aus dem Original.
+3a089e989e	Die Verpflichtung ist abgegeben, und diese Zahl lastet auf dir.
 b75f84e9f4	Das Versprechen ist raus, und jetzt lastet noch etwas mehr auf dir.
 e57cced4ed	Die Countdown-Tafel zählt wieder einen Tag weniger
 d20412b30b	Das Heft vom Banknachbarn leihen und schnell die Lücken füllen
 50001fd51b	Putzdienst
+5f140890b6	Beim Putzdienst sollt ihr ein Banner im Flur aufhängen: „Ein Punkt mehr, tausend Konkurrenten weniger.“ Die Leiter wackelt, und nur ein Mitschüler hält sie fest.
 962fedfd94	Die Aufsichtslehrkraft wird bei der Disziplinkontrolle handgreiflich und sagt, sonst merkst du es dir nicht. Du schaust zur Bürotür und willst Hilfe holen, hast aber Angst, als Petze zu gelten.
+9ae90958d1	Die Aufsicht sagt, die Essenszeit der 9. Klasse sei kostbar: Wer redet, isst mit der Schüssel an der Wand stehend. Du willst deinen Banknachbarn um einen Löffel bitten, aber die Worte bleiben dir im Hals stecken.
 042fd6cb2d	Anhalten und die Lehrkraft wegen der Steckdosenleiste rufen
 9d5fd34385	Heimlich ins Blatt schauen, jede Aufgabe mehr zählt
 23f8869d3a	Steif bleiben, bis das Foto gemacht ist; nicht noch Widerworte dazu
@@ -343,14 +406,17 @@ fcbfd7c837	Erst runtersteigen und sagen, dass der Stuhl wackelt; wir brauchen ei
 84da0de65e	Erst mal nichts sagen; nach der Schule die Familie um Hilfe bitten
 44ae2fc010	Erst mal lassen; in der Pause bei Freunden runterkommen
 dad449dec3	Irgendwas hinschreiben und später raten
+3bf99aa8d9	Erst die Berichtigung abgeben und dem Chinesisch-Fachsprecher sagen, dass ich das Diktat später schreibe
 20e01e2fc1	Erst abgeben und fragen, wo es aufbewahrt wird und wann ich es zurückbekomme
 b0e2c24783	Einfach zahlen, damit keiner sagt, es ist mir egal
+3e52e0f6f7	Erst das Blatt machen, das heute fällig ist, und beim anderen nachfragen
 e09d361218	Erst das machen, was ich kann; heute Abend nur die wichtigsten Fehler ansehen
 c97915ef67	Erst das machen, was ich gehört habe; in der Pause mit anderen Rückmeldung geben
 69ff6916dd	Das Dringendste zuerst, die Schlafzeit bleibt
 dbf449cda3	Erst die Aufgaben, bei denen ich mich konzentrieren kann; nach dem Test Rückmeldung geben
 15ddab08f8	Erst aufhören und der Lehrkraft das Kabel zeigen
 8e02996f7d	Erst die unverfänglichen Teile schreiben, vor dem Veröffentlichen nachfragen
+426bd6d8d6	Drei vollständig machen und fragen, ob ich in zwei Tagen abgeben darf
 9b866a314d	Einfach unterschreiben, sonst werde ich später anders behandelt
 c84efa3581	Erst die drei wichtigsten Punkte markieren, den Rest aushandeln
 b2ddd1dcce	Jetzt nicht streiten; zu Hause die Eltern um Hilfe bitten
@@ -363,7 +429,6 @@ f8b2eeabae	Erst essen, die Aufgabe in der Klasse besprechen
 ce0722b246	Erst durchatmen, dann erklären, was mich aufgehalten hat
 c9859f4d65	Erst zwei Schlucke Wasser, in der Pause nachholen
 08f5c494fb	Erst etwas trinken und ein bisschen bei ihm sitzen
-b5719f826f	Erst zu Hause erklären, morgen gemeinsam besprechen
 dd99a01608	Erst zurück in die Klasse; in der Pause nach dem Ansturm wiederkommen
 a966aac806	Erst hinsetzen, in der Pause bei Freunden Dampf ablassen
 86d7d93a7d	Ab in die Tasche; aus den Augen, aus dem Sinn
@@ -380,6 +445,7 @@ d0ebc5e31c	Erst die Tafel verdecken, nach dieser Seite weitersehen
 b174b993a4	Aufs Morgenlesen konzentrieren, in der Pause fragen, wann ich es zurückbekomme
 2bacd90958	Für alle die Schuld nehmen und die Lehrkraft bitten, uns früher gehen zu lassen
 d622e9c0fc	Nach den Lösungen korrigieren, die Klasse soll nicht auf mich warten
+486a1b3ebe	Hochklettern und aufhängen, schnell fertig werden
 f2bc47929f	Einkreisen, in der Pause vom Banknachbarn erklären lassen
 6d0601b596	Alles festhalten, zu Hause mit der Familie nachfragen
 48dcce5b18	Jetzt schlafen, morgen fragen, ob es eine Aufzeichnung gibt
@@ -388,6 +454,7 @@ f2bc47929f	Einkreisen, in der Pause vom Banknachbarn erklären lassen
 78e3c08e02	Erst aufstehen, nach dem Unterricht sagen, dass ich nicht dabei war
 973eb2386d	Zusagen, sie kürzer zu schneiden, damit die Klasse nicht mehr starrt
 cc59312f74	Um die Stelle herumgehen; wenn ich was sage, heißt es wieder, ich mache Umstände
+2b7824e00d	Die zwei Teile aufsagen, die ich kann, und den Gruppenleiter um ein Stichwort für die Zeile bitten
 d34c90cfca	Erst annehmen; in der Pause vom Banknachbarn erklären lassen
 db735aeaf7	Zugeben; je mehr ich erkläre, desto mehr klingt es nach Ausreden
 06e17adadc	Erst alle wiederholen lassen; ich rede allein mit der Lehrkraft
@@ -401,14 +468,19 @@ ccb0c8d7de	Sagen, dass ich nächstes Mal bestimmt gut abschneide, und mich schne
 5f36e116f0	Weggehen; ich habe Angst, dass ich als Nächstes dran bin
 57732373d1	Weggehen; ich habe Angst, dass alle sehen, wie ich reingehe
 0b1aece511	Erst der Familie die Anforderungen erklären und gemeinsam nach Alternativen fragen
+3e839482dd	Der Klassenlehrkraft erst den Termin erklären und fragen, ob ich die zweite Hälfte schreiben kann
 1303d4393d	Erst mit der zuständigen Person reden und eine leichtere Aufgabe übernehmen
 94508d9aee	Erst in die Klasse; nach der Schule die Eltern nach der Zeit fragen lassen
+25c2404dbb	Zurückgehen und der Lehrkraft sagen, dass dort Hornissen sind
 0972d09c39	Erst zurückweichen und eine andere Lehrkraft holen
+fda2613df6	Erst die Augen schließen und reiben, dann die Wörter schreiben, die ich kann
 53613cc2c3	Erst kurz die Augen zumachen; nach dem Unterricht mit der Lehrkraft Prioritäten klären
 f97eff5509	Erst fragen, was vertraulich bleibt, dann entscheiden, wie viel ich erzähle
 e4f771d190	Erst fragen, um welche Sache es geht, dann zu Hause ehrlich erzählen
 74da6cb829	Erst fragen, wie die Ausgabe-Schlange läuft, und mich danach richten
 1af055517a	Erst fragen, ob wir unter vier Augen reden können, ohne den Screenshot zu zeigen
+52ef8f8099	Erst die beiden Diktate, und der Klassenlehrkraft sagen, dass ich die Berichtigung in der Pause abgebe
+7fdee16916	Alles unter die Füße stopfen und irgendwie sitzen
 20fd84c9db	Erst schlafen, wenn alles fertig ist, egal wie spät
 2866a7fe1f	Noch ein paar Seiten abschreiben, damit das Heft dicker wirkt
 3f4b44ddbc	Noch zehn Minuten, dann fährt kein Bus mehr
@@ -416,9 +488,10 @@ e4f771d190	Erst fragen, um welche Sache es geht, dann zu Hause ehrlich erzählen
 348687495a	Noch eine Aufgabe, dann Pause
 4c1029daa3	Nochmal sagen: Es ist wirklich dringend, darf ich kurz raus?
 4fc8e6ef99	Die Beschwerden nochmal beschreiben und den Banknachbarn mitgehen lassen
+e91beee839	600 hinschreiben, damit ich nicht allein dableiben muss
 52fdcf8414	Farmers’ Daily · verbreitet die Mitteilung über erzwungene Haarschnitte an der Mittelschule Nr. 1 in Dianjiang
+3aea43a198	Du sitzt die Zusatzstunde ab, und dein Zahn tut die ganze Zeit weh.
 47390d0c18	Einfach essen; wer viel sagt, bekommt Ärger
-a17b882d89	Die Elterngruppe der 9. Klasse sammelt Geld für ein Abschlussessen und Geschenke für die Lehrkräfte; manche Mitschüler sagen, wer nicht zahlt, gehört nicht dazu. Du würdest gern mit allen feiern, willst aber nicht zu Geschenken gezwungen werden.
 a17a68b264	Ein paar Leute haben deinen Freund in eine Ecke gedrängt und reißen ihm immer wieder Sachen weg. Du sagst es einer Lehrkraft, die meint, dass Jungs herumalbern, sei normal, und du sollst dich nicht einmischen.
 222a723c0a	Quelle: {5}
 8d37937711	Aus dem Schultor
@@ -430,8 +503,12 @@ ffb5ded096	Der Test von letzter Woche ist kaum besprochen, da teilt die Lehrkraf
 11b1b99ca1	9. Klasse
 b95b15cb67	Im Sporttraining der 9. Klasse hast du gerade einen Lauf hinter dir, die Beine sind schwer. Die Lehrkraft sagt, wer Angst vor Müdigkeit hat, holt keine Punkte, und wer die Marke nicht geschafft hat, läuft noch eine Runde.
 5a76cd2c0e	Im Putzbereich der 9. Klasse wurden zwei Papierschnipsel gefunden, und die Lehrkraft will von jedem von euch eine Selbstkritik von tausend Schriftzeichen, abzugeben heute Abend. Beim Gedanken an die unberührten Hausaufgaben brummt dir der Kopf.
+4fabfad565	Beim Übungspraktikum Chemie in der 9. Klasse fehlt die Kappe eurer Spirituslampe. Die Lehrkraft sagt, die Prüfung wartet nicht: Nicht suchen, einfach auspusten und weiter.
 8132c6f224	Nach der Mittagsruhe in der 9. Klasse gehen dir die Aufgaben nicht aus dem Kopf, die du zuletzt falsch hattest. Die Lehrkraft sagt, in der Mittagsruhe keine Bücher, aber du hast Angst, die Zeit zu verschwenden.
+3c0b3da1d5	In der Mittagsruhe der 9. Klasse lässt die Lehrkraft immer wieder Englisch-Hörverständnis für die Aufnahmeprüfung über die Lautsprecher laufen – im Schlaf bleibe auch was hängen. Du wälzt dich hin und her und schläfst nicht ein.
 f08f7861ba	Schüler der 9. Klasse
+a17b882d89	Die Elterngruppe der 9. Klasse sammelt Geld für ein Abschlussessen und Geschenke für die Lehrkräfte; manche Mitschüler sagen, wer nicht zahlt, gehört nicht dazu. Du würdest gern mit allen feiern, willst aber nicht zu Geschenken gezwungen werden.
+c08c2cf337	Beim Morgenlesen der 9. Klasse wird das Aufsagen klassischer Gedichte geprüft; der Gruppenleiter sagt, wer es nicht kann, muss im Flur stehen und dort lernen. Die ersten zwei Teile kannst du gut, aber im letzten hängst du immer an derselben Zeile.
 f07c713ee6	Die Lehrkraft der 9. Klasse kontrolliert die Fehlerhefte und sagt, deins ist zu dünn. Du hast gleichartige Fehler zusammengefasst, aber sie hat nur die Seitenzahl angesehen.
 5fb47f4c04	Die Lehrkraft der 9. Klasse will, dass die Eltern heute Abend einen ganzen Test korrigieren und unterschreiben. Deine Eltern haben Spätschicht und verstehen die Geometrie ohnehin nicht; du überlegst schon, wie du es ansprichst.
 15b8729330	Beim Englisch-Hörtraining der 9. Klasse hört man hinten nur ein Brummen. Die Lehrkraft sagt, in der Prüfung wartet auch niemand, und will nichts mehr von der Lautstärke hören.
@@ -440,24 +517,32 @@ cdd3c446e7	Von außen sieht es keiner, aber dir geht es noch nicht gut.
 2b2cd13874	Vor ein paar Tagen hast du dir den Fuß verstaucht, aber die Aufsichtslehrkraft lässt dich mit allen Tische tragen, weil die anderen nicht alles allein machen können. Jeder Schritt tut weh.
 25d3fb9e59	Restenergie
 6719a61b33	Warum muss der Haarschnitt gleich vor Ort sein?
+3bf94faf5e	Du bekommst den Löffel, und die Aufsicht schaut kurz herüber.
 f10556f313	Das Brötchen ist kalt geworden, und du denkst schon ans Mittagessen.
 a8464c2b60	Mehr Aufgaben in der Tasche, mehr Sorge, nicht mitzukommen.
 415332f647	Krankenstation
+68b35164c4	Alle elf im vollen Format schreiben
 8ca0cbca72	Mittagsruhe
 91e5ad671b	Du kannst in der Mittagsruhe einfach nicht schlafen, und vom Liegen auf dem Tisch tut dir der Nacken weh. Kaum hebst du den Kopf, um dich anders hinzulegen, schreibt die Aufsicht an der Tür deinen Namen auf.
 17a50c2dfa	Nach der Mittagsruhe reden; ich war nicht dabei
 af02400f01	Nach der Mittagsruhe der Lehrkraft sagen, dass mein Schlaf gerade durcheinander ist
+ca1d02824f	Nach der Mittagsruhe mit dem Klassensprecher anregen, das Hören in die Lernstunde zu legen
+368e08c28d	Hörverständnis in Dauerschleife zur Mittagsruhe
 b3f3314e34	In der Mittagsruhe ist dir schwindelig, und du willst zur Krankenstation. Die Lehrkraft sagt, alle anderen schlafen, mach keinen Aufstand; in der ersten Nachmittagsstunde kommt Wichtiges.
+36af6567ee	In der Mittagsruhe zum Heften gerufen
+c46775c59c	Die Mittagsruhe ist vorbei: Du hast kein Wort behalten und auch nicht geschlafen.
 284a465d91	Die Mittagsruhe ist vorbei, aber deine Schultern sind noch verspannter.
 1c5c8e8bb3	Bei der Wohnheimkontrolle am Mittag findet die Lehrkraft einen Brief deines Freundes und will ihn ein paar Leuten vorlesen. Du stehst am Bett und willst den Brief zurück.
 663529e2e8	Mittagessen
 893d183fd7	Mitten im Mittagessen geht es deinem Bauch schlecht, und die Lehrkraft denkt, du willst schon wieder früher gehen, und schickt dich zurück auf den Platz. Dein Sitznachbar sieht, dass du blass bist.
 d546d5ce25	Du hast erst die Hälfte gegessen, da ruft die Lehrkraft an der Tür alle zum Verbessern in die Klasse zurück. Dein Magen ist noch leer, und beim Aufstehen mit der Essensbox riechst du nur das Essen.
 6c725ca2d5	„Lernfotos“ sogar in der Mittagspause
+35d51a2198	Die Wörter sind geschrieben, aber deine Augen brennen noch mehr.
 bfa62ec2a8	Sauberkeit durchgefallen, Selbstkritik schreiben
 e8c4ce5a5c	Nach einer halben Seite fällt es dir immer schwerer, dich zu konzentrieren.
 4a109f0c19	Im Test steckt ein Zettel. Die Lehrkraft hat geschrieben: „Dieser Schritt ist klarer als letztes Mal, verbessere weiter so.“ Du liest ihn zweimal; ausnahmsweise willst du ihn nicht gleich verstecken.
 f2a12be71e	Test aufschlagen; etwas zu sagen bringt sowieso nichts
+3ddd244fa4	Du schaffst alle Blätter, kommst aber von dieser Liste nicht los.
 aef4cb9d00	Stress
 8bd09d8fa0	Stress {3}
 f1945f85bf	Stress erreicht 100 oder Energie fällt auf 0: ausgeschieden
@@ -465,40 +550,57 @@ f1945f85bf	Stress erreicht 100 oder Energie fällt auf 0: ausgeschieden
 12cd0b10ea	Stress am Anschlag
 3bd116fe41	Toiletten
 2afa6b5f3c	Ziel: {0}
+2c778b6e4b	Hingehen; müde sein bringt mich nicht um
 a158ac6ad9	Spricht es sich herum, wenn ich zur Beratung gehe?
 046cd6a1d0	Eine andere Lehrkraft holen und sagen, wo sie sind
+f7e845a74c	Zur Fragestunde gehen und den Test später nachholen
 a51c55267d	Danke sagen und gleich nach etwas fragen, das ich nicht verstanden habe
 deb1250994	Eine kleine Runde gehen, beim Klingeln zurück
+f045ac3b2f	Die Lehrkraft fragen, in welchen Fächern es fehlte und wie es nächstes Mal berechnet wird
 515d6d4768	Eltern sollen wieder korrigieren und unterschreiben
 3328521414	Schon wieder ein einheitliches Set kaufen?
 04051fa72a	Bei der Frisurenkontrolle sagt die Lehrkraft, dein Haar verstößt gegen die Regeln, und holt eine Schere, um es gleich zu erledigen. Leute sammeln sich; du willst nur nicht, dass sie schneidet.
 b55e50d7ff	Verletzt zu werden ist nicht die Schuld der Schüler.
 2062d62706	Ein anderes Klassenzimmer
+0064c749ad	Nur die Analyse schreiben, keinen Platz versprechen
 828324b23a	Nur sagen, hört auf zu drängeln, und den Mitschüler neben mir zuerst lassen
 68091bf421	Einen Mitschüler um Hilfe bitten, jeder die Hälfte
+0ff92bf650	Beim Essen kein einziges Wort
 fc640c2d0f	Bauchweh beim Mittagessen
 54c984b2a7	Dieselbe Mitteilung nennt weitere Fälle an Mittelschulen: eine Lehrkraft namens Li, die in den Ferien bezahlte Nachhilfe gab, Liu, der ein Nachhilfezentrum betrieb, und Jia, der lange bezahlte Nachhilfe gab.
 a37db0ff12	Ein Mitschüler sammelt Geld für ein Lehrertagsgeschenk und sagt, die Lehrkraft habe sich beschwert, die Klasse zeige „überhaupt keine Wertschätzung“. Der Sammler kommt zu dir: „Alle anderen haben gezahlt.“
 b85b139e70	Dein Banknachbar zeigt auf ein Zeichen, und endlich siehst du, wo du dich verrechnet hast.
 91d6c4c664	Du stehst nicht mehr auf der Liste und fühlst dich etwas leer.
-dce68bbeec	Dein Name ist nachgetragen, aber dieser Dank fühlt sich nicht leicht an.
 f6b4c61599	Zwei Leute hinten reden ununterbrochen. Die Lehrkraft klappt das Buch zu: „Wenn keiner zuhören will, steht die ganze Klasse auf.“ Du hast kein Wort gesagt.
 904cabb3f1	Hinten hört man den Hörtest nicht
+5f7a8f52e2	Nach oben gehen
+247bc78d83	Nach unten gehen
+162e9aef9b	Nach rechts gehen
+658a272f0d	Nach links gehen
+2fdb632997	Auf die Lehrkraft hören und das Fach erst mal liegen lassen
 a7e817c58f	Vom Wochenende bleibt nur ein Vormittag
 d6f4232ac5	Zähne zusammenbeißen und tragen, sonst heißt es Sonderbehandlung
 61b800cb29	Einen Schluck trinken und sich bewegen.
 5d50722a5f	Vorlesen auch mit heiserer Stimme
 aee10884bf	Antworten „esse gerade, mache es später im Heft“
+5253d47fb2	Zu Hause erst die Schulregeln nachlesen und der Familie erklären
+be321fcbea	Zu Hause mit meinen Eltern beide Wege nachlesen
+c8e8774537	Zu Hause mit meinen Eltern ehrlich ausfüllen
 875565eee4	Zu Hause nach den Kosten fragen; Essen und Geschenke getrennt rechnen
+aea3677d21	Eine ganze Seite im Büro neu schreiben
 35b2a6c8cc	Der Boden ist sauber, aber du kommst wieder etwas später nach Hause.
 20cfce78ae	Die Stimmung wird angespannt, und das Problem mit dem Buch lässt sich noch schwerer erklären.
 ef2c555797	Nach einer Stunde immer noch dieselbe Aufgabe
 c6e95bcf22	Zurücksetzen und so tun, als wäre nichts, sonst gibt’s wieder Ärger
 6c9b9bfa00	Aufsetzen und schreiben, die Mittagsruhe später nachholen
+7a861da81a	Die Durchsage absitzen und dann hinlegen
+518256259d	Der Müll ist geleert, und du wirst in den Handrücken gestochen.
+03975500f6	Hornissen am Müllplatz
 1747403738	Zurück in die Tasche, mittags weitersehen
 d33375c152	An der Wand sieht es hübsch aus, aber du bist dir selbst noch unsicherer.
 c222630bd2	Ton aus
 54320afd67	Ton an
+949668e84f	In einer Wiederholungsstunde sagt die Lehrkraft, euer Jahrgang werde bei den Wahlfächern „garantiert benachteiligt“, und rät einigen, die ganze Zeit in Chinesisch, Mathe und Englisch zu stecken. Dabei ist dein Wahlfach ausgerechnet dein stabilstes.
 da3dfb4cb2	CCTV News · Mitteilung über unangemessene Äußerungen des Leiters der Unterstufe der Mittelschule Nr. 1 in Sanming
 31d8e0abef	CCTV News · Untersuchungsbericht zu Körperstrafen an der Yuying-Mittelschule in Jinan
 40bdd6ab89	CCTV News · Untersuchungsbericht zur Taocheng-Mittelschule in Hengshui
@@ -508,6 +610,8 @@ ed1cf8c2db	Kopf runter, hoffen, dass das Schimpfen bald vorbei ist
 7ed3aad7da	Ins Buch legen; diesen Satz von heute will ich behalten
 4e4ad77a27	Einfach die nasse Jacke anziehen, nicht vor allen erklären
 ddf00980d9	Ehrlich sagen, dass zu Hause keiner Zeit hat, und andere Wege der Rückmeldung besprechen
+621d751669	Mama will, dass ich die Lehrkraft zum Essen einlade
+4b80a383eb	Die Schrift ist jetzt sauber, und du kommst eine halbe Sportstunde zu spät.
 353551a091	Abgeschrieben ist es, aber bei welchem Schritt sie sind, hast du immer noch nicht mitbekommen.
 99f3028f45	Übers Lernen rede ich; anderes nächstes Mal mit der Familie
 a95d0a8f7a	Die Schule suspendierte ihn für eine Untersuchung und verpflichtete ihn, sich bei Schülern und Eltern aufrichtig zu entschuldigen.
@@ -519,35 +623,42 @@ a324975712	Die Laborgeräte scheinen kaputt zu sein
 4ae2c4c7e7	Labor
 7e0164b39d	Wie viel meine Familie verdient, geht sie auch etwas an?
 46e4fc75b6	Zu Hause hieß es, das Abholen heute könnte sich ändern, und du willst anrufen, um sicherzugehen. Die Handys werden gesammelt aufbewahrt; die Lehrkraft sagt, nach der Schule bekommst du es zurück, aber du hast Angst, dann niemanden mehr zu erreichen.
+12c89f2b99	Eine Zielverpflichtung zum Elternabend
 e62de650b8	Eine Lehrkraft namens Xu an der Boya-Versuchsschule in Suzhou (Anhui) schlug 25 Schüler, die im monatlichen Englischtest ihr Ziel verfehlt hatten, mit dem Holzstiel eines Besens.
 b621a280a2	Die Lehrkraft leise daran erinnern, dass schon Pause ist
 3302d770c9	Leise sagen, dass ich die Fehler verbessere – bitte nicht schlagen
 5e5d0050c9	Leise sagen, dass ich nicht schlafen kann, aber still bleibe
+ce49e5a4eb	Leise beim Banknachbarn leihen und dann nichts mehr sagen
 8164ac400f	In der Gruppenarbeit willst du erst nachdenken, bevor du sprichst. Die Lehrkraft sagt namentlich, du bist nie engagiert, und deine Gruppe schiebt dir sofort einen großen Teil des Vortrags zu.
 2e16e9ea88	Einfach ausfüllen, damit ich nicht schwierig wirke
+75ae3db3c6	Zwei Plätze an der Sprintklasse vorbei
 b4ebb992e9	Sicher
 f8045afa7e	Sicher nach Hause
 93f896947c	Jahrgangsbüro
+09d6e52d86	Als die Durchsage endet, bleiben nur gut zehn Minuten Mittagsruhe.
 cdd4f3a611	Eure Plätze haben sich geändert, aber ihr habt einen Weg behalten, euch zu helfen.
 cf0ed3dfd2	Vor dem Test sagen, dass es etwas laut ist, und fragen, ob man das ändern kann
 c465757116	Aktueller Stress
 24d9c37443	Beratungsraum
 b22990fbf9	Nichts sagen; ich habe Angst, noch mehr beobachtet zu werden
 20e0df7dc3	Durchbeißen und schreiben; wenn es schlecht läuft, später erklären
-c4faa8c5e4	Still halten, nur noch gut zehn Minuten
 39709886b6	Schon wieder ein Wochentest?
-321ccf601d	Heimlich überweisen, damit meine Zeile nicht leer ist
 19838332b2	Deine Note ist über zehn Punkte schlechter als letztes Mal. Die Lehrkraft zeigt auf den Test und sagt, du brauchst „eine Lektion“; du willst erklären, dass du gestern wirklich bis spät Aufgaben verbessert hast.
+c83cc1a154	Ohrstöpsel rein und schlafen
 298bb9039f	Handy weg; heute Abend gehe ich die Fehler mit ihnen durch
 619ba4250c	Deine Hand stand nie still, aber was gesagt wurde, verschwimmt immer mehr.
+f5d8901254	Einen externen Mitschüler bitten, sie unterwegs mitzubringen
 6d90932f38	Das Schimpfen hat aufgehört, aber du bist richtig verbittert.
 21f84011c4	Rüge
+bb51eccb48	Eine Rüge fliegt auf dich zu, weich aus!
 fd5f978207	Einen Mitschüler bitten, den Eimer zu tragen, und normal anstehen
 8dfdc8dfc8	Von einem bekannten Mitschüler leihen, nach der Schule zurückgeben
 44e7d3ed36	Eine vertraute Lehrkraft bitten, zu klären, worum es im Gespräch geht
 e4466aab12	Mit der Gruppe gemeinsam prüfen, damit ich nicht allein erkläre
+690536cb00	Die Verpflichtung ist abgegeben, und die Zahl wird zur neuen Last.
 48e7fee4ae	Die Aufgaben auflisten und mit Familie oder Lehrkraft besprechen
 7b4731895e	Die Aufgaben klar verteilen; wer gegangen ist, wird genannt
+64d01ec3e4	Der Lehrkraft den Terminzettel zeigen und heute gehen
 74a580b4c2	Die Nummern der Aufgaben notieren, die ich nachholen will, nachmittags ansehen
 189ce65128	Probenzeiten aufschreiben und schauen, ob es weniger sein können
 34f84c935b	Der Lehrkraft die nasse Jacke zeigen und erklären, dass ich gerade im Regen war
@@ -557,6 +668,7 @@ f4e6382dfa	Das mit dem Fuß erklären; kann ich etwas Leichteres machen?
 74aa8ac484	Den Schmierzettel herausholen und erklären, wie ich gedacht habe
 e592010d52	Den Bus nennen und fragen, ob ich gehen und es nachholen kann
 f0e937c09c	Die ungeklärten Punkte auflisten und unter vier Augen mit der Lehrkraft reden
+1844e2be47	Was ich diese Woche nicht brauche, ins Wohnheim bringen
 5ba7d962e3	Festhalten und sagen, dass ich es nach der Schule brauche
 c8ccf605f8	Anmelden; Ausruhen kann man immer nachholen
 d5e0f825f3	Nach dem Vorlesen gleich die Fehler ansehen, nicht hinhören, was die anderen sagen
@@ -564,14 +676,21 @@ df2c9ff1e9	Nach Presseberichten
 5932299b9f	Der Bericht beschreibt, wie Peking die Pausen verlängert und Mittelschüler in den Pausen in Bewegung bringt. Er berichtet über lokale Praxis, keine landesweite Regel zur Pausenlänge.
 a222ec3515	Den Banknachbarn draufschauen lassen und erst die Formel klären
 05ffaa27d7	Das Fotografieren ist eingeplant, und die Pause wird noch etwas knapper.
+1ceefa41bb	Zieh über den Bildschirm, nutze Pfeiltasten/WASD oder auf dem Handy das Steuerkreuz unten links, und folge dem gelben Pfeil zum nächsten Ort.
 1debe3dfe8	Zum Bewegen über den Bildschirm ziehen · Pfeiltasten auf der Tastatur
+c744e254ef	Die Mitschüler hinter mir aufhalten und zusammen den Hausdienst holen
 bca40da967	Den Besen nehmen und loslegen; wer viel redet, gilt als faul
 de9ec71937	Der Lehrkraft zeigen, wie lange es gestern gedauert hat – das passt wirklich nicht
+16f113a547	Mit dem Buch in den Flur stellen und dort lernen
+8fd25eb553	Meine letzten drei Ergebnisse nehmen und nach der Stunde mit der Lehrkraft rechnen
 18610248e2	Der Lehrkraft den Wochenplan zeigen und erklären, dass die Zeit nicht reicht
+732ad44e5f	Nur einer hält die Leiter fürs Banner
 29ca439cca	Auf den Plan zeigen, sagen, dass ich schon dran war, und um Neueinteilung bitten
 9466a36b74	Tun, was die Lehrkraft sagt, damit ich nicht auch geschimpft werde
 3cad4bf4ab	Wie die Lehrkraft sagt vordrängeln und schnell Essen holen
+d8056b647e	Die fünf typischsten vollständig, beim Rest nur den Fehlergrund
 0247f47d3a	Jeden einzeln fragen, wer es weitergeschickt hat, immer hektischer
+19c417c906	Den Kopf schützen, hinrennen, ausleeren und weglaufen
 5141457d42	Ein anderer Banknachbar verbessert meine Noten?
 6166817111	Das Anstehen frisst den Großteil des Essens
 c1bd2a5bff	Gerade als du am Wasserspender dran bist, klingelt die Vorwarnung. Die Aufsichtslehrkraft schickt alle sofort in die Klasse, und dein Becher ist noch leer.
@@ -585,9 +704,11 @@ c99ecedba1	Eine Anmeldeliste für bezahlte Nachhilfe geht herum
 6c991efeee	Zugehörige Adaption: {0}
 ead24ee60f	Schulschluss
 b4f1169110	Vor Schulschluss
+0f4f608b97	Vor Schulschluss sagt die Klassenlehrkraft, morgen sei Elternabend, und die Eltern müssten eine „Gaokao-Zielverpflichtung“ unterschreiben; wer unter 600 Punkte als Ziel angibt, wird zum Einzelgespräch dabehalten.
 6d13035dbb	Vor Schulschluss empfiehlt die Lehrkraft bezahlte Nachhilfe, an der sie selbst beteiligt ist. Das Anmeldeformular liegt schon auf deinem Tisch, ein paar Leute neben dir haben unterschrieben, und du hast noch nicht mit deiner Familie gesprochen.
 b576cf3446	Heimweg
 46a3c81137	Nach der Schule dem Freund erzählen: Heute gab es auch was Gutes
+8599d636e3	Die Schulglocke hat geläutet, und die Lehrkraft sagt, die 9. Klasse könne freiwillig zu einer Zusatzstunde bleiben; wer geht, braucht eine Erklärung der Eltern. Du hast heute einen Kontrolltermin beim Zahnarzt im Krankenhaus.
 98cc589afa	Lehrerzimmer
 7b1138a79f	Zum Lehrertag auch noch Geld sammeln?
 e427c1af35	Der Lehrkraft wurde Leistungsgeld gestrichen, sie darf drei Jahre lang nicht ausgezeichnet werden und musste sich öffentlich selbst kritisieren und entschuldigen.
@@ -633,18 +754,23 @@ c6ee61e2f2	Das Dokument regelt, wie Handys in die Schule mitgebracht und aufbewa
 63d0d2eda5	Für die Schulpflicht verlangt das Dokument, die Menge schriftlicher Hausaufgaben in der Unterstufe zu begrenzen, mechanische Wiederholung und Strafaufgaben zu vermeiden und Eltern keine Hausaufgaben zu geben oder korrigieren zu lassen.
 cc52af0a07	Xinhua · Achtung: Die „10-Minuten-Pause“ hat sich geändert!
 e43a874ff3	Die neuen Arbeitshefte sind da, und die Lehrkraft lässt dich allein den Stapel ins Büro tragen. Er versperrt dir die Sicht, und vor dir liegen noch Treppenstufen.
+6ef704c2a2	Pfeiltasten / WASD zum Gehen · Esc / P pausiert
 846bc635b9	Morgenlesen
 dc38921598	Morgenlesen → Unterricht → Pause → Mittagessen → Mittagsruhe → Nachmittagsunterricht → Pause → Putzdienst → Lernstunde → vor Schulschluss → aus dem Schultor
 e819c0e47e	Nur einmal vom Frühstück abgebissen
-7811bb9165	Es ist nicht lang, aber je länger du wartest, desto schlechter geht es dir.
+45d5dfcbe3	Zeit und Ereignisse in der Schule sind angehalten.
+0c856cd3d7	Die Zeit ist frei, aber du fühlst dich immer unsicherer.
 0bde93c3b8	Die Zeit vergeht, und du machst dir immer mehr Vorwürfe.
 35c82e1344	Die Zeit schleicht, und du bist die ganze Zeit angespannt.
 42b90083b1	Die Zielpunktzahl, die ich gestern aufgeschrieben habe
 5fb42bacc3	Du hast gestern bis fast Mitternacht gearbeitet und die letzten zwei Matheaufgaben trotzdem nicht geschafft. Der Fachsprecher steht schon mit einem Stapel Hefte an deinem Tisch, und die Lehrkraft schaut herüber.
 637ee31b61	Die Lehrkraft hat gestern Abend einen Screenshot der Noten in die Elterngruppe gestellt. Deine Eltern haben heute früh dreimal gefragt „Wie bist du so abgerutscht?“, und du liest beim Betreten der Klasse noch die Nachrichten.
 2b7822f812	Abends auch noch Handy-Check-ins
+621714b953	In der Abendlernzeit hängt der Jahrgang die Liste der „Sprintklasse“ für nächste Woche aus. Dir fehlen zwei Plätze, dein Banknachbar ist drin. Er will dich trösten, aber du willst kein Wort hören.
+8922970046	In der Abendlernzeit setzt die Klassenlehrkraft spontan einen Naturwissenschaftstest an. Dabei hast du letzte Woche genau diese Stunde mit der Physiklehrkraft für eine Fragestunde vereinbart – zu der schweren Schlussaufgabe, an der du gestern hängen geblieben bist.
 130448bce6	Pause
 86a833b9c8	Pausiert
+c6bfa06b59	Schwerer: mehr Stress, alles kostet mehr
 64b963c6ab	Die letzte Zeile wird einfach nicht sauber
 df262465ee	Die letzten zwei Aufgaben sind noch leer
 bc102900a8	Im Monatstest hast du deine aufgeschriebene Zielpunktzahl nicht erreicht. Die Lehrkraft hält die Liste und schickt alle, die es nicht geschafft haben, ans Pult; daneben siehst du einen Besen lehnen.
@@ -663,36 +789,53 @@ afb5578cf8	Dein Freund hat dir hier durchgeholfen, und du merkst dir, es zurück
 a8f5b1e9c7	Vorlesen an
 d83f8d6bac	„Einstellungsproblem“ im Heft
 8c88c03d2c	Das Heft abgeben und der Lehrkraft sagen, dass ich diese zwei wirklich nicht kann
+6c03169374	Das Heft sieht toll aus; du schläfst erst nach Mitternacht.
 565e0d73b2	Das Heft ist weggeräumt, aber der Satz geht dir nicht aus dem Kopf.
 fad675ee00	Unser Klassenzimmer
 8635b185dd	Der Brief im Schrank wird gefunden
+9d9da959f1	Normale Schwierigkeit
 6970eee7b0	Schulplan
 c6d4a3c11b	Außerschulischer Unterricht bis spät
 1cc1d0acff	Büro der Schulleitung
 0fbf31db39	Schultor
 0e9707accb	Am Schultor
+5dd61855ac	Der Tisch ist frei, aber wenn du etwas brauchst, musst du losrennen.
 930f51c7c0	Disziplinkontrolle wird handgreiflich
 d36de92b3d	Erst die Selbstkritik auf Länge bringen, Hausaufgaben heute Abend nachholen
 017551f4f4	Die Probeprüfung wurde an die Tür verlegt
+3c801f7373	Das Banner hängt, und beim Runtersteigen sind deine Beine etwas weich.
 042a890cb6	Bis zum Ende durchbeißen; wenn ich es nicht kann, strenge ich mich nicht genug an
 d9001d8a11	Jede Option ändert Energie und Stress; die Änderung siehst du nach der Wahl.
 1a5456b67d	Für das Abschlussessen auch noch zahlen
 caee2cfe7b	Die Stimmung hat sich beruhigt, aber du hast die Probleme anderer mitgetragen.
+d20a956f4a	Du hast die Suppe, aber dein Mitschüler wird vom Pförtner ausgefragt.
 39e491cea1	Du hast deine Suppe, aber das Getuschel hinter dir ist dir unangenehm.
+692fc36518	Du hast die Suppe, kommst ein paar Minuten zu spät und wirst notiert.
 9b94c41446	Du wirst durch den Flur geführt; ziehen oder Pfeiltasten zum Übernehmen.
+c88ef5d01a	Der Test ist fertig, aber die schwere Aufgabe hängt immer noch.
 e6d88b876f	Das Bildungs- und Sportamt des Bezirks Shizhong in Jinan teilte mit, dass eine Lehrkraft der 7. Klasse namens Tian an der Yuying-Mittelschule einen Schüler namens Lin körperlich bestraft hatte.
 9b9de1525d	Die Lehrkraft erhielt einen Verweis und wurde aus dem Unterricht versetzt, der Parteisekretär der Schule wurde förmlich ermahnt, und die Lehrkraft musste sich bei Schüler und Eltern entschuldigen.
 332beb1de2	Nach dem Ausscheiden
 7ea7494f7d	Im Spiel auszuscheiden heißt nicht, dass deine Entscheidung im echten Leben falsch wäre.
+2e199a62fc	Die Flamme flackert, bevor sie ausgeht, und dein Herz rast noch lange.
+fb38cd19de	Die Kappe ist weg
 6f2b4dfbd5	Es staubt noch mehr, und du wirst müder.
+fa012e1460	Es so schreiben, wie verlangt: nächstes Mal unter die besten 100
+1b24bb9983	Machen; einmal pusten, fertig
+2cc9307906	Mit den Standardschritten neu schreiben und es mir merken
 4e0116f2a1	Das Foto ist gemacht, aber das Mittagessen wird beim Warten kalt.
 5884cfc8e7	Wie wild vom Banknachbarn abschreiben, damit das Heft nicht leer ist
 1ecad5e0fd	Ein paar Bissen runterschlingen und gehen; nachmittags eben Hunger aushalten
 1904dd00cd	Jetzt nicht reden wollen; nach der Schule zusammen heimgehen
 aa52ed7427	Es ist Pause; du kannst dich frei bewegen.
+2488ef09cb	Bei der Klassenstunde genannt: „Berufsschule überlegen“
+7374f3c92b	In der Klassenstunde sagt die Lehrkraft, wer weit hinten liegt, könne schon mal an die Berufsschule denken, und liest gleich ein paar Namen vor – deiner ist dabei. Ein paar drehen sich zu dir um.
+737f21f99c	Die Klassenstunde ist vorbei, aber die Namen gehen dir nicht aus dem Kopf.
 feb0d17d25	Erst gestern Abend kam im Klassenchat: Die 9. Klasse kommt früher zum Extra-Training. Du bist zur üblichen Zeit da, und die Lehrkraft am Tor hält schon die Verspätungsliste.
+4222688096	Mit Stäbchen auskommen und keinen Ton sagen
 044bc47b83	Nach der Regel, dass Hausaufgaben nicht per Handy gestellt oder verlangt werden dürfen.
 bf2c99a7b3	Nach dem Grundsatz, dass nicht die ganze Klasse oder Gruppe für das Verhalten einzelner bestraft werden darf.
+5dee3744b5	Nach der Vorgabe, Schüler nicht wegen ihrer Noten zu bestrafen.
 f31c8267e4	Nach der Regel, dass Schüler nicht wegen ihrer Noten bestraft werden dürfen.
 46eca77055	Nach der Regel, dass Schüler nicht beauftragt werden dürfen, andere zu bestrafen.
 1803fc2a9a	Nach der Regel, dass Eltern keine Hausaufgaben der Schulpflicht korrigieren müssen.
@@ -700,10 +843,11 @@ f31c8267e4	Nach der Regel, dass Schüler nicht wegen ihrer Noten bestraft werden
 46ca61b370	Nach der Regel, keine Hausaufgaben per Handy zu stellen oder zu verlangen.
 a705600f3d	Nach Berichten über Bewegung und Entspannung von Mittelschülern in den Pausen.
 7e12875d9f	Nach einer Mitteilung über die Diskriminierung und Beleidigung eines Schülers wegen des Einkommens der Eltern.
-bf7808274b	Zum Thema Schutz von Erholung und körperlicher Gesundheit.
 4d73aa72a4	Zum Thema, dass Hausaufgaben nicht den nötigen Schlaf verdrängen sollen.
+a7edae8c3a	Zum Thema, dass Hausaufgaben nicht den Schlaf verdrängen sollen; das Format des Fehlerhefts ist erfunden.
 8cbc0b05af	Zum Thema Sicherung von Bewegung und körperlicher Gesundheit.
 564cf28824	Zum Thema Teilhabe am Lernen und angemessenes Äußern von Bedürfnissen.
+97c77ab7e7	Zum Thema Schutz der Mittagsruhe und eines vernünftigen Tagesablaufs; die Hördurchsage ist erfunden.
 268cb8f7f8	Nach der Vorgabe, dass Schüler ihre Eltern angemessen erreichen können müssen.
 64e34b92cf	Zum Thema Sicherung von Mahlzeiten und Ernährung der Schüler.
 0450db9d65	Nach Berichten zum Schutz von Pausen und Bewegung; es entspricht keiner bestimmten Meldung über überzogene Stunden.
@@ -734,16 +878,24 @@ eae78439d0	Zum Thema Eingewöhnung ins Lernen und Anleitung zu Lernmethoden.
 b62e892065	Zum Thema Sicherheitsvorkehrungen der Schule und sicherer Schulweg; die Busfahrzeiten sind erfunden.
 9e40838e13	Nach einer Mitteilung über unangemessene erzwungene Haarschnitte an einer Schule.
 b69a43fcbe	Zum Thema Essensorganisation und Rückmeldungen an der Schule; kein Lebensmittelsicherheitsvorfall.
+ac51196a04	Zum Thema Schulverpflegung und Ernährung; das Strafstehen beim Essen ist erfunden.
+216b8722eb	Zum Thema Schulverpflegung und Ernährung; das gebrachte Essen ist erfunden.
 52f242ee2b	Zum Thema Schuleinrichtungen und Arbeitssicherheit.
+1d869105a3	Zum Thema Schutz der Erholung sowie der körperlichen und seelischen Gesundheit; die Zusatzstunde ist erfunden.
+fba8a6df89	Zum Thema Schutz der Erholung und körperlichen Gesundheit; das Heften der Bögen ist erfunden.
 d643593640	Zum Thema Bildrechte von Schülern, Erholung und Schutz der Würde.
+e981ae4233	Zum Thema Gesundheitsschutz und angemessene Lernumgebung; die Kontrollregel ist erfunden.
 4057e098d9	Zum Thema Schutz der körperlichen und seelischen Gesundheit und der Grundbedürfnisse von Schülern.
 240e772b78	Zum Thema Schutz von Privatsphäre, Eigentum und Würde der Schüler.
 f790d3e361	Zum Thema Privatsphäre von Schülern und Kommunikation zwischen Schule und Elternhaus; kein eigener Nachrichtenfall.
 56b37acfc4	Zum Thema Kommunikation zwischen Schule und Elternhaus, Mitsprache und Information der Schüler.
 fa9bc767a2	Nach der Vorgabe, Schüler zu respektieren und nicht zu beleidigen oder zu diskriminieren.
 5321510e1f	Nach der Berufsregel, Schüler zu respektieren und fair zu behandeln.
+d62f6602d7	Zu den Themen Würde der Schüler, Gleichbehandlung und Schullaufbahnberatung; es bewertet weder allgemeine noch berufliche Oberschulen.
 79f389f1e5	Zum Thema Respekt vor Unterschieden zwischen Schülern und angemessene Kommunikation.
 98ab34d6af	Zum Thema Respekt vor Unterschieden zwischen Schülern und gleichberechtigte Teilhabe.
+ff326d6418	Zu den Themen Respekt vor dem Willen der Schüler, Austausch zwischen Elternhaus und Schule und weniger Prüfungsdruck; die Verpflichtung ist erfunden.
+6afeae1a53	Zu den Themen Gleichbehandlung und Vermeidung von Druck durch öffentliche Ranglisten; die Klasseneinteilung ist erfunden.
 f1e029ba15	Nach der Vorgabe, alle Sportstunden zu erteilen und Bewegung sicherzustellen.
 95615e81c2	Zum Thema psychologische Beratung und Respekt vor den Gefühlen der Schüler.
 a54c18c8dd	Nach den Beratungsgrundsätzen Information, Freiwilligkeit, Vertraulichkeit und Ausnahme bei Gefahr.
@@ -751,24 +903,31 @@ a54c18c8dd	Nach den Beratungsgrundsätzen Information, Freiwilligkeit, Vertrauli
 de8a95de85	Nach den Vorgaben zu Handyanträgen, gemeinsamer Aufbewahrung und Kontakt zwischen Schule und Elternhaus.
 1360645aaf	Zum Thema besser gestaltete Hausaufgaben und weniger mechanische Wiederholung.
 161b219f86	Nach der Vorgabe, Aufgaben in Alltagsprüfungen besser zu erstellen und zu prüfen.
+c9884e816f	Nach der Vorgabe, Aufgaben und Auswertung von Alltagsprüfungen zu verbessern; es beschreibt nicht die echten Bewertungsregeln des Gaokao.
 e87b20ed4e	Nach einer Mitteilung über Lehrkräfte, die an verbotener bezahlter Nachhilfe beteiligt waren.
 ce95f02dda	Nach einer Mitteilung über eine Lehrkraft, die Schüler wegen fehlender Geschenke beschimpfte; der Jahrgang ist auf die 12. Klasse geändert.
 9515142e40	Nach Fällen verbotener bezahlter Nachhilfe durch Lehrkräfte; der QR-Code ist erfunden.
+3348ccaa51	Zum Thema, dass Erziehungsmaßnahmen angemessen sein müssen und keine versteckte Körperstrafe sein dürfen; die Kontrolle durch den Gruppenleiter ist erfunden.
 e011cdb551	Nach den Sicherheitsvorgaben für Unterrichtsaktivitäten.
+13ee38a91d	Nach den Vorgaben zur Sicherheit im Unterricht; das Praktikum ist erfunden.
 be0443f3e8	Zum Thema gut organisierte Alltagsprüfungen und vernünftige Auswertung.
 edb6a7202b	Zum Thema Qualität und Organisation von Alltagsprüfungen; nicht die Regeln für den Prüfungssaal des Zhongkao.
 5f00a14ce6	Nach der Vorgabe, dass eingezogene Gegenstände sicher verwahrt und zurückgegeben werden.
 9ba6ea4b56	Nach einem Fall von Körperstrafen, nachdem Schüler ihr Ziel im Monatstest verfehlt hatten.
 2fd0a99867	Zum Thema Schularbeiten und Schutz der körperlichen Gesundheit.
+bcf4732aa3	Zum Thema Sicherheit und Risikovorsorge bei Schularbeiten.
+c60ae8142a	Nach den Vorgaben zur Sicherheit bei Schularbeiten; das Aufhängen des Banners ist erfunden.
 f08495e380	Nach der Vorgabe, dass Schularbeiten zum Körper der Schüler passen und sicher organisiert werden.
 1dc24e060a	Zum Thema Risikovorsorge bei praktischen Arbeiten in der Schule.
 d5d2ba3628	Zum Thema Ernährung und Essensorganisation an der Schule.
 db3ff34011	Zum Thema Schuldisziplin und angemessene Erziehungsmaßnahmen.
-c83dd1605a	Nach dem Verbot für Lehrkräfte, Geschenke oder Geld von Eltern anzunehmen; es entspricht keiner Meldung über eine bestimmte Klasse.
+353fb4d51f	Nach dem Verbot für Lehrkräfte, sich von Eltern einladen zu lassen; es entspricht keiner Meldung über eine bestimmte Klasse.
 3d3971111f	Zum Verbot verdeckter Körperstrafen wie mechanischem Abschreiben; die genaue Anzahl ist erfunden.
 bf68eb6cf1	Zum Thema vernünftiges Training und Fitnessmanagement; die Zahl der Läufe ist erfunden.
+c5c72f79d4	Nach der Vorgabe, die Gesamtmenge der Hausaufgaben zu steuern und zwischen den Fächern abzustimmen.
 97ab873186	Zum Thema Ernährung und Rückmeldung zum Essen; die Strafe für Reste ist erfunden.
 5518f8097f	Zum Thema Augengesundheit; Sitzordnung nach Noten ist erfunden.
+a566df983f	Zum Thema Augengesundheit und Schutz der Zeit für Augenübungen.
 4a2df14d1d	Nach einer Mitteilung über Körperstrafe gegen einen Schüler im Unterricht.
 6b2d458c5d	Zum Thema Pausen und grundlegende Alltagsbedürfnisse.
 fc60b98226	Nach einer Untersuchung, die übermäßige Bestellungen von Zusatzmaterial feststellte.
@@ -778,6 +937,7 @@ a1536abf76	Nach in einer Untersuchung festgehaltenen Beschwerden wie kurzen Esse
 83163b7562	Nach einer Untersuchung zu verbotenen Wochen- und Monatstests und öffentlichen Ranglisten.
 b9de9a1a75	Zum Thema angemessene Erziehungsmaßnahmen und Respekt vor Schülern.
 199df2a1e8	Zum Thema angemessene Erziehungsmaßnahmen und Vermeidung mechanischer, übermäßiger Strafen; die Zeichenzahl ist erfunden.
+d250a2b363	Nach der Vorgabe, mechanische Wiederholung und Strafarbeiten zu vermeiden.
 23cd5c9013	Zum Thema Vermeidung von Kollektivstrafen und fairer Umgang mit Schülerproblemen.
 af3317f083	Zum Thema Schutz der Privatsphäre und Respekt vor der Würde der Schüler.
 f156125679	Zum Thema Privatsphäre und Erlaubnis zur Veröffentlichung von Schülerarbeiten.
@@ -786,10 +946,17 @@ f156125679	Zum Thema Privatsphäre und Erlaubnis zur Veröffentlichung von Schü
 4460df3002	Zum Thema Studien- und Berufsorientierung in der Oberstufe und Kennenlernen der eigenen Stärken.
 b25cda8745	Zum Thema Studienplanung und Selbsterkenntnis in der Oberstufe; keine echten Regeln für Studienbewerbungen.
 7703507537	Zum Thema Studienplanung und Selbsterkenntnis in der Oberstufe.
+1312322bbc	Zum Thema Studienwahl und Kenntnis der eigenen Stärken; es erklärt nicht, wie Punkte umgerechnet werden.
 0d495ee64d	Zum Thema Interessen entwickeln und Lernen mit dem übrigen Leben vereinbaren in der Oberstufe.
+6aa4a8c96a	Zum Thema Lerndruck und Zeitmanagement in der Oberstufe; die drei Aufgaben sind erfunden.
+73c0fdd473	Zu den Themen Lernmethoden, Umgang mit Druck und Kommunikation in der Oberstufe.
 20947ea7f4	Zum Thema Lernpläne, Umgang mit Druck und Selbsterkenntnis in der Oberstufe.
 909460b2d6	Zum Thema Schlaf und vernünftiger Tagesablauf in der Oberstufe; die Kurztest-Handlung ist erfunden.
 4dc41b02d5	Zum Thema Schlafzeit in der Oberstufe und dass Hausaufgaben dem Schlaf Platz machen sollen.
+bfac1000b4	Zum Thema Schlafzeit und vernünftiger Tagesablauf in der Oberstufe; die Durchsage ist erfunden.
+460d336e9f	Zum Test bleiben und die Fragestunde verschieben
+6a3fe9b1e3	Bleiben; der Zahn kann bis nächste Woche warten
+3023d2a8f4	Schüler tragen Weiß, Aufsichtslehrer Lila; weich den roten „Rügen“ aus, die auf dich zufliegen. Wer in der Pause an einer Bürotür vorbeigeht, wird hereingerufen.
 df05dc5fa6	Namen an der Zielwand
 4d5349d037	Ziel: {0}
 c536913077	Den ganzen Tag auf Aufgaben gestarrt und immer noch sitzen
@@ -800,18 +967,23 @@ a81a5feaaf	Die zugehörigen Fälle umfassten Kündigung, Rückerstattung, Verwar
 e3d69a8166	Schauen, was die erste Reihe wählt, und erst mal ausfüllen
 2943c88698	Nach wahren Fällen
 632d689188	Blinzelnd beim Banknachbarn abschreiben, so viel es geht
+01ff3bab90	Augenübungen werden zum Diktat
+b264c140a2	Die Musik für die Augenübungen hat gerade begonnen, da sagt die Lehrkraft, die 9. Klasse habe dafür keine Zeit, und lässt alle Vokabeln schreiben. Deine Augen sind schon trocken und brennen.
 bf315afe20	Warum kommen plötzlich die Tränen?
 8d6dcd0047	Die Augen fallen wirklich zu
 10d350f4ad	Kann nicht schlafen, darf aber auch nicht den Kopf heben
 625910ad13	Runterwürgen, damit ich nicht dableiben muss
 2a56f372fb	Mich zwingen, mich wieder hinzusetzen, damit es nicht nach Schwänzen aussieht
+33b63e8e7f	Die Zähne zusammenbeißen und fragen, damit Mama nicht enttäuscht ist
 b07e09e887	Mich zwingen, laut zu rufen, damit ich nicht auffalle
 21fed58440	Mich überwinden und fragen: Können Sie Schritt zwei nochmal erklären?
 f203d061f7	Neun Lehrkräfte der Hualun-Mittelschule in Fuzhou nahmen an einem von Eltern bezahlten Abschlussessen der 9. Klasse teil und nahmen Geschenke im Wert von über 400 Yuan pro Kopf an.
+4f014fa726	Bewegungsrichtung
 2101757c9f	Die Lücken sind gefüllt, aber nach diesen zwei Aufgaben gefragt, könntest du sie immer noch nicht.
 79c986db08	Den leeren Becher zurücknehmen; Durst ist ja nur eine Stunde
 d5fc1133ae	Plötzlich sollen die Eltern kommen
 428c12c2ed	An der Ausgabe gab es eine Riesenportion, und du bist schon satt; bei der Tablettkontrolle sagt die Lehrkraft, wer Reste lässt, bleibt zum Auswendiglernen da. Du starrst besorgt auf den letzten großen Reisklumpen.
+d8f096a219	Im Büro stehen und die ganze Seite neu schreiben
 de76342818	Dann stehe ich eben, halte mich am Tisch fest und lese weiter
 5fd4a8ecab	Still dastehen, mich nicht selbst hervorheben
 eb3f9920b9	Stehen und warten, bis vorgelesen ist, so tun, als ginge es mich nichts an
@@ -824,7 +996,7 @@ b99ed0dc07	Ein paar Wörter stehen in deiner Mitschrift; den Gedankengang musst 
 dd344cf30d	Jede Sekunde, in der du auf die Strafe wartest, macht dich angespannter.
 425e35968d	Warten, bis die Lehrkraft kommt, und fragen, welcher Schritt eigentlich falsch war
 0781517e9f	Die Antworten stehen da, aber du bist dir noch unsicherer, ob du es verstehst.
-ca671b6333	Die Lösung scheint falsch gedruckt zu sein
+dff1739bdf	Fragestunde und Test in derselben Stunde
 897ab18a99	Falsche Antwort, die ganze Klasse lacht
 8123e7ef51	Stäbchen weg und schnell auf dem Handy rechnen
 8dd90860e8	Vergiss es, ich versuche mein Glück vor dem Tor
@@ -837,10 +1009,12 @@ f3addb02e1	Die Energie ist auf 0. Für heute ist Schluss.
 17636a3966	Eine Zeit ausmachen, wenn niemand da ist, und in Ruhe über die letzten Tage reden
 425113d5ea	Auf dem Papier sieht der Plan gut aus, aber du hast mehr Angst, ihn nicht zu schaffen.
 8d3a98ce80	Endlich bin ich beim Wasser dran
+2e2217bbe9	Richtiges Ergebnis, falsche Schritte
 1504cb50da	Der Lehrkraft das gerade geholte Essen zeigen und fragen, ob ich etwas später kommen darf
 1fc1afc5c5	Weiter
 12506bbf54	Weiter abschreiben; als Erster gehen traue ich mich eh nicht
 a56f4c5d17	Weiter warten; wenn ich ihn verpasse, lasse ich mir was einfallen
+3d798cf4b8	Den Tag fortsetzen
 8f28c1b0fa	Eine Geschichte erfinden, damit echte Familiensachen nicht rauskommen
 6c0467a85f	Der Lehrkraft zeigen, dass ich nach Fehlerart sortiert habe
 494f23d624	Lehrkraft
@@ -858,8 +1032,8 @@ bcc59c15ab	Die Lehrkraft kontrolliert das Diktat, und du hast drei Wörter falsc
 4b38dd0b5b	Der QR-Code der Nachhilfegruppe der Lehrkraft
 b4e05aedca	Die Lehrkraft hat deinen Wiederholungsplan angesehen und in jedes Feld Aufgaben eingetragen. Die Zeit für Essen und Pausen ist fast weg, deine Notizen sind voller roter Pfeile.
 1623e90b69	Die Lehrkraft will dich und deinen Freund auseinandersetzen: Ihr zwei zusammen bringt nichts Gutes. Ihr redet schon miteinander, erklärt euch aber auch ständig Aufgaben und erinnert euch an Hausaufgaben.
+4f8bd780bd	Die Lehrkraft will zu jeder Aufgabe im Fehlerheft „Fehlergrund, richtige Lösung, drei ähnliche Aufgaben“, morgen wird stichprobenartig kontrolliert. Heute hattest du elf falsch – in dem Format sitzt du bis Mitternacht.
 a8aa258ea1	Die Lehrkraft lässt dich im Büro erklären, was los ist.
-d378f0d967	Die Lehrkraft schickt dich, Suppe für die ganze Klasse zu holen, und ruft dich direkt nach vorn in der Schlange. Hinten fragt jemand, warum du darfst; du stehst etwas verlegen mit dem leeren Topf da.
 b63ab715be	Die Lehrkraft sagt, du sollst morgen einen Elternteil mitbringen, aber nicht warum. Die Glocke hat schon geläutet, und du malst dir schon aus, wie du zu Hause ausgeschimpft wirst.
 5167cd936a	Die Lehrkraft lässt dich als Klassensprecher die beaufsichtigen, die den Text noch nicht können: Wer Fehler macht, muss in die Hocke. Ein paar Freunde schauen dich an, und plötzlich weißt du nicht, was du sagen sollst.
 69be1b289d	Die Lehrkraft lässt die ganze Klasse der Reihe nach ihre Noten sagen, um zu sehen, wer die Klasse runterzieht. Bevor du dran bist, raten die Nachbarn schon deine Punktzahl.
@@ -878,11 +1052,13 @@ f921566114	Die Lehrkraft fragt, warum du an diesem Wochenende nicht zum bezahlte
 09392ccfc5	Die Lehrkraft fragt, wer das Übungsblatt nicht abgegeben hat, und niemand antwortet. Du bist Fachsprecher, aber gestern haben einige ihr Blatt einfach in den Stapel gesteckt, ohne abgehakt zu werden.
 0c4d2406fd	Ausnahmsweise hat die Lehrkraft nicht überzogen, und dein Freund zieht dich auf eine Runde über den Sportplatz. Auf deinem Tisch liegt noch ein halber Test, und der Gedanke daran lässt dich zögern.
 f60037321d	Ein Chat-Screenshot macht die Runde
+d4f6810891	Nicht gekonnt? Im Flur weiterlernen
 eb2d113fa6	Tische tragen trotz schmerzendem Fuß
 37d37eb33e	Deine Beine werden schwer, und du fühlst dich ungerecht behandelt.
 d841315f21	Lernstunde
 716ca997cb	Vor der Lernstunde sollte es eine kurze Bewegungspause geben, aber die Lehrkraft sagt, heute macht ihr noch ein Set Multiple-Choice-Aufgaben. Nacken und Schultern sind steif, und deine Füße wollen sich bewegen.
 7c1adede52	Seit einer Stunde Lernstunde hängst du an derselben Aufgabe. Die Lehrkraft kommt und sagt, nicht träumen; du hältst den Stift fest, und dein Kopf fühlt sich immer verstopfter an.
+62ade0c292	In der Lernstunde kommen nacheinander die Mathe- und die Englischlehrkraft herein, beide sagen, die Stunde gehöre ihnen, und beide teilen ein Blatt aus, das am Ende fällig ist. Du starrst auf die zwei Blätter.
 b64b60663c	Selbst die Unterschrift nachmachen, erst mal durchmogeln
 49a2935d44	Du stehst auf der Probenliste fürs Kunstfestival. Die Klassenlehrkraft sagt, was denkt eine 12. Klasse noch an so was, und lässt dich deinen Namen selbst streichen; du wolltest nur ein letztes Mal auf die Bühne.
 edf692cc36	Das Essen ist kalt, bis ich es habe
@@ -891,24 +1067,32 @@ edf692cc36	Das Essen ist kalt, bis ich es habe
 441c2cd1ea	Nach außen hast du es weggelacht, innerlich hat es trotzdem gestochen.
 a1784c7966	Dableiben müssen, Stress auf 100 oder Energie auf 0 – alles bedeutet Ausscheiden.
 1d7c7e8b82	Muss dableiben
+bd7171a151	So tun, als wäre es egal, und heute Abend alle Blätter durchziehen
+85a319ff5b	Die Berichtigung ist abgegeben, aber im Chinesisch wirst du fürs Nachschreiben notiert.
 5d5959763e	Beim Verbessern sagt die Lehrkraft, nur du hast eine andere Antwort. Du rechnest nochmal und merkst, dass in der Aufgabe eine Bedingung fehlt; dein Banknachbar nickt auch.
 4ddf1cc01b	Einfach hinnehmen; Erklären macht es nur schlimmer
+32e00bbb23	Das stabilste Fach liegen lassen sollen
 2f2a62ab15	Einen Mitschüler bei mir bleiben lassen und erst zu Hause Bescheid geben
 62646b6b10	Alle sagen lassen, welche Teile sie schon erledigt haben
 fa4379ce1f	Alle auf ihren Tischen nachsehen lassen und mir helfen, die Liste zu ergänzen
 9a81f01ce0	Ich soll andere Mitschüler bestrafen?
+bcb6b63107	Papa sagen, er soll sie mitnehmen; die Kantine reicht
 09e2f56741	Auf einem Stuhl stehend das Außenfenster putzen?
-40d00e7d4c	Die Lehrkraft meine Familie anrufen lassen, damit sie davon weiß
 7769e07429	Dann schreib mich eben auf; morgen stehe ich eine halbe Stunde früher auf
 f877a1aded	Ich bin in dem Video auf dem Pultbildschirm
+ef1e993df9	Die Bögen sind geheftet, und als du zurück an deinem Platz bist, ist die Mittagsruhe vorbei.
+2b91d9dc9f	Du fragst, und der Blick der Klassenlehrkraft macht es noch peinlicher.
 180363e33c	Chinesischbuch zu Hause vergessen
+95ee9ac9be	Sagen, dass ich nachmittags einen Test habe und schlafen will; fragen, ob jemand anderes gehen kann
 aba1e2c136	Ein paar Worte sagen; es runterzuschlucken ist furchtbar
 dc747ce64d	Sagen, bitte nicht hier schneiden; ich bespreche es zu Hause
 f6b6a567d5	Sagen, schlagen Sie mich nicht, und mit dem Banknachbarn rausgehen
+31c771790a	Sagen, dass ich die ersten zwei Teile kann; darf ich den letzten in der Pause aufsagen?
 033a778835	Sagen, dass man hinten wirklich nichts hört; kann man das prüfen?
+c810a18b55	Sagen, dass Auspusten nicht sicher ist, und erst eine Kappe leihen
 c7f26f3c63	Sagen, dass mein Hals wehtut; darf ich heute leise lesen?
 55c5d20d5e	Sagen, dass meine Familie noch nicht entschieden hat; bitte noch nicht eintragen
-1da0326562	Sagen, dass ich keine Karte kaufe, aber einen Dankesbrief schreiben kann
+5816d644c6	Sagen, dass ich die Arbeit erst mit der Klassenlehrkraft durchgehen will
 8d595b99b5	Sagen, dass ich nicht gefilmt werden will; können Sie das Handy weglegen?
 3a55b00e5e	Sagen, dass ich mich nicht traue hochzusteigen; ein Mitschüler soll es zuerst probieren
 b74b8f9136	Sagen, dass ich noch nicht zahle; ich frage heute Abend zu Hause
@@ -923,17 +1107,21 @@ fe80dab5ab	Sagen, dass ich noch nicht fertig bin; kann ich noch ein paar Minuten
 5ca67108a4	Erklären, dass nur noch das Wasser fehlt; noch eine halbe Minute?
 edf13c79fb	Sagen, dass ich gestern zu spät ins Bett bin; darf ich mir das Gesicht waschen?
 dd9b262c6c	Sagen, dass ich es vergessen habe; darf ich beim Banknachbarn mitlesen?
+54af177f8c	Sagen, dass zwei die Leiter halten müssen, und noch jemanden holen
 6fb5f02f00	Sagen, wo es wehtut, und mit einem Mitschüler zur Krankenstation gehen
 d72b55f0b1	Den gesundheitlichen Grund erklären und um eine passende Portion bitten
 56c213de0b	Sagen, dass ich wirklich nichts sehe; darf ich erst mal weiter nach vorn?
 4f462a7d97	Sagen: Gebt mir eine Minute, ich übernehme einen Punkt
+220959f2e9	Sagen, dass mein Bauch wirklich wehtut, und die Lehrkraft bitten, mich rauszulassen
 f0e974a3cf	Sagen: Wenn es um Aufgaben geht, dann um Aufgaben; lassen Sie meine Familie aus dem Spiel
 74c2dcf4bd	Sagen, dass ich das wirklich nicht hören mag; bitte hören Sie auf
+212bcb1686	Sagen, dass ich das nicht fragen sollte; die Eltern sollen selbst mit der Lehrkraft reden
 2070ec375c	Sagen, dass die Portion zu groß ist; kann ich nächstes Mal weniger bekommen?
 ab3e771117	Sagen, dass es ein privater Brief ist; bitte nicht vorlesen
 b95aa5d7b2	Eine andere Lehrkraft holen und den Brief erst mal wegstecken
 95f08a8d36	Den Banknachbarn mitnehmen; nach dem Unterricht ein Gespräch mit der Beratungslehrkraft ausmachen
 8071e61f53	Die Gruppe um Hilfe bitten; ich wasche ein sauberes Tuch aus
+01465e32e7	Meine Eltern direkt bei der Lehrkraft anrufen lassen
 d178c9f58c	Den Mitschüler neben mir bitten, beim Erklären zu helfen
 260cca9999	Einen Klassensprecher fragen lassen, ob nur die Schwätzer bestraft werden können
 1fa11ddd58	Einen Klassensprecher fragen lassen, ob wir uns erst ein paar Minuten bewegen dürfen
@@ -942,37 +1130,48 @@ dbf7993374	Die Gruppe bitten, hier abzusperren, während ich der Lehrkraft Besch
 438fec7a3c	Die Lehrkraft bitten, meine Familie anzurufen und das Abholen zu klären
 0a62b75b5b	Die Lehrkraft bitten, meine Technik anzuschauen, statt nur mehr Wiederholungen zu verlangen
 7f3fd2aca1	Die Lehrkraft bitten, etwas auszurichten und zu klären, wer mich abholt
+066b03e67e	Die Lehrkraft bitten, zu Hause anzurufen; meine Familie kennt meine Lage
 8aa4039088	Die Lehrkraft bitten, zu Hause anzurufen und es zu erklären
 00152c0ee0	Die Lehrkraft bitten, bei seiner Familie nachzufragen, und dann die Aufgaben neu verteilen
 20f546fd6c	Die Lehrkraft bitten, meine Familie anzurufen und ihr zu sagen, was passiert ist
 90801cebca	Den Fachsprecher fragen lassen, ob es in der nächsten Stunde weitergehen kann
 5984ae2572	Auch der Fachsprecher weiß nicht, wer nicht abgegeben hat
+9d4057e11f	Nach der Stunde beide Lösungswege zur Fachgruppe bringen
 f1c1a54918	Nach dem Unterricht fragen, was ich unbedingt notieren muss
 511a197f3e	Nach dem Unterricht fragen, ob die Noten einzeln mitgeteilt werden können
 a9c152b21f	Nach dem Unterricht fragen, ob Zeit für Aufgabenbesprechung bleibt
 fcc765c279	Pause
 3e44e708e5	Die Pause verrinnt nach und nach, und deine Schultern werden vom Sitzen immer steifer.
 20fb1fd265	Du sitzt in der Pause und starrst vor dich hin, als ein Freund einen Hocker heranzieht: „Das eben war ganz schön gemein. Geht’s dir gut?“ Er sagt nicht gleich, du sollst es locker sehen.
+715209e801	In der Pause wirst du ins Büro gerufen: Die Lehrkraft sagt, deine Schrift in den Hausaufgaben sei zu unordentlich, und lässt dich dort stehen und die ganze Seite neu schreiben. Die nächste Stunde ist Sport, und deine Mitschüler gehen schon nach unten.
+5e28cae9b0	In der Pause wirst du ins Jahrgangsbüro gerufen. Die Jahrgangsleitung sagt, du seist über fünfzig Plätze abgerutscht, und du sollst sofort eine Ursachenanalyse und eine Verpflichtung schreiben; wenn du zu spät zur nächsten Stunde kommst, sagt sie der Lehrkraft Bescheid.
 801a8174f2	In der Pause erst bewegen, nach dem Unterricht gemeinsam ansprechen
 d29e9f14f1	Pause: frei herumlaufen, und pass auf, dass dich vor dem Klingeln niemand anhält.
 00e9737975	Die Untersuchung bestätigte verbotene Wochen- und Monatstests mit öffentlichen Ranglisten, übermäßige Bestellungen von Lernmaterial und unangemessene Strafen einiger Lehrkräfte; sie hielt auch Beschwerden wie zu kurze Essenszeiten fest.
 09881ae6e2	Trotzig sagen, dass ich nicht umziehe, und die Tasche liegen lassen
+0851681d68	Los
 24179defdf	Flur · Aufsichtslehrkraft
 3cf9679c7c	Flur · Mitschüler
 b20f2b9177	Im Flur noch einmal ausgeschimpft
+5c270f6ea1	Im Flur zieht es, du stolperst über die Zeilen, und jede vorbeigehende Klasse schaut.
 a3d8f3f9b6	Schnell melden und sagen, dass mir noch zwei Zeilen fehlen
 ada1900eb8	Schnell wieder hinlegen und reglos bis zum Klingeln ausharren
-7cf77693b3	Arm eingeschlafen vom Liegen
+e0c853c063	Liegen bleiben und zuhören; das zählt auch als Ruhe
+e2aec76d35	Der Aufsicht Bescheid sagen und sie am Zaun abholen
 76d2d51a53	Mit Mitschülern fragen, ob es den Unterricht beeinflusst, wenn man sich nicht anmeldet
+082f34cdad	Mit Mitschülern eine Bücherkiste für hinten im Raum kaufen
 734f7cc270	Mit Mitschülern vorschlagen, dass ein Erinnerungsbuch auch Dank ausdrückt
 bc232d68e6	Mit Mitschülern die Wartezeiten notieren und nach dem Unterricht gemeinsam ansprechen
 24c45ae150	Schon wer einem Mitschüler näherkommt, wird ausgefragt
 166e8df09f	Mit dem Banknachbarn sagen: Wir würden gern fertig essen
 9403f6b4a3	Dem Banknachbarn vorschlagen: Wie wäre es, wenn wir alle eine Karte schreiben?
+059b410ea1	Dem Banknachbarn sagen, dass ich kurz allein sein will
 18355fb211	Der Familie sagen, dass es zu spät wird, und die Kurse gemeinsam umstellen
 eb60dd68d6	Mit dem Freund die nächste Pause ausmachen; das hier erst abschließen
+5450987102	Mit den Klassensprechern den Zeitplan aufschreiben und fragen, ob der Jahrgang ihn ändern kann
 2706b4191d	Noch mal mitlaufen; ich darf die anderen nicht runterziehen
 117cda43d1	Mitlachen, damit ich nicht kleinlich wirke
+2ca2ef2806	Mitschreiben und mich nicht mal trauen, die Augen zu schließen
 c8263d6814	Mit der Gruppe aufteilen: Ich ordne, ihr ergänzt
 77cf1716b4	Mit der Gruppe eine Liste machen und gemeinsam fragen, was nachzuholen ist
 d7fa13f5d0	Der Lehrkraft sagen, dass ich immer panischer werde, und um ein Gespräch bitten
@@ -980,10 +1179,10 @@ d5a9ab5585	Rügen unterwegs
 bfb89dd6a4	Unterwegs hält dich die Aufsichtslehrkraft an und schickt dich zum Erklären ins Büro.
 3642a7f348	Sogar über die Größe werden Witze gemacht
 18ecffaa2e	Als du die Karte auflegen sollst, merkst du, dass du deine Essenskarte nicht dabeihast. Die Lehrkraft sagt, so groß und noch so schusselig; du stehst mit dem Tablett an der Ausgabe, und dein Magen knurrt schon.
-3c7dceddd6	Leise sagen, dass mein Arm eingeschlafen ist; kurz sitzen, dann wieder hinlegen
 13b4bc1fa2	Hingehen und stehen, in der Hoffnung, danach an meinen Platz zu dürfen
 fc31a07600	Auf zu Tag {7}
 8befab0dd7	Zurück zum Start
+c3cc62d33c	Zurück zur Startseite beendet die heutige Runde. Trotzdem verlassen?
 388fcf9f78	Noch unterwegs
 41408fd328	Diese Riesenkelle schaffe ich wirklich nicht
 c38b34a159	Heute bist du nicht sicher nach Hause gekommen.
@@ -999,6 +1198,8 @@ cb59edd90d	Warum bin ich diese Woche schon wieder dran?
 fd9d04770a	Dieses Gericht darf ich wirklich nicht essen
 21f1916d60	Diese Aufgabe immer noch nicht verstanden
 1eb8ba30bd	Du würgst das Essen gerade so runter, und es liegt dir etwas schwer.
+1a5fac85c2	Das Essen dauert ewig, und die Suppe rührst du kaum an.
+3073ba1010	Abgerutscht? Verpflichtung schreiben
 44e1334366	Wer zurückfällt, soll eine Lektion lernen
 0441268f35	Schüler wählen
 e777f11ec6	Laut Mitteilung verstieß das Verhalten gegen die Berufsregeln für Lehrkräfte; die Maßnahmen sind dort festgehalten.
@@ -1019,8 +1220,11 @@ de83075c26	Ist ein dickeres Fehlerheft immer besser?
 6267e7e71c	Pförtnerhaus
 8e8f46cd6b	„Immer du mit deiner Extrawurst“ an der Tür
 9f1be4fe0c	Fragen, ob wer sich nicht anmeldet, Unterrichtsstoff verpasst
+83d9ed6b75	Fragen, welche Zeilen unleserlich sind, und nur die verbessern
 b216af1499	Nach einem sauberen Tuch fragen und ein anderes Werkzeug versuchen
+cf0f69ca54	Die Regeln klären und dann mit meinen eigenen Punkten rechnen
 9d14469f3e	Fragen, ob das nur eine Absichtserklärung ist und ich sie zum Besprechen mitnehmen darf
+3868ae914d	Die Klassenlehrkraft fragen, ob in der Verpflichtung wirklich eine Punktzahl stehen muss
 5cae3175d0	An der Ausgabe fragen, ob es noch etwas Warmes zum Tauschen gibt
 32e7aa3a4c	Fragen, ob es nächstes Mal erklärt werden kann, damit wir heute raus und uns bewegen können
 cf4d4ec986	Fragen, ob ich in der Pause eins leihen und nachholen kann
@@ -1029,31 +1233,41 @@ cf4d4ec986	Fragen, ob ich in der Pause eins leihen und nachholen kann
 f37ce9da8f	Fragen, ob ich das Bürotelefon benutzen darf
 950ca0f3dc	Fragen, ob ich mich erst ausruhen und die Aufgaben nachmittags machen darf
 bac9ff665a	Fragen, ob ich etwas Trockenes leihen und nach der Schule zurückbringen kann
+edccd6308e	Fragen, ob ich die Übungen zu Ende machen und das Diktat danach schreiben kann
 1af8bde5e7	Fragen, ob ich erst zur Krankenstation darf
 e47762c259	Fragen, ob ich erst nachputzen und dann das Problem erklären kann
 9bb4d8692f	Fragen, ob ich erst die zwei Sets aufbrauchen kann, die ich habe
 9508cd3206	Fragen, ob ich mich eintragen und es nächstes Mal nachholen kann
+0fdf4a923d	Fragen, ob ich erst zwanzig Minuten schlafen und dann helfen kann
 e455ccb5a6	Fragen, ob wir erst die Fehler besprechen; zu Hause sage ich es auch meinen Eltern
 b48cd18282	Fragen, ob ich an der Tür in zwei Minuten aufessen darf
 5ac1e7d555	Fragen, ob ich es ins Heft schreiben und morgen persönlich kontrollieren lassen kann
+a4bad34c92	Fragen, ob es leiser geht oder das Hören zu einer anderen Zeit
 6f62afc698	Fragen, ob ich erst verbessern und es morgen der Lehrkraft zeigen darf
 020d2824a6	Fragen, ob eine andere Lehrkraft zuhören kann
 fb955f76db	Fragen, ob ich einen Blickwinkel ohne Familiensachen wählen darf
 b5a3fc93ec	Fragen, ob wir woanders hingehen und über die eigentliche Sache reden können
 7091a5e8a5	Fragen, ob wir das Kabel tauschen und den Schritt nachholen können
 08cc42c007	Fragen, ob ich das Diktat nach dem Verbessern wiederholen darf
+a91c8253f7	Fragen, ob ich es bis Schulschluss neu schreiben und abgeben kann
 8e24fd94c0	Fragen, ob es ein Werkzeug mit langem Stiel gibt oder jemand vom Personal das macht
-d71521aa35	Fragen, ob ich mich an die Stuhllehne gelehnt still ausruhen darf
+f13e4dfdb2	Fragen, ob der Hausdienst es mit einer Hebebühne aufhängen kann
+0d990a69a1	Fragen, ob das Bewertungsschema für diesen Weg Punkte vorsieht
+811685443f	Den Fachsprecher bitten, die beiden Lehrkräfte sich absprechen zu lassen
 a99417d431	Fragen, welche Aufgabenarten fehlen, dann ergänze ich sie
 f0c818af8f	Fragen, wie der richtige Ansatz ist, damit ich ihn notieren kann
 2cf6deb9d2	Das Problem hängt noch in der Luft, und du denkst ständig daran, wie du nach Hause kommst.
 8199b863ce	Irgendwas hinschreiben, damit sie aufhören zu drängeln
 e48f20c2c2	Irgendeine berühmte Uni hinschreiben, um da durchzukommen
-c4b9a243b2	Der Regen war so stark, dass deine Schuljacke durchnässt ist. Bei der Uniformkontrolle ruft die Lehrkraft dich auf: Alle halten sich an die Vorschrift, nur du brauchst eine Extrawurst.
+6be89b95bc	Eine Schüssel Suppe durch den Zaun
+50c734f800	Der Regen war so stark, dass deine Schuljacke durchnässt ist; du hast sie über die Stuhllehne gehängt. Bei der Uniformkontrolle ruft die Lehrkraft dich auf: Alle halten sich an die Vorschrift, nur du brauchst eine Extrawurst.
 84080519e2	Die Seitenzahl stimmt, aber du hast viel Zeit mit Wiederholung verbracht.
 87feff0bf8	Immer mehr Seiten, und du denkst schon daran, was du heute Abend noch machen musst.
+6703fef974	Jetzt verstehst du die Aufgabe, aber die Klassenlehrkraft sagt, den Test musst du dir selbst nachholen.
 416fbb2bc7	Du hast ein paar Aufgaben mehr gemacht, aber dein Körper ist angespannter.
+3126cb64c1	Die Aufgabe scheint falsch gedruckt zu sein
 2d19af1f6e	Die Rechnung ist nicht fertig, und das Essen ist kalt geworden.
+a203225b03	Kantine
 50f91e0996	Das Tablett ist leer, aber dir geht es körperlich nicht gut.
 ba48a9d6af	Essenskarte in einer anderen Jacke vergessen
 ea4c33c80a	Du hast hastig gegessen und fühlst dich trotzdem nicht gut.
@@ -1062,13 +1276,16 @@ f81ce4f89c	Essensbox abstellen und zurück in die Klasse, damit ich nicht aufges
 53aaa57e4d	12. Klasse
 6e721a3676	In der 12. Klasse ist es schon ein Uhr, als du mit den Hausaufgaben fertig bist. Beim Morgenlesen nickst du immer wieder weg, und die Lehrkraft lässt dich aufstehen: Im Stehen wird man nicht müde.
 36f451b9d8	Mittagsruhe der 12. Klasse wird zum Kurztest
+82b9c34715	Die Mittagsruhe der 12. Klasse wurde auf fünfundzwanzig Minuten gekürzt, und die ersten zehn gehören einer Jahrgangsdurchsage zum „Endspurt“. Du hast gerade den Kopf hingelegt, da knackt der Lautsprecher.
 b2dbd9a809	Schon wieder eine Aufgabe im Mittagschat der 12. Klasse
 1dd294ae73	Die Wiederholungsstunde der 12. Klasse geht sehr schnell. Die Lehrkraft fragt „Alle verstanden?“, alle nicken, und du verstehst immer noch nicht, warum Schritt zwei so umgeformt wurde.
 2ba230c3e7	Schüler der 12. Klasse
 a119c22885	In einer Labor-Wiederholungsstunde der 12. Klasse entdeckst du ein Kabel mit kaputter Isolierung. Die Lehrkraft drängt deine Gruppe, schnell anzuschließen; andere Gruppen warten schon.
-d87306e39f	Ein letztes Geschenk in der 12. Klasse
+0e4d54bb6e	Im Elternchat der 12. Klasse wird geplant, die Lehrkräfte vor dem Gaokao zum Essen einzuladen. Deine Mutter will, dass du morgen die Klassenlehrkraft fragst, „wann es passt“, und schon der Gedanke daran macht dich nervös.
+1ce2825290	Das Morgenlesen der 12. Klasse dauert nur zwanzig Minuten: In Chinesisch gibt es ein Diktat, in Englisch auch, und die Klassenlehrkraft will die Mathe-Berichtigung von gestern haben. Drei Fachsprecher warten auf dich.
+41b79be8ea	Auf den Tischen der 12. Klasse stapeln sich die Bücher über Kopfhöhe. Die Kontrolle sagt, „zu hohe“ Stapel werden abgeräumt, also bleibt für deine Bücher nur der Platz unter den Füßen – und für deine Beine keiner mehr.
+bd4a17a243	Bei der Besprechung einer Probeklausur der 12. Klasse hast du eine große Aufgabe mit einem anderen Weg richtig gelöst. Die Lehrkraft sagt, wer nicht die Standardschritte nimmt, bekommt null Punkte – im Gaokao genauso.
 c2ec474a67	Vor der Probeprüfung der 12. Klasse setzt dich die Lehrkraft kurzfristig an die Tür. Lärm aus dem Flur dringt ständig herein, und du fürchtest, wegen deiner Punkte wieder als zu wenig fleißig zu gelten.
-47a2bf7791	In der 12. Klasse schlägt jemand vor, der Lehrkraft einen Einkaufsgutschein zu schenken, und sagt, die Lehrkraft soll nicht erfahren, wer nicht gezahlt hat. Beim Blick auf die Zahlungsliste musst du sogar übers Neinsagen lange nachdenken.
 2df72e3c2b	Die Lehrkraft der 12. Klasse will das Formular zum Studienwunsch haben: Wer heute unterschreibt, ändert nicht mehr hin und her. Du hast dir die Hochschulen und Fächer noch nicht richtig angesehen, und zu Hause ist man sich auch nicht einig.
 b6fa733910	Beim Gespräch über Studienwünsche sagt die Lehrkraft der 12. Klasse, mit deinen Noten kannst du das Fach, das du magst, vergessen. Bevor du sagen kannst, was deine Familie denkt, sollst du die Empfehlungsliste ausfüllen.
 00d1edf1f8	Der Plan der 12. Klasse ist ganz rot
@@ -1080,20 +1297,3 @@ cef78d8bb7	Im Mai 2022 bestrafte eine Lehrkraft namens Ma an der Mittelschule Nr
 00bc3efbc8	Die Tafel wird gewischt, bevor ich fertig abgeschrieben habe
 c26e383aaf	Fünf Lehrkräfte der Longxi-Mittelschule erzogen Schüler mit groben, simplen Methoden und überzogenen Strafen, was Körperstrafe darstellte.
 da49534e24	, dann sieh dir den echten Fall dahinter an.
-db079885ec	Esc / P pausiert, 1–3 wählt eine Option, Enter geht weiter.
-eeb6b6b769	Es klingelt zum Unterricht.
-24034a2154	Optionen: 1–3 · Enter zum Weitergehen
-5f7a8f52e2	Nach oben gehen
-247bc78d83	Nach unten gehen
-162e9aef9b	Nach rechts gehen
-658a272f0d	Nach links gehen
-bb51eccb48	Eine Rüge fliegt auf dich zu, weich aus!
-1ceefa41bb	Zieh über den Bildschirm, nutze Pfeiltasten/WASD oder auf dem Handy das Steuerkreuz unten links, und folge dem gelben Pfeil zum nächsten Ort.
-6ef704c2a2	Pfeiltasten / WASD zum Gehen · Esc / P pausiert
-45d5dfcbe3	Zeit und Ereignisse in der Schule sind angehalten.
-3023d2a8f4	Schüler tragen Weiß, Aufsichtslehrer Lila; weich den roten „Rügen“ aus, die auf dich zufliegen. Wer in der Pause an einer Bürotür vorbeigeht, wird hereingerufen.
-4f014fa726	Bewegungsrichtung
-3d798cf4b8	Den Tag fortsetzen
-0851681d68	Los
-c3cc62d33c	Zurück zur Startseite beendet die heutige Runde. Trotzdem verlassen?
-a203225b03	Kantine

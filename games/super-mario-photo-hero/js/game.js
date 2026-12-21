@@ -113,7 +113,6 @@ var sounds;
 var music;
 
 //initialize
-var lastTime;
 function init() {
   music = {
     overworld: new Audio('sounds/aboveground_bgm.ogg'),
@@ -136,22 +135,58 @@ function init() {
     stomp: new Audio('sounds/stomp.wav')
   };
   Mario.loadCampaignStage(0, false, false);
-  lastTime = Date.now();
   main();
 }
 
 var gameTime = 0;
 
 //set up the game loop
-function main() {
-  var now = Date.now();
-  var dt = (now - lastTime) / 1000.0;
-
-  update(dt);
-  render();
-
-  lastTime = now;
+// The original game moves everything a fixed amount per call, so it ran at double speed on a 120 Hz screen and in
+// slow motion on a slow phone. The game now always steps 60 times a second, and each drawn frame blends positions
+// between the last two steps, so motion stays smooth at any refresh rate (60, 90, 120, 144 Hz).
+var STEP = 1 / 60, stepAcc = 0, lastFrame = null, prevVX = 0;
+function main(now) {
+  if (typeof now !== 'number') now = performance.now();
+  if (lastFrame === null) lastFrame = now;
+  // After a hidden tab or a long hitch, catch up at most 0.1 s instead of jumping.
+  stepAcc += Math.min(0.1, Math.max(0, (now - lastFrame) / 1000));
+  lastFrame = now;
+  while (stepAcc >= STEP) {
+    rememberPositions();
+    update(STEP);
+    stepAcc -= STEP;
+  }
+  renderBlended(stepAcc / STEP);
   requestAnimFrame(main);
+}
+
+function movingEntities() {
+  return [player].concat(level.items, level.enemies, fireballs);
+}
+function rememberPositions() {
+  movingEntities().forEach(function(ent) { ent.prevPos = [ent.pos[0], ent.pos[1]]; });
+  prevVX = vX;
+}
+// Draw at a point between the previous step and this one; a jump of more than two tiles (a pipe, a new level,
+// a respawn) is drawn where it lands instead of sliding across.
+function renderBlended(alpha) {
+  var near = function(a, b) { return Math.abs(a - b) <= 32; };
+  var saved = [];
+  movingEntities().forEach(function(ent) {
+    var p = ent.prevPos;
+    if (!p || !near(p[0], ent.pos[0]) || !near(p[1], ent.pos[1])) return;
+    saved.push([ent, ent.pos[0], ent.pos[1]]);
+    ent.pos[0] = p[0] + (ent.pos[0] - p[0]) * alpha;
+    ent.pos[1] = p[1] + (ent.pos[1] - p[1]) * alpha;
+  });
+  var realVX = vX;
+  if (near(prevVX, vX)) vX = prevVX + (vX - prevVX) * alpha;
+  try {
+    render();
+  } finally {
+    vX = realVX;
+    saved.forEach(function(s) { s[0].pos[0] = s[1]; s[0].pos[1] = s[2]; });
+  }
 }
 
 function update(dt) {

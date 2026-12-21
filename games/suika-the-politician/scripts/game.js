@@ -440,7 +440,10 @@
     return Math.max(DROP_Y, y);
   }
 
-  function draw(now) {
+  // alpha: how far the screen is between the last two physics steps (0..1). Physics runs at a fixed 60 steps a
+  // second; drawing balls in between keeps them smooth on 90, 120 and 144 Hz screens.
+  function draw(now, alpha = 1) {
+    const at = (prev, cur) => (prev === undefined ? cur : prev + (cur - prev) * alpha);
     const sx = canvas.width / W,
       sy = canvas.height / H;
     ctx.setTransform(sx, 0, 0, sy, 0, 0);
@@ -485,7 +488,7 @@
       drawBall(heldLv, x, DROP_Y, 0, 1);
     }
 
-    for (const b of balls) drawBall(b.lv, b.x, b.y, b.a, b.pop);
+    for (const b of balls) drawBall(b.lv, at(b.px, b.x), at(b.py, b.y), at(b.pa, b.a), b.pop);
 
     // Countdown ring on balls stuck above the line (game over after 2 s).
     ctx.lineWidth = 4;
@@ -493,7 +496,7 @@
     for (const b of balls) {
       if (b.over <= 0) continue;
       ctx.beginPath();
-      ctx.arc(b.x, b.y, b.r + 3, -Math.PI / 2, -Math.PI / 2 + 6.2832 * Math.min(1, b.over / 2));
+      ctx.arc(at(b.px, b.x), at(b.py, b.y), b.r + 3, -Math.PI / 2, -Math.PI / 2 + 6.2832 * Math.min(1, b.over / 2));
       ctx.stroke();
     }
 
@@ -576,10 +579,11 @@
     acc += Math.max(0, Math.min(0.1, (now - last) / 1000));
     last = now;
     while (acc + 1e-10 >= STEP) {
+      for (const b of balls) { b.px = b.x; b.py = b.y; b.pa = b.a; }
       update(STEP);
       acc -= STEP;
     }
-    draw(now);
+    draw(now, Math.min(1, acc / STEP));
     requestFrame();
   }
 

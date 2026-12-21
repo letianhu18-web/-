@@ -998,8 +998,8 @@ const PHASES=[
 ];
 // 每次选择消耗的精力和增加的压力乘以 cost（回复和减压不变），risk 乘在真实案例题「被留下」的概率上。
 // 高三更难：起始压力更高，消耗更大，批评通知飞得更勤。按题库模拟一个普通玩家（每题一半时候选到最合适的
-// 选项，一半时候随便选；路上没被叫住），通关率约为初三 30%、高三 15%。
-const LEVEL={junior:{stress:10,cost:2.05,risk:1.1,paper:[24,36],firstPaper:18},senior:{stress:20,cost:2.48,risk:1.1,paper:[18,28],firstPaper:14}};
+// 选项，一半时候随便选；按实测每天在路上被叫住约 2.5 次），通关率约为初三 30%、高三 15%。
+const LEVEL={junior:{stress:10,cost:1.8,risk:1.1,paper:[24,36],firstPaper:18},senior:{stress:20,cost:1.83,risk:1.1,paper:[18,28],firstPaper:14}};
 const lvl=()=>LEVEL[mode]||LEVEL.junior;
 const cost=(d,up)=>(up?d>0:d<0)?Math.round(d*lvl().cost):d;
 const exitOpen=()=>S&&S.ph===10;

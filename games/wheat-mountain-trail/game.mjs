@@ -97,6 +97,8 @@ elements.jump.addEventListener('click',e=>{if(e.detail===0)queueJump();});
 window.addEventListener('pointerup',e=>{pointers.delete(e.pointerId);updateButtons();});
 window.addEventListener('keydown',e=>{
   if(e.target instanceof Element&&e.target.closest('input,textarea,form'))return;
+  // 暂停、结算等页面上，焦点在按钮或链接上时，空格和回车只操作那个按钮。
+  if(mode!=='playing'&&['Space','Enter'].includes(e.code)&&e.target instanceof Element&&e.target.closest('button,summary,a'))return;
   if(['ArrowLeft','ArrowRight','ArrowUp','KeyA','KeyD','KeyW'].includes(e.code)){if(mode==='playing'){e.preventDefault();keys.add(e.code);updateButtons();}return;}
   if(e.code==='Space'){e.preventDefault();if(e.repeat)return;if(['ready','over','won'].includes(mode))start();else if(mode==='playing')queueJump();}
   if(['Escape','KeyP'].includes(e.code)&&!e.repeat){e.preventDefault();if(mode==='playing')pause();else if(mode==='paused')resume();}
@@ -105,7 +107,7 @@ window.addEventListener('keydown',e=>{
 });
 window.addEventListener('keyup',e=>{if(keys.has(e.code)){keys.delete(e.code);updateButtons();}});
 window.addEventListener('blur',clearInput);
-document.addEventListener('visibilitychange',()=>{if(document.hidden)clearInput();last=performance.now();accumulator=0;});
+document.addEventListener('visibilitychange',()=>{if(document.hidden){clearInput();pause();}last=performance.now();accumulator=0;});
 window.addEventListener('resize',()=>world?.resize());
 $('world').addEventListener('webglcontextlost',e=>{e.preventDefault();clearInput();setMode('error');$('error-text').textContent='3D 画面暂时中断了，请重新加载游戏。';$('error-panel').hidden=false;});
 

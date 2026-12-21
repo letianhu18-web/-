@@ -698,6 +698,8 @@
       ac();
       sfxDrop();
     }
+    // Keep the arrow keys and space working after a click on the sound button.
+    if (!paused && !over) canvas.focus({ preventScroll: true });
   });
   document.getElementById("again").addEventListener("click", () => { reset(); setPaused(false); });
   window.addEventListener("resize", fit);

@@ -1131,7 +1131,7 @@ function updNPC(n,dt){if(n.type==='parent'&&!n.route){n.life-=dt;if(n.life<=0)n.
  if(n.route&&!n.tgt)n.tgt=n.route[n.ri];
  if(!n.tgt||Math.hypot(n.tgt.x-n.x,n.tgt.y-n.y)<.3)n.tgt=next();const dx=n.tgt.x-n.x,dy=n.tgt.y-n.y,L=Math.hypot(dx,dy)||1,s=n.spd*dt,m=moveEnt(n,dx/L*s,dy/L*s,.28);n.walk=(n.walk||0)+m*3;n.fx=dx/L;n.fy=dy/L;if(m<s*.3){n.stuck+=dt;if(n.stuck>.5){n.tgt=n.route?next():n.field?fieldTile():randTile(n,4);n.stuck=0}}else n.stuck=0;if(n.cool>0)n.cool-=dt}
 function atDest(){if(S.dest==='fld')return P.x>FIELD.x&&P.x<FIELD.x+FIELD.w&&P.y>FIELD.y&&P.y<FIELD.y+FIELD.h;if(S.dest==='exit')return P.y>MH-1.15;const r=roomById(S.dest);return Math.hypot(P.x-r.dx-.5,P.y-r.dy-.5)<1.05}
-function startPhase(i){S.ph=i;const ph=PHASES[i];AU.bell();S.t=ph.t;S.phT=0;S.arrived=false;S.late=false;S.left=ph.k||0;S.papers=[];autoPath=[];S.dest=ph.free?null:(ph.dest==='pick'?pick(['cls8','sci','cls7']):ph.dest);if(ph.free)spawnParent(1);banner(`${fmt(ph.t)}　${ph.n}`,ph.free?'喝口水，活动一下。':`去 ${destName()}`);hud();if(routeAuto&&S.dest)planRoute(false)}
+function startPhase(i){S.ph=i;const ph=PHASES[i];AU.bell();S.t=ph.t;S.phT=0;S.arrived=false;S.late=false;S.left=ph.k||0;S.papers=[];S.doorCool={};autoPath=[];S.dest=ph.free?null:(ph.dest==='pick'?pick(['cls8','sci','cls7']):ph.dest);if(ph.free)spawnParent(1);banner(`${fmt(ph.t)}　${ph.n}`,ph.free?'喝口水，活动一下。':`去 ${destName()}`);hud();if(routeAuto&&S.dest)planRoute(false)}
 function nextPhase(){if(S.ph+1>=PHASES.length)return renderWin();startPhase(S.ph+1)}
 function arrive(){S.arrived=true;autoPath=[];if(S.dest==='exit')return renderWin();runCards()}
 function runCards(){const ph=PHASES[S.ph];if(S.left<=0){nextPhase();return}S.left--;openCase(drawCard(ph.tag),`${ph.n} · ${destName()}`,runCards)}

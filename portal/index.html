@@ -97,6 +97,15 @@
     transition:transform .12s steps(3), box-shadow .12s steps(3);
   }
   .card:hover,.card:focus-visible{transform:translate(-3px,-3px); box-shadow:calc(var(--pop) + 3px) calc(var(--pop) + 3px) 0 var(--ink); outline:none}
+  .cell{position:relative; display:grid; min-width:0}
+  /* over the picture only, bottom right; outside the link, so a tap does not open the game */
+  .eggbox{position:absolute; inset:0 0 auto; aspect-ratio:16/10; pointer-events:none}
+  .egg{
+    position:absolute; bottom:8px; right:10px; pointer-events:auto; width:36px; height:36px; padding:0; font-size:17px; line-height:1; cursor:pointer;
+    border-radius:50%; background:var(--paper); border:2px solid var(--ink); opacity:.72; transition:opacity .15s, transform .15s;
+  }
+  .egg:hover,.egg:focus-visible{opacity:1; transform:rotate(-12deg) scale(1.1)}
+  .egg:focus-visible{outline:3px solid var(--accent-2); outline-offset:2px}
   .card:active{transform:translate(2px,2px); box-shadow:2px 2px 0 var(--ink)}
   .thumb{aspect-ratio:16/10; display:grid; place-items:center; font-size:64px; position:relative; overflow:hidden; border-bottom:var(--line) solid var(--ink)}
   .thumb img{width:100%; height:100%; object-fit:cover; display:block}
@@ -153,6 +162,7 @@
     .grid{grid-template-columns:1fr 1fr; gap:14px}
     .card{--pop:4px; border-width:2px}
     .thumb{font-size:44px; border-bottom-width:2px}
+    .egg{bottom:4px; right:6px}
     .body{padding:10px 10px 12px}
     .title{font-size:15px}
     .desc{display:none}
@@ -160,6 +170,7 @@
   }
   /* Until the region check and the disclaimer are done, the games are locked. */
   body:not(.ready) .grid{opacity:.5; pointer-events:none; filter:grayscale(.4)}
+  body:not(.ready) .egg{display:none}
   .status{display:table; margin:0 0 16px; color:var(--ink); font-size:13px; font-weight:700; background:var(--glass); -webkit-backdrop-filter:var(--glass-blur); backdrop-filter:var(--glass-blur); border:2px solid var(--ink); border-radius:8px; padding:2px 10px}
   body.ready .status{display:none}
   @media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover,.card:active{transform:none}}
@@ -198,26 +209,26 @@
         <li>真理部办公室 3D：<a href="https://minitrue-topaz.vercel.app/">原网站</a>前端的归档副本（去掉了打赏和投稿入口）；使用 three.js（MIT）和 html2canvas（MIT）。</li>
         <li>超级马里奥 · 真人主角版：改编自 <a href="https://github.com/reruns/mario">reruns/mario</a>（MIT）；原版图像和音效归任天堂及相应权利人所有。</li>
         <li>今天也要平安放学：案例改编依据和出处在游戏结束页中逐条列出。</li>
-        <li>十里山路、奶蛙奶茶铺、平安下班、平安放学、真人主角版和真理部的封面图，以及首页的背景图，由 AI（OpenAI Codex 图像生成）绘制。</li>
+        <li>合成大默茨、合成不可说、十里山路、奶蛙奶茶铺、平安下班、平安放学、真人主角版和真理部的封面图，以及首页的背景图，由 AI（OpenAI Codex 图像生成）绘制。</li>
       </ul>
     </details>
   </footer>
 </div>
 
 <script>
-// 新增游戏时，只需在这里加一项。
+// 新增游戏时，只需在这里加一项。photo 可选：彩蛋按键会把封面换成这张原图。
 // href 以 ./ 开头的是本网站内的游戏；以 https:// 开头的会在新标签页打开。
 const ITEMS = [
   {
     title: "合成大默茨 · MERZVERSE",
     desc: "11 个等级的梗图合成游戏，含图鉴、落点预览和单步撤销。",
-    href: "./merge-merz/", img: "./merge-merz/preview.webp",
+    href: "./merge-merz/", img: "./covers/merge-merz.webp", photo: "./merge-merz/preview.webp",
     type: "game", tags: ["合成", "休闲"], badge: "最新版"
   },
   {
     title: "合成不可说 · 优化版",
     desc: "合成类物理小游戏，支持暂停、下一颗预览、单步撤销和手机触控。",
-    href: "./suika-the-politician/", img: "./suika-the-politician/preview.webp",
+    href: "./suika-the-politician/", img: "./covers/suika-the-politician.webp", photo: "./suika-the-politician/preview.webp",
     type: "game", tags: ["合成", "物理"]
   },
   {
@@ -270,6 +281,11 @@ const ITEMS = [
   }
 }
 
+// Easter egg: a game with a photo has a small button that swaps the drawn cover for it. The choice is remembered.
+const photoKey = it => "koscher-photo:" + it.href;
+const photoOn = it => { try { return !!it.photo && localStorage.getItem(photoKey(it)) === "1"; } catch { return false; } };
+const eggLabel = on => (on ? "换回画的封面" : "彩蛋：换成原图");
+
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
 // Painted covers (./covers/) exist in both styles; the pencil one has "-pencil" in its name.
@@ -279,9 +295,12 @@ const cover = src => (pencil ? src.replace(/^(\.\/covers\/.+)\.webp$/, "$1-penci
 function card(it){
   const external = /^https?:/.test(it.href);
   const thumb = it.img
-    ? `<img data-src="${esc(cover(it.img))}" alt="" loading="lazy" style="object-fit:${it.imgFit || "cover"}">`
+    ? `<img data-src="${esc(photoOn(it) ? it.photo : cover(it.img))}" alt="" loading="lazy" style="object-fit:${it.imgFit || "cover"}">`
     : esc(it.emoji || "🎮");
-  return `<a class="card" href="${esc(it.href)}" ${external ? 'target="_blank" rel="noopener"' : ""}>
+  const egg = it.photo
+    ? `<div class="eggbox"><button type="button" class="egg" data-href="${esc(it.href)}" aria-pressed="${photoOn(it)}" aria-label="${eggLabel(photoOn(it))}" title="${eggLabel(photoOn(it))}">${photoOn(it) ? "🎨" : "📷"}</button></div>`
+    : "";
+  return `<div class="cell"><a class="card" href="${esc(it.href)}" ${external ? 'target="_blank" rel="noopener"' : ""}>
     <div class="thumb" style="background:${it.bg || "#22254a"}">
       ${thumb}
       ${it.badge ? `<span class="badge new">${esc(it.badge)}</span>` : ""}
@@ -293,11 +312,20 @@ function card(it){
       <div class="tags">${it.tags.map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>
       <span class="play">开始 →</span>
     </div>
-  </a>`;
+  </a>${egg}</div>`;
 }
 for (const type of ["game"]) {
   document.getElementById("grid-" + type).innerHTML = ITEMS.filter(it => it.type === type).map(card).join("");
 }
+for (const b of document.querySelectorAll(".egg")) b.onclick = () => {
+  if (!document.body.classList.contains("ready")) return;
+  const it = ITEMS.find(x => x.href === b.dataset.href), on = !photoOn(it);
+  try { localStorage.setItem(photoKey(it), on ? "1" : "0"); } catch { return; }
+  b.closest(".cell").querySelector(".thumb img").src = on ? it.photo : cover(it.img);
+  b.setAttribute("aria-pressed", String(on));
+  b.setAttribute("aria-label", eggLabel(on)); b.title = eggLabel(on);
+  b.textContent = on ? "🎨" : "📷";
+};
 </script>
 <script type="module">
 // Opening the site: the disclaimer (once per browser session) and the region check run side by side.

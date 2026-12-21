@@ -89,6 +89,8 @@ export function showNotice(kind, { doc = document, win = window } = {}) {
   const dialog = doc.createElement("dialog");
   dialog.id = "koscher-notice";
   dialog.dataset.notice = kind;
+  // the hall picks one of its two art styles; a game page on its own picks one here
+  dialog.dataset.art = doc.documentElement?.dataset?.art || (Math.random() < 0.5 ? "cel" : "pencil");
   dialog.setAttribute("data-i18n-skip", "");
   dialog.lang = lang === "zh" ? "zh-CN" : lang;
   dialog.setAttribute("aria-labelledby", "koscher-notice-heading");

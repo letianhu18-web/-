@@ -3,8 +3,11 @@
 <head>
 <meta charset="utf-8">
 <script>
+// Two art styles, picked at random on every visit: "cel" (赛璐璐) and "pencil" (铅笔手绘). Covers,
+// sky and the look of the panels switch together.
 // The background follows the visitor's own clock: morning, afternoon, evening, night.
 (function () {
+  document.documentElement.dataset.art = Math.random() < 0.5 ? "cel" : "pencil";
   function phase() {
     var d = new Date(), m = d.getHours() * 60 + d.getMinutes();
     return m >= 300 && m < 660 ? "morning" : m >= 660 && m < 1020 ? "afternoon" : m >= 1020 && m < 1170 ? "evening" : "night";
@@ -51,6 +54,16 @@
   html[data-time="morning"]{--sky-img:url("/_shared/sky-morning.webp"); --sky-base:#9cc9e8}
   html[data-time="afternoon"]{--sky-img:url("/_shared/sky-afternoon.webp"); --sky-base:#3f8ee0}
   html[data-time="night"]{--sky-img:url("/_shared/sky-night.webp"); --sky-base:#1c1848}
+  /* The second style, pencil: rough hand-drawn animation line, flat muted colours, soft shadows. */
+  html[data-art="pencil"]{
+    --ink:#4b4640; --text:#3a3631; --muted:#5f594f; --paper:#fbf8f1; --paper-2:#f0e9da; --sky-2:#dfe8ea;
+    --accent:#ead9a2; --accent-2:#a5635a; --mint:#bed3c2; --violet:#aaa6bd;
+    --line:1.5px; --pop:0px; --glass:rgba(251,248,241,.74);
+    --sky-img:url("/_shared/sky-evening-pencil.webp"); --sky-base:#706a72;
+  }
+  html[data-art="pencil"][data-time="morning"]{--sky-img:url("/_shared/sky-morning-pencil.webp"); --sky-base:#8594a6}
+  html[data-art="pencil"][data-time="afternoon"]{--sky-img:url("/_shared/sky-afternoon-pencil.webp"); --sky-base:#8e9495}
+  html[data-art="pencil"][data-time="night"]{--sky-img:url("/_shared/sky-night-pencil.webp"); --sky-base:#2a3641}
   a{color:inherit}
   .wrap{max-width:1160px; margin:0 auto; padding:28px 20px 64px}
 
@@ -122,6 +135,15 @@
   }
   footer summary{cursor:pointer; font-weight:900}
   footer p, footer li{line-height:1.7}
+
+  html[data-art="pencil"] :is(.sub,.section,.card,.play,.cloud-btn,.langs button,footer details,.badge.new){box-shadow:0 2px 8px rgba(60,54,44,.26)}
+  html[data-art="pencil"] .card{border-radius:16px 11px 18px 12px/12px 18px 11px 16px; transition:transform .15s ease, box-shadow .15s ease}
+  html[data-art="pencil"] .card:is(:hover,:focus-visible){transform:translateY(-3px); box-shadow:0 9px 20px rgba(60,54,44,.34)}
+  html[data-art="pencil"] .card:active{transform:translateY(0); box-shadow:0 1px 4px rgba(60,54,44,.3)}
+  html[data-art="pencil"] h1{-webkit-text-stroke:2px var(--ink); text-shadow:2px 3px 0 rgba(75,70,64,.5)}
+  html[data-art="pencil"] .desc{color:#46413a}
+  html[data-art="pencil"] .tag:nth-child(2){background:#efdcd8}
+  html[data-art="pencil"] .tag:nth-child(3){background:#dde9dc}
 
   @media (max-width:560px){
     .wrap{padding-top:16px}
@@ -250,10 +272,14 @@ const ITEMS = [
 
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
+// Painted covers (./covers/) exist in both styles; the pencil one has "-pencil" in its name.
+const pencil = document.documentElement.dataset.art === "pencil";
+const cover = src => (pencil ? src.replace(/^(\.\/covers\/.+)\.webp$/, "$1-pencil.webp") : src);
+
 function card(it){
   const external = /^https?:/.test(it.href);
   const thumb = it.img
-    ? `<img data-src="${esc(it.img)}" alt="" loading="lazy" style="object-fit:${it.imgFit || "cover"}">`
+    ? `<img data-src="${esc(cover(it.img))}" alt="" loading="lazy" style="object-fit:${it.imgFit || "cover"}">`
     : esc(it.emoji || "🎮");
   return `<a class="card" href="${esc(it.href)}" ${external ? 'target="_blank" rel="noopener"' : ""}>
     <div class="thumb" style="background:${it.bg || "#22254a"}">

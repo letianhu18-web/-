@@ -45,3 +45,18 @@
   background: #fffaf0; color: #1d1a2e; border: 2px solid #1d1a2e; box-shadow: 2px 2px 0 #1d1a2e;
 }
 #koscher-notice .koscher-notice-langs button[aria-pressed="true"] { background: #ffd23f; font-weight: 900; }
+
+/* The second style, pencil (see portal/index.html): graphite lines, paper, soft shadows. */
+#koscher-notice[data-art="pencil"] {
+  border: 1.5px solid #4b4640; border-radius: 18px 13px 20px 14px / 14px 20px 13px 18px;
+  background: #fbf8f1; color: #3a3631; box-shadow: 0 12px 34px rgba(60, 54, 44, .35);
+}
+#koscher-notice[data-art="pencil"]::backdrop { background: linear-gradient(180deg, rgba(90, 104, 120, .5), rgba(170, 140, 120, .45)); }
+#koscher-notice[data-art="pencil"] .koscher-notice-kicker { background: #a5635a; border: 1.5px solid #4b4640; }
+#koscher-notice[data-art="pencil"] h2 { color: #3a3631; }
+#koscher-notice[data-art="pencil"] .koscher-notice-text { color: #4a453d; }
+#koscher-notice[data-art="pencil"] button { border: 1.5px solid #4b4640; background: #ead9a2; box-shadow: 0 2px 8px rgba(60, 54, 44, .26); }
+#koscher-notice[data-art="pencil"] button:hover { background: #bed3c2; }
+#koscher-notice[data-art="pencil"] button:focus-visible { outline-color: #a5635a; }
+#koscher-notice[data-art="pencil"] .koscher-notice-langs button { background: #fbf8f1; }
+#koscher-notice[data-art="pencil"] .koscher-notice-langs button[aria-pressed="true"] { background: #ead9a2; }

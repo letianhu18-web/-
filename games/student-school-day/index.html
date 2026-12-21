@@ -996,10 +996,10 @@ const PHASES=[
  {n:'放学前',t:995,end:1020,dest:'cls7',k:2,tag:'F',lim:40},
  {n:'出校门',t:1020,end:1050,dest:'exit',k:0,tag:'Z',lim:50}
 ];
-// 高三更难：起始压力更高，每次选择消耗的精力和增加的压力乘以 cost（回复和减压不变），批评通知飞得更勤。
-// risk 乘在每个选项「被留下」的概率上。按题库模拟（每次都选最稳的选项、路上没被叫住），
-// 通关率约为初三 50%、高三 15%。
-const LEVEL={junior:{stress:10,cost:1,risk:1.1,paper:[24,36],firstPaper:18},senior:{stress:20,cost:1.25,risk:1.49,paper:[18,28],firstPaper:14}};
+// 每次选择消耗的精力和增加的压力乘以 cost（回复和减压不变），risk 乘在每个选项「被留下」的概率上。
+// 高三更难：起始压力更高，消耗更大，批评通知飞得更勤。按题库模拟（每次都选最稳的选项、路上没被叫住），
+// 通关率约为初三 30%、高三 15%。
+const LEVEL={junior:{stress:10,cost:1.8,risk:1.1,paper:[24,36],firstPaper:18},senior:{stress:20,cost:1.85,risk:1.1,paper:[18,28],firstPaper:14}};
 const lvl=()=>LEVEL[mode]||LEVEL.junior;
 const cost=(d,up)=>(up?d>0:d<0)?Math.round(d*lvl().cost):d;
 const exitOpen=()=>S&&S.ph===10;
@@ -1010,10 +1010,15 @@ function newRun(day){S={day:day||1,t:450,used:new Set(),skips:[],energy:100,stre
 function drawCard(tag){let pool=ALL.filter(c=>c.tag===tag&&!S.used.has(c.id)&&(c.school==='both'||c.school===mode));if(!pool.length)pool=ALL.filter(c=>c.tag===tag&&(c.school==='both'||c.school===mode));const real=pool.filter(c=>c.kind==='r'),daily=pool.filter(c=>c.kind==='s');return real.length&&(R()<.3||!daily.length)?pick(real):pick(daily)}
 function destName(){return S.dest==='fld'?'操场':S.dest==='exit'?'校门口':roomById(S.dest).n}
 function destPoint(){if(S.dest==='fld')return{x:29,y:17};if(S.dest==='exit')return{x:19,y:27.5};const r=roomById(S.dest);return{x:r.dx+.5,y:r.dy+.5}}
-function initWorld(){P={x:19,y:26.1,fx:0,fy:-1,moving:false};NPCS=[];for(let i=0;i<5;i++){const p=randTile(null);NPCS.push({type:'student',...p,spd:1.3+R()*.5,cool:0,bag:BAGS[i],tgt:null,stuck:0})}}
+function initWorld(){P={x:19,y:26.1,fx:0,fy:-1,moving:false};NPCS=[];for(let i=0;i<5;i++){const p=randTile(null);NPCS.push({type:'student',...p,spd:1.3+R()*.5,cool:0,bag:BAGS[i],tgt:null,stuck:0})}
+ // 操场上活动的同学：只在操场里走动，穿运动服，不会拦住你。
+ for(let i=0;i<6;i++){const p=fieldTile();NPCS.push({type:'student',field:true,...p,spd:1.1+R()*.9,cool:0,bag:null,shirt:i%2?'#e8f0fb':'#f4f4f0',pants:i%2?'#2f6fb5':'#c3352b',tgt:null,stuck:0})}}
+function fieldTile(){return{x:FIELD.x+.8+R()*(FIELD.w-1.6),y:FIELD.y+.8+R()*(FIELD.h-1.6)}}
 function spawnParent(n,fast){for(let i=0;i<n;i++)NPCS.push({type:'parent',x:18.5+R(),y:26.4,spd:1.7,cool:0,life:18,tgt:null,stuck:0,detour:0})}
 function spawnPaper(){const src={x:P.x+(R()<.5?-6:6),y:P.y-4};S.papers.push({...src,vx:0,vy:0,wait:1.1,life:3,rot:0});toast('批评通知飞过来了，快躲开！')}
-function updNPC(n,dt){if(n.type==='parent'){n.life-=dt;if(n.life<=0){n.gone=true;return}}if(!n.tgt||Math.hypot(n.tgt.x-n.x,n.tgt.y-n.y)<.3)n.tgt=randTile(n,6);const dx=n.tgt.x-n.x,dy=n.tgt.y-n.y,L=Math.hypot(dx,dy)||1,s=n.spd*dt,m=moveEnt(n,dx/L*s,dy/L*s,.28);n.walk=(n.walk||0)+m*3;n.fx=dx/L;n.fy=dy/L;if(m<s*.3){n.stuck+=dt;if(n.stuck>.5){n.tgt=randTile(n,4);n.stuck=0}}else n.stuck=0;if(n.cool>0)n.cool-=dt}
+function updNPC(n,dt){if(n.type==='parent'){n.life-=dt;if(n.life<=0&&!n.leaving){const r=roomById('off');n.leaving=true;n.leaveT=0;n.tgt={x:r.dx+.5,y:r.dy+.5+r.out*1.35};n.stuck=0}
+  if(n.leaving){n.leaveT+=dt;if(n.fade!=null||Math.hypot(n.tgt.x-n.x,n.tgt.y-n.y)<.4||n.leaveT>10){n.fade=(n.fade??1)-dt*2;if(n.fade<=0)n.gone=true;return}}}
+ if(!n.tgt||Math.hypot(n.tgt.x-n.x,n.tgt.y-n.y)<.3)n.tgt=n.field?fieldTile():randTile(n,6);const dx=n.tgt.x-n.x,dy=n.tgt.y-n.y,L=Math.hypot(dx,dy)||1,s=n.spd*dt,m=moveEnt(n,dx/L*s,dy/L*s,.28);n.walk=(n.walk||0)+m*3;n.fx=dx/L;n.fy=dy/L;if(m<s*.3){n.stuck+=dt;if(n.stuck>.5&&!n.leaving){n.tgt=n.field?fieldTile():randTile(n,4);n.stuck=0}}else n.stuck=0;if(n.cool>0)n.cool-=dt}
 function atDest(){if(S.dest==='fld')return P.x>FIELD.x&&P.x<FIELD.x+FIELD.w&&P.y>FIELD.y&&P.y<FIELD.y+FIELD.h;if(S.dest==='exit')return P.y>MH-1.15;const r=roomById(S.dest);return Math.hypot(P.x-r.dx-.5,P.y-r.dy-.5)<1.05}
 function startPhase(i){S.ph=i;const ph=PHASES[i];AU.bell();S.t=ph.t;S.phT=0;S.arrived=false;S.late=false;S.left=ph.k||0;S.papers=[];autoPath=[];S.dest=ph.free?null:(ph.dest==='pick'?pick(['cls8','sci','cls7']):ph.dest);if(ph.free)spawnParent(1);banner(`${fmt(ph.t)}　${ph.n}`,ph.free?'喝口水，活动一下。':`去 ${destName()}`);hud();if(routeAuto&&S.dest)planRoute(false)}
 function nextPhase(){if(S.ph+1>=PHASES.length)return renderWin();startPhase(S.ph+1)}
@@ -1023,7 +1028,7 @@ function phaseLimit(){const ph=PHASES[S.ph];return ph.free||ph.lim}
 function update(dt){let ix=0,iy=0;if(keys.ArrowLeft||keys.a)ix--;if(keys.ArrowRight||keys.d)ix++;if(keys.ArrowUp||keys.w)iy--;if(keys.ArrowDown||keys.s)iy++;if(joy){const jx=(joy.x-joy.ox)/42,jy=(joy.y-joy.oy)/42,L=Math.hypot(jx,jy);if(L>.15){ix=jx/Math.max(1,L);iy=jy/Math.max(1,L)}}const L=Math.hypot(ix,iy);P.moving=L>.1||autoPath.length>0;if(L>.1){const nx=ix/Math.max(1,L),ny=iy/Math.max(1,L);P.fx=nx;P.fy=ny;walkT+=moveEnt(P,nx*4.3*dt,ny*4.3*dt,.3);if(!hintShown){hintShown=1;$('ctlhint').style.opacity=0}}
  NPCS.forEach(n=>updNPC(n,dt));NPCS=NPCS.filter(n=>!n.gone);const ph=PHASES[S.ph];S.phT+=dt;const nt=Math.min(ph.end,ph.t+Math.floor(S.phT/phaseLimit()*(ph.end-ph.t)));if(nt!==S.t){S.t=nt;hud()}
  S.paperT-=dt;if(S.paperT<=0){S.paperT=rint(...lvl().paper);spawnPaper()}for(let i=S.papers.length-1;i>=0;i--){const p=S.papers[i];if(p.wait>0){p.wait-=dt;if(p.wait<=0){const dx=P.x-p.x,dy=P.y-p.y,L=Math.hypot(dx,dy)||1;p.vx=dx/L*5;p.vy=dy/L*5}continue}p.x+=p.vx*dt;p.y+=p.vy*dt;p.life-=dt;p.rot+=dt*8;if(Math.hypot(p.x-P.x,p.y-P.y)<.55){S.papers.splice(i,1);return renderLose(NOTICE,'路上的批评通知','你被值班老师叫住，要求到办公室说明情况。')}else if(p.life<=0||p.x<0||p.y<0||p.x>MW||p.y>MH)S.papers.splice(i,1)}
- grace-=dt;if(grace>0)return;if(ph.free&&S.phT>=ph.free){toast('上课铃响了。');return nextPhase()}for(const n of NPCS){if(n.cool>0)continue;if(Math.hypot(n.x-P.x,n.y-P.y)<.65){n.cool=22;if(n.type==='student')n.tgt=randTile(n,8);return openCase(drawCard('B'),n.type==='parent'?'走廊 · 值班老师':'走廊 · 同学',()=>{})}}
+ grace-=dt;if(grace>0)return;if(ph.free&&S.phT>=ph.free){toast('上课铃响了。');return nextPhase()}for(const n of NPCS){if(n.cool>0||n.field||n.leaving)continue;if(Math.hypot(n.x-P.x,n.y-P.y)<.65){n.cool=22;if(n.type==='student')n.tgt=randTile(n,8);return openCase(drawCard('B'),n.type==='parent'?'走廊 · 值班老师':'走廊 · 同学',()=>{})}}
  if(ph.free){for(const id of ['off','adm']){const r=roomById(id);if(Math.hypot(P.x-r.dx-.5,P.y-r.dy-.5)<1.05&&!(S.doorCool[id]>S.phT)){S.doorCool[id]=S.phT+8;return openCase(drawCard('B'),r.n,()=>pushOut(r))}}return}if(!S.arrived&&atDest())return arrive();if(!S.arrived&&!S.late&&S.phT>=ph.lim&&S.dest!=='exit'){S.late=true;openCase(LATE,'还在路上',()=>{const d=destPoint(),r=roomById(S.dest);P.x=d.x;P.y=d.y+(r?r.out:0);arrive()})}}
 function pushOut(r){P.x=r.dx+.5;P.y=r.dy+.5+r.out*1.35;if(blocked(P.x,P.y,.3)){const p=randTile(P,2);P.x=p.x;P.y=p.y}}
 function planRoute(enable=true){if(!S||paused)return;if(enable)routeAuto=true;if(!S.dest){toast('现在是课间，可以自由活动。');return}const d=destPoint(),r=roomById(S.dest),gx=Math.floor(d.x),gy=Math.floor(d.y)+(r?r.out:0),sx=Math.floor(P.x),sy=Math.floor(P.y);const q=[[sx,sy]],prev=new Map([[`${sx},${sy}`,null]]);for(let i=0;i<q.length;i++){const[x,y]=q[i];if(x===gx&&y===gy)break;for(const[dx,dy]of[[1,0],[-1,0],[0,1],[0,-1]]){const nx=x+dx,ny=y+dy,k=`${nx},${ny}`;if(!prev.has(k)&&walkable(nx+.5,ny+.5)){prev.set(k,[x,y]);q.push([nx,ny])}}}if(!prev.has(`${gx},${gy}`)){toast('这条路暂时走不通，请用方向键绕一下。');return}const rev=[];let at=[gx,gy];while(at){rev.push({x:at[0]+.5,y:at[1]+.5});at=prev.get(at.join(','))}autoPath=rev.reverse();toast('沿走廊带你过去；拖动或按方向键可接管。')}
@@ -1046,7 +1051,7 @@ function renderStart(){
   <h1 class="title" data-i18n-skip>${({en:"Today, too:<br>home from school <em>safely</em>",de:"Auch heute<br><em>sicher</em> nach Hause"})[window.KoscherI18n&&KoscherI18n.lang]||"今天也要<br><em>平安</em>放学"}</h1>
   <p class="tag">被留下、压力到 100、精力降到 0，都会淘汰。</p>
   <p class="lede">你是一个普通的中国中学生。<br>122 个校园情境，改编自公开案例、教育文件和报道。<b>淘汰后</b>，再看背后的案例。</p>
-  <div class="mode" aria-label="选择学生身份"><button data-mode="junior" aria-pressed="${mode==='junior'}"><b>初三学生</b><span>标准难度</span></button><button data-mode="senior" aria-pressed="${mode==='senior'}"><b>高三学生</b><span>更难：压力更大，消耗更多，更容易被留下</span></button></div>
+  <div class="mode" aria-label="选择学生身份"><button data-mode="junior" aria-pressed="${mode==='junior'}"><b>初三学生</b><span>标准难度</span></button><button data-mode="senior" aria-pressed="${mode==='senior'}"><b>高三学生</b><span>更难：压力更大，消耗更多</span></button></div>
   <p class="flowline">早读 → 上课 → 课间 → 午餐 → 午休 → 下午课 → 课间 → 值日 → 自习 → 放学前 → 出校门</p>
   <button class="primary big-btn" id="go">07:30 进校门</button>
   <p class="best">拖动屏幕、方向键/WASD，或手机左下角方向键移动，跟着黄色箭头走到下一个地点。<br>每个选项都会改变精力和压力，选择后显示变化。<br>白衣是同学，紫衣是值班老师；红色的“批评通知”飞来时要躲开。课间路过办公室门口会被叫进去。<br>Esc / P 暂停，事件选项按 1–3，Enter 继续。</p>
@@ -1137,7 +1142,7 @@ function buildStatic(){
     g.fillStyle='#1d2725';g.textAlign='center';g.textBaseline='middle';g.fillText(r.n,sx,sy)});
   staticCv=c;
 }
-function drawPerson(g,x,y,o){
+function drawPerson(g,x,y,o){if(o.alpha!=null){g.save();g.globalAlpha=Math.max(0,o.alpha);drawPerson(g,x,y,{...o,alpha:null});g.restore();return}
   const bob=o.moving?Math.sin(o.walk*2.2)*1.6:0;
   g.fillStyle='rgba(0,0,0,.25)';g.beginPath();g.ellipse(x,y+11,9,4,0,0,7);g.fill();
   g.fillStyle=o.pants;const lp=o.moving?Math.sin(o.walk*2.2)*3:0;g.fillRect(x-5,y+3+bob,4,8+lp*.3);g.fillRect(x+1,y+3+bob,4,8-lp*.3);
@@ -1176,8 +1181,8 @@ function draw(dt=1/60){
   ents.forEach(e=>{
     if(!e.n){drawPerson(g,P.x*TS,P.y*TS,{moving:P.moving,walk:walkT*2,shirt:'#f4f4f0',pants:'#2d2d33',hair:'#2a211c',bag:'#df8e40',fx:P.fx,fy:P.fy,label:'你',labelBg:'#c3352b'});return}
     const n=e.n;
-    if(n.type==='student')drawPerson(g,n.x*TS,n.y*TS,{moving:1,walk:n.walk||0,shirt:'#f4f4f0',pants:'#24335c',hair:'#1b1b1b',bag:n.bag,fx:n.fx||0,fy:n.fy||1});
-    else drawPerson(g,n.x*TS,n.y*TS,{moving:1,walk:n.walk||0,shirt:'#7b4fa3',pants:'#3b3340',hair:'#3b2a20',fx:n.fx||0,fy:n.fy||1,label:'老师',labelBg:'#7b4fa3',bang:!n.cool&&n.life>0});
+    if(n.type==='student')drawPerson(g,n.x*TS,n.y*TS,{moving:1,walk:n.walk||0,shirt:n.shirt||'#f4f4f0',pants:n.pants||'#24335c',hair:'#1b1b1b',bag:n.bag,fx:n.fx||0,fy:n.fy||1});
+    else drawPerson(g,n.x*TS,n.y*TS,{moving:1,walk:n.walk||0,shirt:'#7b4fa3',pants:'#3b3340',hair:'#3b2a20',fx:n.fx||0,fy:n.fy||1,label:'老师',labelBg:'#7b4fa3',bang:!n.cool&&!n.leaving,alpha:n.fade});
   });
   (S.papers||[]).forEach(p=>{const x=p.x*TS,y=p.y*TS-8;if(p.wait>0){g.strokeStyle='rgba(255,59,48,.9)';g.lineWidth=3;g.beginPath();g.arc(x,y,14+p.wait*30,0,7);g.stroke();g.strokeStyle='rgba(255,59,48,.35)';g.setLineDash([6,6]);g.beginPath();g.moveTo(x,y);g.lineTo(P.x*TS,P.y*TS-8);g.stroke();g.setLineDash([])}g.save();g.translate(x,y);g.rotate(p.rot);g.fillStyle='#fffdf5';g.strokeStyle='#1d2725';g.lineWidth=1.2;g.fillRect(-9,-11,18,22);g.strokeRect(-9,-11,18,22);
     g.fillStyle='#c3352b';g.fillRect(-6,-7,12,3);g.fillStyle='#aaa';g.fillRect(-6,-1,12,1.5);g.fillRect(-6,3,9,1.5);g.restore();

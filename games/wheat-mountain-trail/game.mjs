@@ -25,7 +25,7 @@ function setMode(next){
   if(windGain&&audioCtx)windGain.gain.setTargetAtTime(mode==='playing'&&soundEnabled?.019:0,audioCtx.currentTime,.2);
 }
 function toast(message){clearTimeout(toastTimer);$('toast').textContent=message;$('toast').classList.add('visible');toastTimer=setTimeout(()=>$('toast').classList.remove('visible'),2600);}
-function start(){if(!world)return;clearInput();run=newRun();rankingRun=newRankingRun();accumulator=0;fallTime=0;lastStep=-1;milestone=0;world.reset();setMode('playing');last=performance.now();toast('左右扶正 · 空格跳跃 · ↑＋左右键移动');updateHUD();}
+function start(){if(!world)return;clearInput();run=newRun();before=null;rankingRun=newRankingRun();accumulator=0;fallTime=0;lastStep=-1;milestone=0;world.reset();setMode('playing');last=performance.now();toast('左右扶正 · 空格跳跃 · ↑＋左右键移动');updateHUD();}
 function pause(){if(mode!=='playing')return;setMode('paused');$('resume').focus({preventScroll:true});}
 function resume(){if(mode!=='paused')return;clearInput();accumulator=0;last=performance.now();setMode('playing');elements.pause.focus({preventScroll:true});}
 function finish(won=false){
@@ -109,11 +109,17 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden)clearInput(
 window.addEventListener('resize',()=>world?.resize());
 $('world').addEventListener('webglcontextlost',e=>{e.preventDefault();clearInput();setMode('error');$('error-text').textContent='3D 画面暂时中断了，请重新加载游戏。';$('error-panel').hidden=false;});
 
+// Physics steps 120 times a second; a 144 Hz or 90 Hz screen would get one step on some frames and none on others.
+// The picture is drawn between the last two steps instead, so the walk stays even at any refresh rate.
+const BLENDED=['time','distance','angle','offset','sway','lateral','jumpY'];
+let before=null;
+function blended(alpha){if(!before||mode!=='playing')return run;const view={...run};for(const key of BLENDED)view[key]=before[key]+(run[key]-before[key])*alpha;return view;}
 function frame(now){
   const dt=Math.min(Math.max((now-last)/1000,0),.075);last=now;clock+=dt;
   if(mode==='playing'){
     accumulator+=dt;
     while(accumulator>=FIXED_STEP){
+      before=Object.fromEntries(BLENDED.map(key=>[key,run[key]]));
       const control={...input(),jump:jumpQueued};recordRankingInput(rankingRun,control);stepRun(run,control);jumpQueued=false;accumulator-=FIXED_STEP;
       for(const event of run.events){
         if(event.type==='bun'){world.pickup(event);toast(`庆丰包子 +1 · 加速 ${event.level*20}%！`);tone(700,.15,.1);}
@@ -128,7 +134,7 @@ function frame(now){
     const mark=Math.floor(run.distance/500);if(mark>milestone&&mode==='playing'){milestone=mark;toast(`走过 ${mark} 里 · 还剩 ${10-mark} 里！`);tone(620,.14,.09);}
     updateHUD();
   }else if(mode==='falling'){fallTime+=dt;if(fallTime>2.1)finish();}
-  if(world){try{world.render(run,mode,clock,dt,fallTime);}catch(error){fatal(error);return;}}
+  if(world){try{world.render(blended(Math.min(1,accumulator/FIXED_STEP)),mode,clock,dt,fallTime);}catch(error){fatal(error);return;}}
   requestAnimationFrame(frame);
 }
 

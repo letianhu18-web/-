@@ -6,6 +6,10 @@ test('mobile and saver policies reduce pixel work while keeping a clear mode',()
   assert.deepEqual(renderPolicy('sharp',{mobile:true,pixelRatio:3,business:true}),{pixelRatio:2,fps:60});
   assert.deepEqual(renderPolicy('saver',{pixelRatio:3,business:true}),{pixelRatio:1,fps:30});
   assert.equal(renderPolicy('invalid',{pixelRatio:2}).pixelRatio,1.5);
+  assert.equal(renderPolicy('auto',{business:false}).fps,60);
+  assert.equal(renderPolicy('sharp',{mobile:true,business:false}).fps,60);
+  assert.equal(renderPolicy('auto',{mobile:true,business:false}).fps,30);
+  assert.equal(renderPolicy('auto',{lowEffects:true}).fps,30);
 });
 test('render throttling preserves elapsed animation time',()=>{
   const clock=new RenderClock();let elapsed=0,frames=0;

@@ -767,13 +767,13 @@ function drawPerson(g,x,y,o){
   if(o.bang){g.fillStyle='#ffd23f';g.strokeStyle='#1d2725';g.lineWidth=1.5;g.beginPath();g.arc(x+11,y-24+bob,7,0,7);g.fill();g.stroke();g.fillStyle='#1d2725';g.font='900 11px sans-serif';g.textAlign='center';g.textBaseline='middle';g.fillText('!',x+11,y-23.5+bob)}
 }
 
-function draw(){
+function draw(dt=1/60){
   const cv=$('cv');if(!cv)return;const g=cv.getContext('2d');
   g.setTransform(1,0,0,1,0,0);g.fillStyle='#33402f';g.fillRect(0,0,cv.width,cv.height);
   if(!staticCv||!S||!P||S.ph<0)return;
   const vw=cvW/zoom,vh=cvH/zoom,WW=MW*TS,WH=MH*TS;
   let tx=P.x*TS-vw/2,ty=P.y*TS-vh/2;tx=vw>=WW?(WW-vw)/2:clamp(tx,0,WW-vw);ty=vh>=WH?(WH-vh)/2:clamp(ty,0,WH-vh);
-  camX+=(tx-camX)*.2;camY+=(ty-camY)*.2;if(Math.abs(tx-camX)>200)camX=tx;if(Math.abs(ty-camY)>200)camY=ty;
+  const follow=1-Math.pow(.8,dt*60);camX+=(tx-camX)*follow;camY+=(ty-camY)*follow;if(Math.abs(tx-camX)>200)camX=tx;if(Math.abs(ty-camY)>200)camY=ty;
   g.setTransform(dpr*zoom,0,0,dpr*zoom,-camX*dpr*zoom,-camY*dpr*zoom);
   g.drawImage(staticCv,0,0,WW,WH);
   const now=performance.now()/1000,pulse=.55+.45*Math.sin(now*5);
@@ -819,7 +819,7 @@ function draw(){
     const jx=joy.x-joy.ox,jy=joy.y-joy.oy,L=Math.hypot(jx,jy),k=L>42?42/L:1;g.fillStyle='rgba(255,255,255,.65)';g.beginPath();g.arc(joy.ox+jx*k,joy.oy+jy*k,16,0,7);g.fill()}
 }
 
-function frame(ts){if(!running)return;const dt=Math.min(.05,(ts-last)/1000||0);last=ts;if(!paused)update(dt);draw();if(running)frameId=requestAnimationFrame(frame)}
+function frame(ts){if(!running)return;const dt=Math.min(.05,(ts-last)/1000||0);last=ts;if(!paused)update(dt);draw(dt);if(running)frameId=requestAnimationFrame(frame)}
 function bindInput(){
   const cv=$('cv');
   cv.tabIndex=0;cv.addEventListener('pointerdown',e=>{if(paused||joy)return;cv.setPointerCapture(e.pointerId);const r=cv.getBoundingClientRect();joy={id:e.pointerId,ox:e.clientX-r.left,oy:e.clientY-r.top,x:e.clientX-r.left,y:e.clientY-r.top}});

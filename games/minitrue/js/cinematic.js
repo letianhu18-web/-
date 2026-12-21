@@ -21,13 +21,13 @@ function ending(){
   const cols=[];let x=-4;while(x<W){const w=18+Math.random()*36;cols.push({x,w,d:Math.random()*.28,sp:.75+Math.random()*.9,dropped:false});x+=w-3}
   const drops=[];const T0=performance.now(),D=1500;
   ctone(90,1.4,'sine',.22,40);noiseBurst(1.4,.12,380);
-  return new Promise(res=>{function fr(now){const t=(now-T0)/D;g.clearRect(0,0,W,H);g.fillStyle=col;
+  let prev=T0;return new Promise(res=>{function fr(now){const t=(now-T0)/D,dt=Math.min(.05,Math.max(0,(now-prev)/1000));prev=now;g.clearRect(0,0,W,H);g.fillStyle=col;
    const band=H*.1*Math.min(1,t*3);g.fillRect(0,0,W,band+2);
    cols.forEach(c=>{const tt=Math.max(0,t-c.d),r=c.w/2,len=band+H*1.35*Math.pow(tt,1.6)*c.sp+r;
     g.fillStyle=col;g.beginPath();g.moveTo(c.x,0);g.lineTo(c.x,len-r);g.arc(c.x+r,len-r,r,Math.PI,0,true);g.lineTo(c.x+c.w,0);g.closePath();g.fill();
     g.fillStyle='rgba(255,255,255,.16)';g.fillRect(c.x+c.w*.22,band*.6,c.w*.1,Math.max(0,len-r*1.6-band*.6));
-    if(!c.dropped&&tt>.25&&Math.random()<.04){c.dropped=true;drops.push({x:c.x+r,y:len+6,r:r*.45,v:H*.6})}});
-   drops.forEach(d=>{d.v+=H*3*.016;d.y+=d.v*.016;g.fillStyle=col;g.beginPath();g.arc(d.x,d.y,d.r,0,7);g.fill()});
+    if(!c.dropped&&tt>.25&&Math.random()<.04*dt*60){c.dropped=true;drops.push({x:c.x+r,y:len+6,r:r*.45,v:H*.6})}});
+   drops.forEach(d=>{d.v+=H*3*dt;d.y+=d.v*dt;g.fillStyle=col;g.beginPath();g.arc(d.x,d.y,d.r,0,7);g.fill()});
    if(t>=1.3){g.fillStyle=col;g.fillRect(0,0,W,H);res(cv);return}
    requestAnimationFrame(fr)}requestAnimationFrame(fr)})}
  function breathe(n){if(!ac||CINE_SKIP)return;for(let k=0;k<n;k++){const t=ac.currentTime+k*1.1,len=ac.sampleRate,buf=ac.createBuffer(1,len,ac.sampleRate),d=buf.getChannelData(0);for(let i=0;i<len;i++)d[i]=Math.random()*2-1;const src=ac.createBufferSource();src.buffer=buf;const lp=ac.createBiquadFilter();lp.type='lowpass';lp.frequency.value=650;const g=ac.createGain();g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.22,t+.45);g.gain.linearRampToValueAtTime(0,t+.95);src.connect(lp).connect(g).connect(ac.destination);src.start(t);src.stop(t+1)}}

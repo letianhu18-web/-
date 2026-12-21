@@ -996,10 +996,10 @@ const PHASES=[
  {n:'放学前',t:995,end:1020,dest:'cls7',k:2,tag:'F',lim:40},
  {n:'出校门',t:1020,end:1050,dest:'exit',k:0,tag:'Z',lim:50}
 ];
-// 每次选择消耗的精力和增加的压力乘以 cost（回复和减压不变），risk 乘在每个选项「被留下」的概率上。
-// 高三更难：起始压力更高，消耗更大，批评通知飞得更勤。按题库模拟（每次都选最稳的选项、路上没被叫住），
-// 通关率约为初三 30%、高三 15%。
-const LEVEL={junior:{stress:10,cost:1.8,risk:1.1,paper:[24,36],firstPaper:18},senior:{stress:20,cost:1.85,risk:1.1,paper:[18,28],firstPaper:14}};
+// 每次选择消耗的精力和增加的压力乘以 cost（回复和减压不变），risk 乘在真实案例题「被留下」的概率上。
+// 高三更难：起始压力更高，消耗更大，批评通知飞得更勤。按题库模拟一个普通玩家（每题一半时候选到最合适的
+// 选项，一半时候随便选；路上没被叫住），通关率约为初三 30%、高三 15%。
+const LEVEL={junior:{stress:10,cost:2.05,risk:1.1,paper:[24,36],firstPaper:18},senior:{stress:20,cost:2.48,risk:1.1,paper:[18,28],firstPaper:14}};
 const lvl=()=>LEVEL[mode]||LEVEL.junior;
 const cost=(d,up)=>(up?d>0:d<0)?Math.round(d*lvl().cost):d;
 const exitOpen=()=>S&&S.ph===10;
@@ -1088,7 +1088,8 @@ function choose(c,x,btn,after){
  if(btn.disabled||S.dead||S.won)return;document.querySelectorAll('#modal .card').forEach(b=>b.disabled=true);btn.classList.add('picked');VO.stop();
  const before={energy:S.energy,stress:S.stress};S.energy=clamp(S.energy+cost(x.energyDelta,false),0,100);S.stress=clamp(S.stress+cost(x.stressDelta,true),0,100);const change={energy:S.energy-before.energy,stress:S.stress-before.stress};hud();
  const cause=meterLoss();if(cause)return renderLose(c,`${PHASES[S.ph].n} · ${x.l}`,cause==='both'?'精力已经耗尽，压力也到了极限。':cause==='energy'?'精力已经降到 0，今天先到这里。':'压力已经达到 100，今天先到这里。',cause,change);
- const eliminated=!!x.rep||(x.p!=null&&R()<x.p*lvl().risk);
+ // 只有真实案例改编的题会因选择被留下；没有真实案例的题，选什么都不会被留下，只影响精力和压力。
+ const eliminated=c.kind==='r'&&(!!x.rep||(x.p!=null&&R()<x.p*lvl().risk));
  if(eliminated)return renderLose(c,`${PHASES[S.ph].n} · ${x.l}`,x.z,'event',change);
  if(x.skip)S.skips.push(c.ti);
  hud();$('res').innerHTML=`<div class="result fade-in"><p class="narr">${esc(x.r||'这次你没有被留下。')}</p>${effectLabels(change)}<button class="go" id="next">继续</button></div>`;

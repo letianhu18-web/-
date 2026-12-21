@@ -3,6 +3,7 @@
 8aa7f90144	Im Juli 2021 beteiligten sich eine Lehrkraft namens Li von der Huhaitang-Mittelschule in Jinhua und zwei Lehrkräfte der Mittelschule Nr. 4 in Jinhua an verbotener bezahlter Nachhilfe.
 96d9551ecc	Die fünf Lehrkräfte erhielten Verweise oder Verwarnungen; Schulleitung und Verantwortliche des Bildungsamts wurden abgesetzt, förmlich ermahnt oder öffentlich gerügt.
 db079885ec	Esc / P pausiert, 1–3 wählt eine Option, Enter geht weiter.
+dc1db1e425	{0} · unterwegs
 0d72b6a956	{0} läuft
 87229fdc30	{0} Schüler · {1} · {2}
 bc57f01cee	{0} Schüler · Tag {1} · {2}
@@ -42,9 +43,16 @@ acaa4f3a37	Weiter antworten und versprechen, nächstes Mal unter die besten zehn
 72ff0b28fd	Beide Blätter gleichzeitig machen und den Rest mit nach Hause nehmen
 f815d8dc9d	Zwei Lehrkräfte beanspruchen dieselbe Stunde
 5897425cc2	Beides hast du geschafft, aber der Klassenlehrkraft schuldest du noch eine Erklärung.
+40eb525ddf	Es ist streng verboten, Eltern direkt oder indirekt Hausaufgaben aufzugeben oder von ihnen das Korrigieren von Hausaufgaben zu verlangen.
+b9afa2f57b	Hat ein Schüler trotz Bemühens bis zur Schlafenszeit die Hausaufgaben nicht geschafft, sollen die Eltern auf pünktliches Zubettgehen achten und für genug Schlaf sorgen; Lehrkräfte sollen gezielt helfen, die Ursachen zu klären, fachlich unterstützen, Verbesserungen vorschlagen und nötigenfalls Inhalt und Umfang der Hausaufgaben anpassen.
+7bc295853f	an Mittelschulen in der Regel nicht vor 8:00 Uhr; Schulen dürfen nicht verlangen, dass Schüler früher zu gemeinsamen Unterrichtsaktivitäten kommen
+ceeb5a13b0	Schulen planen täglich einheitlich 30 Minuten Bewegung in der großen Pause ein; in jeder Pause sollen die Schüler das Klassenzimmer verlassen, sich maßvoll bewegen und entspannen.
 a6ec3d3991	Melden und den Rechenweg erklären
 b7ac53306a	Mit erhobener Hand zeigen und an der Ausgabe nach einem Löffel fragen
 807eb3f21e	Die Hand heben und die Lehrkraft um eine neue Kappe bitten
+45f25da215	In den übrigen Klassen der Pflichtschulzeit hält die Schule pro Halbjahr eine Abschlussprüfung ab; in der unteren Mittelstufe kann je nach Fach zusätzlich eine Zwischenprüfung stattfinden.
+1295ceab6c	Schulen der Pflichtschulzeit dürfen gesetzliche Feiertage, Ruhetage sowie Winter- und Sommerferien nicht für gemeinsamen Nachholunterricht nutzen und die Erholungszeit der Schüler nicht durch solchen Unterricht beschneiden.
+6631119c5f	9. Integrität wahren. Streng gegen sich selbst sein und unbestechlich lehren; weder Geld noch Geschenke von Schülern und Eltern fordern oder annehmen, noch an Essen, Reisen oder Freizeitvergnügen teilnehmen, die Schüler und Eltern bezahlen
 834d0ceaa8	Auch nicken und zu Hause allein grübeln
 2485385669	Du hast die Tasche zweimal durchsucht: Dein Chinesischbuch ist wirklich nicht da. Die Lehrkraft ist schon an deiner Reihe und sagt, eine Abschlussklasse kriegt nicht mal ihre Bücher mit.
 928c07a9be	Ein Handy klingelt in der Tasche
@@ -55,8 +63,10 @@ b90cbda38f	Jemand, der deine Lage kennt, hilft, den Grund klar zu erklären.
 d72429b874	Der Streit steckt fest, und du fühlst dich noch schlechter.
 24034a2154	Optionen: 1–3 · Enter zum Weitergehen
 4b3ce64510	Es ist erst mal zugedeckt, aber du hast mehr Angst, entdeckt zu werden.
+0cdfa397f4	2. Streng verboten ist die Teilnahme an von Schülern und Eltern organisierten Essen, die Prüfungen oder Beurteilungen beeinflussen könnten.
 c1b227a4ce	Eine Mittagsruhe von fünfundzwanzig Minuten
 a582733933	Nach zwanzig Minuten ist alles nur zur Hälfte fertig.
+7ffe8a5bcf	5. Für die Schüler sorgen. Streng und zugleich gütig sein, unermüdlich lehren, die Schüler aufrichtig gernhaben, hohe Anforderungen stellen und ihnen gute Lehrer und Freunde sein; Schüler nicht diskriminieren oder beleidigen, Misshandlung und Verletzung sind streng verboten.
 413a569cce	Abgeben, bloß kein Ärger schon am Morgen
 5c450bd622	Du bist zurück in der Klasse, aber am Nachmittag etwas wacklig.
 5a9fd27e45	People’s Daily Online · Mitteilung des Bildungsministeriums zur Lehrkraft im Kreis Yilan, die Geschenke forderte und Schüler beschimpfte
@@ -68,6 +78,7 @@ a582733933	Nach zwanzig Minuten ist alles nur zur Hälfte fertig.
 379a92ba99	Was du heute geschluckt hast
 1ab2916eaf	Heute gibt es ein Gericht, das du sonst nicht essen kannst, und die Aufsichtslehrkraft hält dich für wählerisch. Du zeigst aufs Tablett, um es zu erklären, während hinter dir die Schlange wartet.
 c4be2b5ad7	Wer holt mich heute ab?
+e59f178cbb	Protokoll des Tages ({0})
 1014dc5965	Heute Abend ein Handy leihen und alles abfotografieren, dann eben weniger schlafen
 429a6653e6	Heute Abend eine Stunde länger lernen, Schlaf hole ich später nach
 20b8a50cef	Heute Abend noch ein Testblatt
@@ -89,7 +100,10 @@ f5bb97e93b	Zurückschnappen und sagen, dass es meins ist
 5526983e64	Du willst gerade nicht reden; die Kränkung sitzt noch tief.
 f47d7a2230	Du willst gerade nur weniger Streit, bist innerlich aber noch angespannt.
 685a274945	Du hast nicht schnell genug reagiert. Das heißt nicht, dass du die Verletzung hinnimmst.
+b61c48ea65	Du sagst nichts, und eine böse Bemerkung folgt auf die andere.
+b775de083a	Du stehst bis zum Ende der Stunde. Niemand fragt, ob du überhaupt geredet hast.
 0b237fefe9	Du scrollst ständig durch den Chat und wirst immer angespannter.
+61d24c621f	Du entschuldigst dich immer wieder, doch das Gespräch wird immer schärfer und endet in körperlicher Bestrafung.
 5271500a77	Beim Schreiben reißt dich der Lärm immer wieder raus, und du wirst immer hektischer.
 7646d9c918	Du machst nicht mehr alles allein, und die Reihenfolge lässt sich leichter erklären.
 4acda85013	Du frisst es nicht mehr allein in dich hinein und hast dir Unterstützung gesucht.
@@ -125,6 +139,7 @@ b5b099b9ef	Du rettest deinen Schlaf, aber wenn eine unfertige Seite kontrolliert
 f46d685914	Du hast deine Privatsphäre geschützt, fürchtest aber noch, nach Details gefragt zu werden.
 695121809c	Du hast dir Zeit für die Entscheidung genommen und willst es zu Hause besprechen.
 1096fe3833	Du bleibst stehen und erklärst, was passiert ist; die Lehrkraft schickt dich erst mal in den Unterricht.
+21aae4acd6	Du stehst wie erstarrt da, und die Lehrkraft hört nicht auf.
 c7c5bcf88d	Erst stoppst du die gefährliche Bewegung, dann erklärst du genau warum.
 e98d10c934	Erst überstehst du die Situation, dann willst du die Fakten klarstellen.
 a31006108e	Erst klärst du die Menge, dann willst du über die Umsetzung reden.
@@ -151,6 +166,7 @@ a59aae5688	Du schreibst genau auf, wo du Punkte verloren hast; die Jahrgangsleit
 797e86cd57	Du willst den Abend anders planen; heute ist trotzdem anstrengend.
 0a91a3238a	Du hast gerade den Abend durchgeplant, da teilt die Lehrkraft noch ein Blatt aus: alles machen, morgen abgeben. Deine Tasche ist schon voll, und je länger du hinsiehst, desto weniger Zeit zum Schlafen siehst du.
 820fe85869	Du holst gerade ein Dampfbrötchen heraus, da sagt die Lehrkraft, beim Morgenlesen wird nicht gegessen. Dein Magen ist leer, und als Nächstes kommt eine Doppelstunde von zwei Stunden.
+256665b5a5	Kaum hast du genickt, setzt die Schere an.
 ff373051f8	Du hast gerade den Kopf hingelegt, da ruft dich die Lehrkraft ins Büro, um Prüfungsbögen zu heften – nur gut zehn Minuten, sagt sie. Die erste Stunde am Nachmittag ist ein Test, und letzte Nacht hast du auch zu wenig geschlafen.
 12657eee04	Du versuchst, ein Testblatt und dich als Mensch auseinanderzuhalten.
 170d65e2c1	Du schaffst es, es auszusprechen, mit schweißnassen Händen.
@@ -250,6 +266,7 @@ cb411cd7ef	Du hältst die Tränen zurück, aber die Brust ist noch eng.
 6ed66eca5b	Du sagst, was deine Augen brauchen, und wartest auf die Antwort der Lehrkraft.
 dc20918aa1	Du hast deinen Stress an einen Mitschüler weitergegeben und fühlst dich trotzdem unwohl.
 0e56c934d3	Du hast die Antwort verkehrt herum gesagt, und hinten lacht jemand. Die Lehrkraft setzt eine spitze Bemerkung drauf; du weißt nicht, ob du sitzen oder stehen sollst, und dein Gesicht glüht.
+da27fd8173	Du erzählst, wie es war. Von der Pause bleiben nur ein paar Minuten.
 63a50ba0d0	Du trennst klar, wobei du helfen kannst und was du nicht machen willst.
 6718bad2e4	Du erklärst deine Lage, und die Lehrkraft sucht sich jemand anderen.
 41f205d8f3	Du sagst klar, was du willst, bist aber noch etwas nervös.
@@ -288,10 +305,13 @@ d3a803ee85	Du bittest darum, deinen Zustand prüfen zu lassen, und wartest auf d
 cf580579d2	Gerade fragt niemand nach, aber die nasse Kleidung klebt furchtbar.
 fda4e9e1a0	Du bekommst eine kleine Atempause und merkst dir, in der Pause etwas zu essen.
 85a6bdba8f	Du trittst erst mal einen Schritt zurück und lässt Raum für ein späteres Gespräch.
+aea681cb42	Du hast nicht bezahlt. Die Klassenlehrkraft holt dich raus und hält dir eine lange Standpauke.
 9a7f9cc444	Du streitest nicht mehr, aber diese Mahlzeit reicht nicht wirklich.
 74e679e9f9	Du erklärst nichts mehr, aber dein Körper fühlt sich immer wieder schwer an.
 6a6bd155c2	Du sagst nichts mehr und hoffst nur, dass das bald vorbei ist.
 50db436597	Du hast keinen Ton gesagt und trotzdem einen Löffel bekommen.
+c4f75a772f	Du sagst nichts, und die Lehrkraft redet weiter über deine Familie.
+522c621930	Du holst niemanden, und die Lehrkraft wird wieder handgreiflich.
 bd057710d8	Du hast die Frage nicht fallen lassen, aber die nächsten Schritte werden auch unklar.
 7964ff518c	Du sagst nichts mehr, aber das Unwohlsein geht nicht weg.
 863426e265	Du bist kein Risiko eingegangen, und der Schritt hat dich nicht lange aufgehalten.
@@ -335,7 +355,6 @@ bcd3bac843	Du hast dir Zeit gelassen und willst die Sache zu Hause besprechen.
 31f416ae77	Du hältst weiter den Kopf unten; dein Nacken ist steifer als vorher.
 3d226faf03	Du sagst das meiste auf, und für die hängende Zeile hast du jetzt einen Anhaltspunkt.
 ba6aecaff3	Du hast gesagt, was du dir wünschst, und versuchst, die Sportzeit zu retten.
-9347b61cff	Die Aufsichtslehrkraft hält dich an und verlangt, dass du im Büro erklärst, was los ist.
 a8a6e55719	Du wirst auf den Flur gerufen, und die Lehrkraft wird immer gemeiner; vorbeigehende Schüler schauen herüber. Die Kleinigkeit, die du erklären wolltest, hört niemand an.
 240dd0319f	Du beschreibst, wie sich dein Körper anfühlt, statt nur eine Zahl zu nennen.
 eddb2b4a10	Du hältst andere davon fern und überlässt es denen, die sich darum kümmern können.
@@ -369,6 +388,7 @@ bcc90cb203	Du erklärst, wie du es geordnet hast, und willst über den Inhalt se
 d6bf07d5d0	Du hast ein Geräteproblem gemeldet und wartest auf die Prüfung.
 2659df4610	Du sagst klar, was du willst: nicht gegen deinen Willen aufs Bild.
 3e3ebb85e0	Du erklärst deine Bedenken und willst weiterschreiben.
+e8ef5441d9	Du gehst nach vorn, und die Lehrkraft greift zum Besen.
 5cfa53ef9c	Du gehst sehr angespannt, und deine Arme werden immer schwerer.
 4792173795	Je hektischer du wirst, desto unklarer sprichst du, und der Streit wird größer.
 07d473c038	Je mehr du erklärst, desto hektischer wirst du; selbst die heutigen Aufgaben siehst du nicht mehr klar.
@@ -387,16 +407,19 @@ be86abe49a	Du hast die Tür gemieden, aber das Problem verfolgt dich weiter.
 6e24083e7b	Du weißt jetzt den genauen Fehler; das ist besser, als auf die rote Zeile zu starren.
 a54860ec55	Erst musst du diese Peinlichkeit verdauen, dann entscheiden, wie du redest.
 ba43f5986d	Nochmal kräftig wischen, Hauptsache, sie hört auf zu schimpfen
+dd447ed208	damit Grundschüler ihre schriftlichen Aufgaben im Wesentlichen und Mittelschüler sie größtenteils in der Schule erledigen und nicht zu lange Hausaufgaben zu Hause die normale Schlafzeit verdrängen.
 61426ebced	Eine Klassenlehrkraft der 11. Klasse an der Oberschule des Kreises Yilan beschimpfte und beleidigte Schüler lange, weil sie zum Lehrertag kein Geschenk mitgebracht hatten; danach sammelten die Schüler Geld für ein Geschenk.
+d984d98f05	Grundlage
 55ac7b2231	Zum Thema sicheres Essen und gesunde Ernährung geschrieben; die konkrete Ernährungseinschränkung ist erfunden.
 4187b7be0b	Zum Thema Schulessen und gesunde Ernährung geschrieben; die Geschichte mit dem Dampfbrötchen ist erfunden.
-cd4985faf2	Zum Thema Schuldisziplin geschrieben. Anfliegende Mitteilungen und Ausscheiden bei Berührung sind Spielmechaniken aus dem Original.
 3a089e989e	Die Verpflichtung ist abgegeben, und diese Zahl lastet auf dir.
 b75f84e9f4	Das Versprechen ist raus, und jetzt lastet noch etwas mehr auf dir.
+149f6cf669	Du hast es versprochen, und trotzdem musst du dableiben, damit du es dir „hinter die Ohren schreibst“.
 e57cced4ed	Die Countdown-Tafel zählt wieder einen Tag weniger
 d20412b30b	Das Heft vom Banknachbarn leihen und schnell die Lücken füllen
 50001fd51b	Putzdienst
 5f140890b6	Beim Putzdienst sollt ihr ein Banner im Flur aufhängen: „Ein Punkt mehr, tausend Konkurrenten weniger.“ Die Leiter wackelt, und nur ein Mitschüler hält sie fest.
+e3e6abbdf8	Die Aufsichtslehrkraft rügt dich vor allen und bestellt dich in der Pause ins Büro, um die Sache zu erklären.
 962fedfd94	Die Aufsichtslehrkraft wird bei der Disziplinkontrolle handgreiflich und sagt, sonst merkst du es dir nicht. Du schaust zur Bürotür und willst Hilfe holen, hast aber Angst, als Petze zu gelten.
 9ae90958d1	Die Aufsicht sagt, die Essenszeit der 9. Klasse sei kostbar: Wer redet, isst mit der Schüssel an der Wand stehend. Du willst deinen Banknachbarn um einen Löffel bitten, aber die Worte bleiben dir im Hals stecken.
 042fd6cb2d	Anhalten und die Lehrkraft wegen der Steckdosenleiste rufen
@@ -483,6 +506,8 @@ e4f771d190	Erst fragen, um welche Sache es geht, dann zu Hause ehrlich erzählen
 52ef8f8099	Erst die beiden Diktate, und der Klassenlehrkraft sagen, dass ich die Berichtigung in der Pause abgebe
 7fdee16916	Alles unter die Füße stopfen und irgendwie sitzen
 20fd84c9db	Erst schlafen, wenn alles fertig ist, egal wie spät
+464eb502e1	8. Fair und ehrlich sein. An Grundsätzen festhalten, gerecht handeln, aufrichtig und geradlinig sein
+29190ae3b7	Konkrete Ziele
 2866a7fe1f	Noch ein paar Seiten abschreiben, damit das Heft dicker wirkt
 3f4b44ddbc	Noch zehn Minuten, dann fährt kein Bus mehr
 93c38ed2cb	Nochmal
@@ -492,12 +517,14 @@ e4f771d190	Erst fragen, um welche Sache es geht, dann zu Hause ehrlich erzählen
 e91beee839	600 hinschreiben, damit ich nicht allein dableiben muss
 52fdcf8414	Farmers’ Daily · verbreitet die Mitteilung über erzwungene Haarschnitte an der Mittelschule Nr. 1 in Dianjiang
 3aea43a198	Du sitzt die Zusatzstunde ab, und dein Zahn tut die ganze Zeit weh.
+8c21f1795d	die Diagnose- und Verbesserungsfunktion von Prüfungen richtig nutzen und Lernzuwachs, Potenzial und Schwächen der Schüler genauer analysieren
 47390d0c18	Einfach essen; wer viel sagt, bekommt Ärger
 a17a68b264	Ein paar Leute haben deinen Freund in eine Ecke gedrängt und reißen ihm immer wieder Sachen weg. Du sagst es einer Lehrkraft, die meint, dass Jungs herumalbern, sei normal, und du sollst dich nicht einmischen.
 2a76057d51	Quelle: {4}
 8d37937711	Aus dem Schultor
 ff3588aa49	In zwei Gängen tragen; langsamer, aber ich muss den Weg sehen
 5a4ecd33b4	Ein Screenshot der Noten landet in der Elterngruppe
+36a7ec1d29	Mechanisches, wirkungsloses Üben ist zu vermeiden; sich wiederholende und strafende Hausaufgaben sind streng verboten.
 ba06325385	Durchstreichen, damit es nicht jedes Mal wieder angesprochen wird
 7c3c18b110	Du hast dich gerade zum Essen gesetzt, da stellt die Lehrkraft eine Aufgabe in den Gruppenchat der 12. Klasse und verlangt namentlich deine Antwort in zehn Minuten. Dein Freund fragt, ob ihr zusammen Suppe holen geht.
 ffb5ded096	Der Test von letzter Woche ist kaum besprochen, da teilt die Lehrkraft den „Wochenranglisten-Test“ aus. Es kommt dir vor, als gäbe es jeden Tag einen Test, und kaum Zeit, die Fehler zu verstehen.
@@ -514,14 +541,20 @@ f07c713ee6	Die Lehrkraft der 9. Klasse kontrolliert die Fehlerhefte und sagt, de
 5fb47f4c04	Die Lehrkraft der 9. Klasse will, dass die Eltern heute Abend einen ganzen Test korrigieren und unterschreiben. Deine Eltern haben Spätschicht und verstehen die Geometrie ohnehin nicht; du überlegst schon, wie du es ansprichst.
 15b8729330	Beim Englisch-Hörtraining der 9. Klasse hört man hinten nur ein Brummen. Die Lehrkraft sagt, in der Prüfung wartet auch niemand, und will nichts mehr von der Lautstärke hören.
 1ff8578545	Die 9. Klasse hat spät Schluss, und in der Kantine ist die Schlange schon lang. Als du endlich dein Essen hast, bleiben nur ein paar Minuten bis zur Rückkehr, und die Lehrkraft drängelt schon wieder an der Tür.
+5e33832574	Untere Mittelstufe
+75dec43c30	In der unteren Mittelstufe dauern schriftliche Hausaufgaben im Schnitt höchstens 90 Minuten am Tag.
+6cebb8d204	Schüler der unteren Mittelstufe in der Regel spätestens um 22:00 Uhr, der oberen spätestens um 23:00 Uhr.
 cdd3c446e7	Von außen sieht es keiner, aber dir geht es noch nicht gut.
 2b2cd13874	Vor ein paar Tagen hast du dir den Fuß verstaucht, aber die Aufsichtslehrkraft lässt dich mit allen Tische tragen, weil die anderen nicht alles allein machen können. Jeder Schritt tut weh.
 25d3fb9e59	Restenergie
 6719a61b33	Warum muss der Haarschnitt gleich vor Ort sein?
+33e957a004	Hausaufgaben zwischen Jahrgangs- und Fachgruppen besser abstimmen und die Anteile der Fächer vernünftig festlegen
+9973a2ef38	Unterricht und Hausaufgaben besser steuern; Hausaufgaben dürfen nicht per Handy aufgegeben und Schüler nicht dazu verpflichtet werden, sie am Handy zu erledigen.
 3bf94faf5e	Du bekommst den Löffel, und die Aufsicht schaut kurz herüber.
 f10556f313	Das Brötchen ist kalt geworden, und du denkst schon ans Mittagessen.
 a8464c2b60	Mehr Aufgaben in der Tasche, mehr Sorge, nicht mitzukommen.
 415332f647	Krankenstation
+592701a538	10. Regelgerecht unterrichten. Fleißig und engagiert arbeiten und schlechten Moden widerstehen; keine bezahlte Nachhilfe organisieren oder geben und Nachhilfeanbietern oder anderen keine Schüler vermitteln oder Informationen liefern.
 68b35164c4	Alle elf im vollen Format schreiben
 8ca0cbca72	Mittagsruhe
 91e5ad671b	Du kannst in der Mittagsruhe einfach nicht schlafen, und vom Liegen auf dem Tisch tut dir der Nacken weh. Kaum hebst du den Kopf, um dich anders hinzulegen, schreibt die Aufsicht an der Tür deinen Namen auf.
@@ -561,6 +594,7 @@ f045ac3b2f	Die Lehrkraft fragen, in welchen Fächern es fehlte und wie es nächs
 515d6d4768	Eltern sollen wieder korrigieren und unterschreiben
 3328521414	Schon wieder ein einheitliches Set kaufen?
 04051fa72a	Bei der Frisurenkontrolle sagt die Lehrkraft, dein Haar verstößt gegen die Regeln, und holt eine Schere, um es gleich zu erledigen. Leute sammeln sich; du willst nur nicht, dass sie schneidet.
+1f194e1b69	Zeigen Schüler Anzeichen von Mangelernährung, Kurzsichtigkeit, Übergewicht oder Karies oder schädliche Gewohnheiten, die die Fitness mindern, soll die Schule nötige Maßnahmen ergreifen und die Eltern informieren
 b55e50d7ff	Verletzt zu werden ist nicht die Schuld der Schüler.
 2062d62706	Ein anderes Klassenzimmer
 0064c749ad	Nur die Analyse schreiben, keinen Platz versprechen
@@ -568,6 +602,7 @@ b55e50d7ff	Verletzt zu werden ist nicht die Schuld der Schüler.
 68091bf421	Einen Mitschüler um Hilfe bitten, jeder die Hälfte
 0ff92bf650	Beim Essen kein einziges Wort
 fc640c2d0f	Bauchweh beim Mittagessen
+d61cef6195	Pausen und Beginn des Nachmittagsunterrichts vernünftig planen; wo es möglich ist, sollen Regionen und Schulen den Schülern die nötige Mittagsruhe sichern
 54c984b2a7	Dieselbe Mitteilung nennt weitere Fälle an Mittelschulen: eine Lehrkraft namens Li, die in den Ferien bezahlte Nachhilfe gab, Liu, der ein Nachhilfezentrum betrieb, und Jia, der lange bezahlte Nachhilfe gab.
 a37db0ff12	Ein Mitschüler sammelt Geld für ein Lehrertagsgeschenk und sagt, die Lehrkraft habe sich beschwert, die Klasse zeige „überhaupt keine Wertschätzung“. Der Sammler kommt zu dir: „Alle anderen haben gezahlt.“
 b85b139e70	Dein Banknachbar zeigt auf ein Zeichen, und endlich siehst du, wo du dich verrechnet hast.
@@ -583,12 +618,16 @@ a7e817c58f	Vom Wochenende bleibt nur ein Vormittag
 d6f4232ac5	Zähne zusammenbeißen und tragen, sonst heißt es Sonderbehandlung
 61b800cb29	Einen Schluck trinken und sich bewegen.
 5d50722a5f	Vorlesen auch mit heiserer Stimme
+cb90dd092f	4. Mit ganzem Herzen lehren. Die Grundaufgabe der Erziehung erfüllen, den Gesetzen der Bildung und des Heranwachsens folgen, jeden nach seinen Anlagen fördern und miteinander lernen
 aee10884bf	Antworten „esse gerade, mache es später im Heft“
 5253d47fb2	Zu Hause erst die Schulregeln nachlesen und der Familie erklären
 be321fcbea	Zu Hause mit meinen Eltern beide Wege nachlesen
 c8e8774537	Zu Hause mit meinen Eltern ehrlich ausfüllen
 875565eee4	Zu Hause nach den Kosten fragen; Essen und Geschenke getrennt rechnen
+f58560b28b	auf der Grundlage eines guten Verständnisses der eigenen Interessen, Fähigkeiten, des Charakters, der Stärken und der gesellschaftlichen Bedürfnisse ein eigenes Berufsziel finden
 aea3677d21	Eine ganze Seite im Büro neu schreiben
+e0a6d38a38	In Erziehung und Verwaltung sind herabsetzende oder beleidigende Worte, Taten und Methoden gegen Schüler, ihre Eltern oder ihre Gruppe verboten.
+0429780d47	Bei der Beratung ist die Vertraulichkeit streng zu wahren und die Privatsphäre der Schüler zu schützen; drohen jedoch extreme Handlungen wie Selbst- oder Fremdverletzung, ist sie zu durchbrechen und Klassenlehrkraft und Erziehungsberechtigte sind sofort zu informieren
 35b2a6c8cc	Der Boden ist sauber, aber du kommst wieder etwas später nach Hause.
 20cfce78ae	Die Stimmung wird angespannt, und das Problem mit dem Buch lässt sich noch schwerer erklären.
 ef2c555797	Nach einer Stunde immer noch dieselbe Aufgabe
@@ -601,6 +640,7 @@ c6e95bcf22	Zurücksetzen und so tun, als wäre nichts, sonst gibt’s wieder Är
 d33375c152	An der Wand sieht es hübsch aus, aber du bist dir selbst noch unsicherer.
 c222630bd2	Ton aus
 54320afd67	Ton an
+47d92a966c	In Angelegenheiten, die Rechte und Interessen der Schüler berühren, ist ihre Meinung in geeigneter Weise anzuhören.
 949668e84f	In einer Wiederholungsstunde sagt die Lehrkraft, euer Jahrgang werde bei den Wahlfächern „garantiert benachteiligt“, und rät einigen, die ganze Zeit in Chinesisch, Mathe und Englisch zu stecken. Dabei ist dein Wahlfach ausgerechnet dein stabilstes.
 490a9dcdaf	CCTV.com · Mitteilung des Bildungsamts Sanming über unangemessene Äußerungen einer Lehrkraft gegenüber Schülern
 751653e668	CCTV.com · Mitteilung des Bezirks Shizhong in Jinan zu Körperstrafen durch eine Lehrkraft der Yuying-Mittelschule
@@ -615,16 +655,39 @@ ddf00980d9	Ehrlich sagen, dass zu Hause keiner Zeit hat, und andere Wege der Rü
 4b80a383eb	Die Schrift ist jetzt sauber, und du kommst eine halbe Sportstunde zu spät.
 353551a091	Abgeschrieben ist es, aber bei welchem Schritt sie sind, hast du immer noch nicht mitbekommen.
 99f3028f45	Übers Lernen rede ich; anderes nächstes Mal mit der Familie
+caf2f177a5	Schulen dürfen Schüler nicht zu Rettungseinsätzen oder anderen Tätigkeiten heranziehen, die Fachleuten oder Erwachsenen vorbehalten sind
+53e312987f	Schulen dürfen keine Maßnahmen einführen, die die persönliche Freiheit der Schüler verletzen, und berechtigte Gespräche, Spiele und das Verlassen des Klassenzimmers in Pausen und anderer unterrichtsfreier Zeit nicht unnötig einschränken.
+d50afdc30e	Wenn Schulen Schülerarbeiten veröffentlichen, sammeln oder herausgeben oder Bilder einzelner Schüler zur Werbung oder öffentlich nutzen, brauchen sie die Erlaubnis der Schüler und Eltern und müssen die Rechte der Schüler schützen.
+d4f68a4463	Schulen und ihr Personal dürfen Folgendes nicht tun:
+fff45806b0	Im täglichen Unterricht sollen Schulen die Unterrichtsregeln befolgen, Sicherheitsvorgaben umsetzen und mögliche Risiken vernünftig vorhersehen und aktiv verhüten.
+06eb4669a1	Bei Erziehungsmaßnahmen oder Ordnungsstrafen soll die Schule nach den Vorschriften die Darstellung und Verteidigung des Schülers anhören und umsichtig, fair und gerecht entscheiden.
 4a3460f715	Die Schule rügte die Lehrkraft scharf und ordnete eine persönliche Entschuldigung an. Eine Entlassung wurde in der Mitteilung nicht verkündet.
+3b0bf20728	Schulen sollen durch gute Regelungen sichern, dass Schüler in den Pausen und nach dem Unterricht die Sportplätze und -anlagen der Schule nutzen können
+c0e28c2409	Schulen sollen ihre Schüler im sicheren Umgang mit Wasser und Strom unterweisen
+4320211dfa	Schulen sollen die Würde der Schüler achten und schützen und ihren Ruf respektieren
+13db3df8a2	Schulen sollen das Recht der Schüler auf Bildung achten und schützen, gleichen Zugang zu Einrichtungen, Geräten und allen planmäßigen Aktivitäten sichern und Leistungen und Verhalten gerecht beurteilen.
+c1358e8124	Schulen sollen das Recht der Schüler auf Beteiligung und Meinungsäußerung achten
+e133d627a5	Schulen sollen eine Sicherheitsordnung für Labore einführen und sie samt Bedienungsregeln gut sichtbar im Labor aushängen.
+310c743e8c	Schulen sollen Sportunterricht und Sportaktivitäten nach der Schulsportordnung und dem Lehrplan gestalten und dabei die nötigen Schutz- und Hilfsmaßnahmen treffen.
+86b02eaf89	Schulen sollen den Tagesablauf vorschriftsgemäß und vernünftig planen und den Schülern Gelegenheit und Zeit für Erholung, Kultur und Sport sichern
+b9fdbee431	Schulen sollen Beschwerdewege zur Lebensmittelsicherheit offenhalten und Meinungen und Vorschläge von Lehrkräften, Schülern und Eltern zu Mensa, zugekauftem Essen und Lebensmittelsicherheit anhören.
+ff54a22c3a	Schulen sollen ihre Sicherheitspflichten erfüllen und die Schüler während der Schulzeit schützen. Sie dürfen Schüler nicht zu Katastropheneinsätzen oder gefährlichen Arbeiten heranziehen und nicht an kommerziellen oder anderen ungeeigneten Aktivitäten teilnehmen lassen.
+d5223c5be2	Gemeinschaftsarbeit, Praktika und soziale Praxis, die Schulen für Schüler organisieren, müssen deren seelischer und körperlicher Entwicklung und Gesundheitszustand entsprechen.
 9faa44a71d	Der Schulvorstand wurde verwarnt und zur Nachbesserung verpflichtet; die Schule durfte 2022 keine Unterstufenschüler aufnehmen und musste Wochen- und Monatstests sowie Ranglisten abschaffen. Probleme mit der Lebensmittelqualität oder -sicherheit wurden laut Mitteilung nicht festgestellt.
 38965296cf	Die Schule teilte mit, dass eine Lehrkraft bei gewellten und gefärbten Haaren von Schülern zu erzwungenen Haarschnitten gegriffen hatte und dass diese Methode unangemessen war.
+0acee1c7ca	Während der Schulzeit soll das Schulgelände geschlossen gehalten werden; Unbefugte dürfen es nicht betreten.
+1da06864f6	Prüfungsergebnisse, Rangplätze und andere Leistungsdaten soll die Schule den Schülern selbst und ihren Eltern zugänglich machen, aber nicht veröffentlichen; auch mit Übertrittsquoten darf nicht geworben werden
+53d7fde078	Wer sein Handy wirklich mit in die Schule bringen muss, braucht die Zustimmung der Eltern und einen schriftlichen Antrag; in der Schule wird es zentral verwahrt und darf nicht in den Unterricht.
 45a9b48f44	Ein paar ruhige Minuten lassen dich langsam entspannen.
+57eac4177d	Erziehungsmaßnahmen sollen den Gesetzen der Bildung entsprechen und erzieherisch wirken, rechtsstaatlich, objektiv und gerecht sein und in angemessenem Verhältnis zum Fehlverhalten des Schülers stehen.
 a324975712	Die Laborgeräte scheinen kaputt zu sein
 4ae2c4c7e7	Labor
 7e0164b39d	Wie viel meine Familie verdient, geht sie auch etwas an?
 46e4fc75b6	Zu Hause hieß es, das Abholen heute könnte sich ändern, und du willst anrufen, um sicherzugehen. Die Handys werden gesammelt aufbewahrt; die Lehrkraft sagt, nach der Schule bekommst du es zurück, aber du hast Angst, dann niemanden mehr zu erreichen.
 12c89f2b99	Eine Zielverpflichtung zum Elternabend
 e62de650b8	Eine Lehrkraft namens Xu an der Boya-Versuchsschule in Suzhou (Anhui) schlug 25 Schüler, die im monatlichen Englischtest ihr Ziel verfehlt hatten, mit dem Holzstiel eines Besens.
+ae9155ab96	Bei Schülern mit besonderer Konstitution, bestimmten Krankheiten oder anderen körperlichen oder seelischen Auffälligkeiten
+511a88c5c4	die von der Schule festgelegten Ankunfts- und Schlusszeiten
 b621a280a2	Die Lehrkraft leise daran erinnern, dass schon Pause ist
 3302d770c9	Leise sagen, dass ich die Fehler verbessere – bitte nicht schlagen
 5e5d0050c9	Leise sagen, dass ich nicht schlafen kann, aber still bleibe
@@ -632,14 +695,18 @@ ce49e5a4eb	Leise beim Banknachbarn leihen und dann nichts mehr sagen
 8164ac400f	In der Gruppenarbeit willst du erst nachdenken, bevor du sprichst. Die Lehrkraft sagt namentlich, du bist nie engagiert, und deine Gruppe schiebt dir sofort einen großen Teil des Vortrags zu.
 2e16e9ea88	Einfach ausfüllen, damit ich nicht schwierig wirke
 75ae3db3c6	Zwei Plätze an der Sprintklasse vorbei
+8f10bbead7	den Schülern helfen, Misserfolge besser auszuhalten und mit Rückschlägen umzugehen
 b4ebb992e9	Sicher
 f8045afa7e	Sicher nach Hause
 93f896947c	Jahrgangsbüro
 09d6e52d86	Als die Durchsage endet, bleiben nur gut zehn Minuten Mittagsruhe.
+23556442cc	Mit Schultelefonen, einer Hotline zur Klassenlehrkraft, elektronischen Schülerausweisen mit Telefonfunktion oder anderen einfachen Wegen soll dafür gesorgt werden, dass Schüler und Eltern miteinander telefonieren können.
 cdd4f3a611	Eure Plätze haben sich geändert, aber ihr habt einen Weg behalten, euch zu helfen.
+5efbadb50e	die schulinterne Verwaltung der laufenden Prüfungen ausbauen, Verantwortung klar zuweisen und für sichere, geregelte und geordnete Prüfungen sorgen.
 cf0ed3dfd2	Vor dem Test sagen, dass es etwas laut ist, und fragen, ob man das ändern kann
 1ea8b4d746	Die Person wurde für eine Untersuchung suspendiert und verpflichtet, sich bei Schülern und Eltern zu entschuldigen.
 c465757116	Aktueller Stress
+dc2698c59d	Die konkreten Ziele der Erziehung zu seelischer Gesundheit: Die Schüler sollen lernen, zu lernen und zu leben, sich selbst richtig einzuschätzen, sich selbst zu helfen und zu erziehen, ihre Gefühle zu steuern, Rückschläge auszuhalten und sich anzupassen
 24d9c37443	Beratungsraum
 b22990fbf9	Nichts sagen; ich habe Angst, noch mehr beobachtet zu werden
 20e0df7dc3	Durchbeißen und schreiben; wenn es schlecht läuft, später erklären
@@ -692,6 +759,7 @@ d8056b647e	Die fünf typischsten vollständig, beim Rest nur den Fehlergrund
 0247f47d3a	Jeden einzeln fragen, wer es weitergeschickt hat, immer hektischer
 19c417c906	Den Kopf schützen, hinrennen, ausleeren und weglaufen
 5141457d42	Ein anderer Banknachbar verbessert meine Noten?
+154b11375b	Lernstrategien beherrschen, Lernpotenzial entfalten, effizienter lernen, Prüfungsdruck aktiv begegnen und Prüfungsangst überwinden
 6166817111	Das Anstehen frisst den Großteil des Essens
 c1bd2a5bff	Gerade als du am Wasserspender dran bist, klingelt die Vorwarnung. Die Aufsichtslehrkraft schickt alle sofort in die Klasse, und dein Becher ist noch leer.
 e8b67cb330	Das Taschentuch nehmen und sagen, dass ich kurz rausmöchte
@@ -709,12 +777,18 @@ b4f1169110	Vor Schulschluss
 b576cf3446	Heimweg
 46a3c81137	Nach der Schule dem Freund erzählen: Heute gab es auch was Gutes
 8599d636e3	Die Schulglocke hat geläutet, und die Lehrkraft sagt, die 9. Klasse könne freiwillig zu einer Zusatzstunde bleiben; wer geht, braucht eine Erklärung der Eltern. Du hast heute einen Kontrolltermin beim Zahnarzt im Krankenhaus.
+fd413d9b6c	Lehrkräfte und Schulen können unzulässige Gegenstände vorübergehend einziehen, müssen sie sorgfältig aufbewahren und zu gegebener Zeit den Eltern zurückgeben
 98cc589afa	Lehrerzimmer
+053121652e	Bei Unterricht, Verwaltung und Erziehungsmaßnahmen dürfen Lehrkräfte Folgendes nicht tun:
+347e1c076c	Bei leichteren Regelverstößen können Lehrkräfte im Unterricht und Schulalltag sofort folgende Erziehungsmaßnahmen ergreifen: (1) namentliche Rüge; (2) Entschuldigung, mündliche oder schriftliche Selbstkritik; (3) angemessene zusätzliche Lern- oder Gemeinschaftsaufgaben; (4) Stehen im Klassenzimmer für höchstens eine Unterrichtsstunde; (5) erzieherisches Gespräch nach dem Unterricht;
 7b1138a79f	Zum Lehrertag auch noch Geld sammeln?
 e427c1af35	Der Lehrkraft wurde Leistungsgeld gestrichen, sie darf drei Jahre lang nicht ausgezeichnet werden und musste sich öffentlich selbst kritisieren und entschuldigen.
 66ddb02c66	Der Lehrkraft wurde die Lehrbefähigung entzogen, sie wurde aus dem Schuldienst entfernt; die unzulässigen Geschenke wurden zurückgegeben oder in Geld erstattet.
 5b095537f1	Die Lehrkraft wurde herabgestuft und aus dem Lehramt versetzt; auch Schule und örtliche Bildungsbehörde wurden zur Verantwortung gezogen.
 053b75a539	Die Lehrkraft wurde herabgestuft, versetzt und verlor die Lehrbefähigung; die Schulleitung wurde zur Verantwortung gezogen.
+4831e50b60	Lehrkräfte sollen auf die geistige Verfassung der Schüler im Unterricht achten, bei Schlafmangel rechtzeitig darauf hinweisen und mit den Eltern sprechen.
+de3e539dd8	Bemerkt das Personal folgendes Verhalten von Schülern, soll es sofort einschreiten:
+464a5d0a81	Bemerkt das Personal bei Schülern deutliche seelische Auffälligkeiten oder Verletzungen, soll es rechtzeitig nachfragen, was los ist
 dcc3b218cd	Bildungsministerium · Vorschriften zum strikten Verbot, dass Lehrkräfte unzulässig Geschenke und Geld von Schülern und Eltern annehmen
 9c6c533bb2	Bildungsministerium · Leitlinien zur psychischen Gesundheitserziehung an Grund- und Mittelschulen (Fassung 2012)
 424d6987c7	Bildungsministerium · Regeln zu Erziehungsmaßnahmen an Grund- und Mittelschulen (Probefassung)
@@ -741,14 +815,14 @@ c559484a30	Den ganzen Abschnitt auswendig lernen, damit ich nicht wieder aufgeru
 00e4465953	Das Dokument behandelt psychische Entwicklungsaufgaben verschiedener Altersstufen, etwa Lerndruck, Beziehungen, Gefühlsregulation sowie Schul- und Berufswahl.
 ee07b0dbaa	Das Dokument unterscheidet Erziehungsmaßnahmen von Körperstrafen und verdeckten Körperstrafen und verbietet Beleidigungen, Strafen wegen Noten, Kollektivstrafen für die ganze Klasse und Strafen durch Mitschüler.
 e67405cb47	Das Dokument fordert weniger Alltagsprüfungen, bessere Prüfung der Aufgaben und Auswertung der Ergebnisse sowie weniger übermäßige Lernbelastung; Aufnahmeprüfungen wie das Gaokao sind nicht betroffen.
-1f92e955f0	Das Dokument betont Freiwilligkeit, Information und Vertraulichkeit sowie die Ausnahmen von der Vertraulichkeit und das Vorgehen bei Sicherheitsrisiken.
 48fbb468c3	Das Dokument sieht täglich 9 Stunden Schlaf für Unterstufen- und 8 für Oberstufenschüler vor, betont einen vernünftigen Tagesablauf und verlangt, dass Hausaufgaben und Nachhilfe den Schlaf nicht verdrängen.
-5d97dcd872	Das Dokument behandelt Sportunterricht, Bewegung, Fitnesskontrollen und Augengesundheit.
 0a9a18d501	Das Dokument behandelt die Rechte von Schülern auf Würde, Privatsphäre, Gleichheit, körperliche und seelische Gesundheit, Erholung und Beschwerde sowie die Schutzpflicht der Schule.
 ca74161ad2	Das Dokument regelt gemeinsame Mahlzeiten: Lebensmittelsicherheit, Ernährung, Mitessen von Lehrkräften und Rückmeldungen.
 fba90e6c8f	Das Dokument verbietet, Geschenke oder Geld anzunehmen, Einladungen anzunehmen, die die Fairness beeinträchtigen könnten, und Eltern Ausgaben von Lehrkräften bezahlen oder erstatten zu lassen.
 cfb3ba8721	Das Dokument verlangt, Schüler fürsorglich und fair zu behandeln, und verbietet Beleidigung, Diskriminierung, Körperstrafen, bezahlte Nachhilfe sowie das Fordern oder Annehmen von Geld und Sachen.
 5672da44b0	Das Dokument verpflichtet Schulen zu Sicherheit im Unterricht und verlangt, dass gemeinsame Arbeits- und Praxiseinsätze zur körperlichen und seelischen Entwicklung der Schüler passen.
+7fee33b801	Das Dokument verlangt vollständigen Sport- und Gesundheitsunterricht, tägliche Bewegungszeit und eine gute Beobachtung der körperlichen Fitness.
+07e685f16f	Laut Dokument sind Beratungsräume regelmäßig für Schüler geöffnet; die Beratung ist vertraulich, außer bei drohender Selbst- oder Fremdverletzung; psychologische Tests sind nur informiert und freiwillig zulässig.
 c6ee61e2f2	Das Dokument regelt, wie Handys in die Schule mitgebracht und aufbewahrt werden, sichert Schülern die Möglichkeit, ihre Eltern zu erreichen, und verbietet, Hausaufgaben per Handy zu stellen oder zu verlangen.
 63d0d2eda5	Für die Schulpflicht verlangt das Dokument, die Menge schriftlicher Hausaufgaben in der Unterstufe zu begrenzen, mechanische Wiederholung und Strafaufgaben zu vermeiden und Eltern keine Hausaufgaben zu geben oder korrigieren zu lassen.
 cc52af0a07	Xinhua · Achtung: Die „10-Minuten-Pause“ hat sich geändert!
@@ -805,6 +879,7 @@ d36de92b3d	Erst die Selbstkritik auf Länge bringen, Hausaufgaben heute Abend na
 3c801f7373	Das Banner hängt, und beim Runtersteigen sind deine Beine etwas weich.
 042a890cb6	Bis zum Ende durchbeißen; wenn ich es nicht kann, strenge ich mich nicht genug an
 d9001d8a11	Jede Option ändert Energie und Stress; die Änderung siehst du nach der Wahl.
+3afb8c0fc0	Bei jeder Mahlzeit soll eine verantwortliche Person der Schule mit den Schülern essen, dies protokollieren und Probleme bei der Verpflegung rechtzeitig erkennen und lösen.
 1a5456b67d	Für das Abschlussessen auch noch zahlen
 caee2cfe7b	Die Stimmung hat sich beruhigt, aber du hast die Probleme anderer mitgetragen.
 d20a956f4a	Du hast die Suppe, aber dein Mitschüler wird vom Pförtner ausgefragt.
@@ -814,7 +889,6 @@ d20a956f4a	Du hast die Suppe, aber dein Mitschüler wird vom Pförtner ausgefrag
 c88ef5d01a	Der Test ist fertig, aber die schwere Aufgabe hängt immer noch.
 f87df14ee6	Das Bildungs- und Sportamt des Bezirks Shizhong in Jinan teilte mit, dass Tian, Klassenlehrkraft einer 7. Klasse an der Yuying-Mittelschule, einen Schüler namens Lin körperlich bestraft und sich bei der Klassenführung unangemessen verhalten hatte.
 eb3458cc8e	Die Lehrkraft erhielt einen Verweis und wurde versetzt; der Parteisekretär der Schule wurde förmlich ermahnt und verpflichtet, sich bei Schüler und Eltern zu entschuldigen.
-332beb1de2	Nach dem Ausscheiden
 7ea7494f7d	Im Spiel auszuscheiden heißt nicht, dass deine Entscheidung im echten Leben falsch wäre.
 2e199a62fc	Die Flamme flackert, bevor sie ausgeht, und dein Herz rast noch lange.
 fb38cd19de	Die Kappe ist weg
@@ -863,6 +937,7 @@ db059c2f1c	Nach einer Mitteilung über eine Lehrkraft der 7. Klasse, die einen S
 65f3624046	Zum Thema Übertrittsdruck und Gefühlsregulation in der Unterstufe.
 1d8d29710b	Nach einer Mitteilung über unangemessene Äußerungen des Leiters einer Unterstufe; der Schüler ist in der 9. Klasse.
 5d3499c6b9	Zum Thema frühes Eingreifen bei Mobbing und Schutz der Sicherheit von Schülern.
+8d35746c9c	Nach der Vorgabe, bei Anzeichen von Kurzsichtigkeit einzugreifen; dass die Augenübungen durch einen Test ersetzt werden, ist erfunden.
 e746445a4e	Nach der Vorgabe vernünftiger Ankunftszeiten, damit frühes Kommen nicht den Schlaf verdrängt.
 117871733c	Zum Thema vernünftige Mittagsruhe und Schutz der Erholung.
 7ec2b2f832	Zum Thema Unterstützung durch Gleichaltrige, Beziehungen und Gefühlsregulation.
@@ -893,6 +968,7 @@ d62f6602d7	Zu den Themen Würde der Schüler, Gleichbehandlung und Schullaufbahn
 79f389f1e5	Zum Thema Respekt vor Unterschieden zwischen Schülern und angemessene Kommunikation.
 98ab34d6af	Zum Thema Respekt vor Unterschieden zwischen Schülern und gleichberechtigte Teilhabe.
 ff326d6418	Zu den Themen Respekt vor dem Willen der Schüler, Austausch zwischen Elternhaus und Schule und weniger Prüfungsdruck; die Verpflichtung ist erfunden.
+a92fb02af7	Nach der Vorgabe gleicher Nutzung von Lehrmitteln und gerechter Beurteilung; Sitzordnung nach Noten ist erfunden.
 6afeae1a53	Zu den Themen Gleichbehandlung und Vermeidung von Druck durch öffentliche Ranglisten; die Klasseneinteilung ist erfunden.
 caa69bd2e0	Zum Thema Gleichbehandlung von Schülern; der Putzplan ist erfunden.
 36661a29e8	Nach einem Bericht über längere Pausen zwischen den Stunden; die Schlange am Wasserspender ist erfunden.
@@ -908,6 +984,7 @@ e87b20ed4e	Nach einer Mitteilung über Lehrkräfte, die an verbotener bezahlter 
 ce95f02dda	Nach einer Mitteilung über eine Lehrkraft, die Schüler wegen fehlender Geschenke beschimpfte; der Jahrgang ist auf die 12. Klasse geändert.
 9515142e40	Nach Fällen verbotener bezahlter Nachhilfe durch Lehrkräfte; der QR-Code ist erfunden.
 3348ccaa51	Zum Thema, dass Erziehungsmaßnahmen angemessen sein müssen und keine versteckte Körperstrafe sein dürfen; die Kontrolle durch den Gruppenleiter ist erfunden.
+69357c1c55	Nach den leichten Maßnahmen der Erziehungsregeln wie namentlicher Rüge und Gespräch nach dem Unterricht; das Heranfliegen ist Spielmechanik.
 e011cdb551	Nach den Sicherheitsvorgaben für Unterrichtsaktivitäten.
 13ee38a91d	Nach den Vorgaben zur Sicherheit im Unterricht; das Praktikum ist erfunden.
 be0443f3e8	Zum Thema gut organisierte Alltagsprüfungen und vernünftige Auswertung.
@@ -926,8 +1003,6 @@ db3ff34011	Zum Thema Schuldisziplin und angemessene Erziehungsmaßnahmen.
 bf68eb6cf1	Zum Thema vernünftiges Training und Fitnessmanagement; die Zahl der Läufe ist erfunden.
 c5c72f79d4	Nach der Vorgabe, die Gesamtmenge der Hausaufgaben zu steuern und zwischen den Fächern abzustimmen.
 97ab873186	Zum Thema Ernährung und Rückmeldung zum Essen; die Strafe für Reste ist erfunden.
-5518f8097f	Zum Thema Augengesundheit; Sitzordnung nach Noten ist erfunden.
-1d0bb824b9	Zum Thema Augengesundheit; dass die Augenübungen durch einen Test ersetzt werden, ist erfunden.
 4a2df14d1d	Nach einer Mitteilung über Körperstrafe gegen einen Schüler im Unterricht.
 fc60b98226	Nach einer Untersuchung, die übermäßige Bestellungen von Zusatzmaterial feststellte.
 79f05895b8	Nach einer Untersuchung, die unangemessene Strafen wie Strafstehen durch einige Lehrkräfte feststellte; die Kollektivstrafe für die Klasse ist erfunden.
@@ -955,7 +1030,8 @@ b25cda8745	Zum Thema Studienplanung und Selbsterkenntnis in der Oberstufe; keine
 bfac1000b4	Zum Thema Schlafzeit und vernünftiger Tagesablauf in der Oberstufe; die Durchsage ist erfunden.
 460d336e9f	Zum Test bleiben und die Fragestunde verschieben
 6a3fe9b1e3	Bleiben; der Zahn kann bis nächste Woche warten
-3023d2a8f4	Schüler tragen Weiß, Aufsichtslehrer Lila; weich den roten „Rügen“ aus, die auf dich zufliegen. Wer in der Pause an einer Bürotür vorbeigeht, wird hereingerufen.
+ffcdfeb2c7	Schüler tragen Weiß, Aufsichtslehrer Lila; weich den roten „Rügen“ aus, die auf dich zufliegen: Ein Treffer kostet Energie und macht Stress. Wer in der Pause an einer Bürotür vorbeigeht, wird hereingerufen.
+90c3bc5acf	soll die Schule sicherheitsrelevante Angaben festhalten
 df05dc5fa6	Namen an der Zielwand
 4d5349d037	Ziel: {0}
 c536913077	Den ganzen Tag auf Aufgaben gestarrt und immer noch sitzen
@@ -976,6 +1052,8 @@ bf315afe20	Warum kommen plötzlich die Tränen?
 33b63e8e7f	Die Zähne zusammenbeißen und fragen, damit Mama nicht enttäuscht ist
 b07e09e887	Mich zwingen, laut zu rufen, damit ich nicht auffalle
 21fed58440	Mich überwinden und fragen: Können Sie Schritt zwei nochmal erklären?
+dd217ec16e	Sport- und Gesundheitsunterricht sowie Bewegung in der Schule dürfen aus keinem Grund verdrängt werden.
+9275cbd3d2	Live-Onlinekurse müssen spätestens um 21:00 Uhr enden
 f203d061f7	Neun Lehrkräfte der Hualun-Mittelschule in Fuzhou nahmen an einem von Eltern bezahlten Abschlussessen der 9. Klasse teil und nahmen Geschenke im Wert von über 400 Yuan pro Kopf an.
 4f014fa726	Bewegungsrichtung
 2101757c9f	Die Lücken sind gefüllt, aber nach diesen zwei Aufgaben gefragt, könntest du sie immer noch nicht.
@@ -991,6 +1069,49 @@ d6419b2a13	Lächeln, hinsetzen, so tun, als wäre es egal
 b99ed0dc07	Ein paar Wörter stehen in deiner Mitschrift; den Gedankengang musst du später neu zusammensetzen.
 542c95f816	Mitschreiben klappt nicht mehr
 58be8d8758	Tag 1
+713007013c	Punkt 12
+5eb2b84304	Punkt 15
+57fa236a75	Punkt 4
+a93819f779	Punkt 5
+4438810191	Punkt 1
+550e65df99	§ 7
+0e7e946cb3	Punkt 7
+926704b47f	§ 31
+46d482fa2a	§ 33
+d576581d54	§ 38 (3)
+ef87cf4d5c	§ 38 (2)
+e8f620ad32	§ 30
+282f8e4a88	Punkt 3
+fb5c8ec5df	§ 9
+46c819046a	Punkt 9
+53840fc94f	§ 21
+72f85d7046	§ 23
+1c3c81272e	§ 29
+f065f944e1	§ 22
+1d43680de1	§ 28
+41217c0f59	§ 24
+dbdd5dd0b8	Punkt 2
+835f116136	Punkt 5
+2ace496bda	§ 8
+b8f899cce2	Punkt 8
+0cb9272dc6	Punkt 6
+77b379852b	§ 11
+a42a3e98ea	§ 17
+5286ac51cf	§ 13
+6c200aa4cb	§ 12 (1)
+e11a70028a	§ 12 (7)
+99379ba02b	§ 12 (3)
+5ecae85f95	§ 12 (2)
+8fdbf8b5b8	§ 12 (5)
+98c4ca6ee2	§ 12 (4)
+20ee19a15e	§ 15
+dfc7549fd4	§ 16
+283b646353	§ 10
+934cce9a35	Punkt 10
+bb1f8dee84	§ 40
+19059ab757	§ 4
+58dfe0cb40	Punkt 4
+7c9748e63d	und andere sicherheitsrelevante Informationen den Erziehungsberechtigten rechtzeitig mitteilen.
 9e2c1d9ecd	Während du aufs Morgenlesen wartest, liest du zwei Seiten in einem Roman. Die Lehrkraft nimmt das Buch weg: „Eine Abschlussklasse liest noch Schmöker“; wann du es zurückbekommst, hast du nicht verstanden.
 dd344cf30d	Jede Sekunde, in der du auf die Strafe wartest, macht dich angespannter.
 425e35968d	Warten, bis die Lehrkraft kommt, und fragen, welcher Schritt eigentlich falsch war
@@ -1064,9 +1185,17 @@ edf692cc36	Das Essen ist kalt, bis ich es habe
 43dd39b2ed	Das Formular ist abgegeben, aber jetzt sorgst du dich mehr, wie es weitergeht.
 84cc8dfd31	Das Formular ist ausgefüllt, aber die Zukunft fühlt sich etwas fern an.
 441c2cd1ea	Nach außen hast du es weggelacht, innerlich hat es trotzdem gestochen.
+8d1b0edd7a	Unzulässig bestraft
+a9ac2fe84b	Körperlich bestraft
+cac34d071b	Haare zwangsweise geschnitten
+bf58b49f27	Vor allen herabgesetzt
 a1784c7966	Dableiben müssen, Stress auf 100 oder Energie auf 0 – alles bedeutet Ausscheiden.
 1d7c7e8b82	Muss dableiben
+8a350d6d97	Zur Strafe stehen gelassen
+73b82a2a26	Ausgeschimpft
+771f74abcf	Übel beschimpft
 bd7171a151	So tun, als wäre es egal, und heute Abend alle Blätter durchziehen
+4d156d8b9a	die fachliche Kontrolle verstärken, den Inhalt der Aufgaben streng auf Richtigkeit prüfen und Fehler bei Fakten, Begriffen und Prinzipien ausschließen
 85a319ff5b	Die Berichtigung ist abgegeben, aber im Chinesisch wirst du fürs Nachschreiben notiert.
 5d5959763e	Beim Verbessern sagt die Lehrkraft, nur du hast eine andere Antwort. Du rechnest nochmal und merkst, dass in der Aufgabe eine Bedingung fehlt; dein Banknachbar nickt auch.
 4ddf1cc01b	Einfach hinnehmen; Erklären macht es nur schlimmer
@@ -1145,8 +1274,10 @@ fcc765c279	Pause
 715209e801	In der Pause wirst du ins Büro gerufen: Die Lehrkraft sagt, deine Schrift in den Hausaufgaben sei zu unordentlich, und lässt dich dort stehen und die ganze Seite neu schreiben. Die nächste Stunde ist Sport, und deine Mitschüler gehen schon nach unten.
 5e28cae9b0	In der Pause wirst du ins Jahrgangsbüro gerufen. Die Jahrgangsleitung sagt, du seist über fünfzig Plätze abgerutscht, und du sollst sofort eine Ursachenanalyse und eine Verpflichtung schreiben; wenn du zu spät zur nächsten Stunde kommst, sagt sie der Lehrkraft Bescheid.
 801a8174f2	In der Pause erst bewegen, nach dem Unterricht gemeinsam ansprechen
+2288372707	In der Pause ins Büro gehen und alles erklären
 d29e9f14f1	Pause: frei herumlaufen, und pass auf, dass dich vor dem Klingeln niemand anhält.
 00e9737975	Die Untersuchung bestätigte verbotene Wochen- und Monatstests mit öffentlichen Ranglisten, übermäßige Bestellungen von Lernmaterial und unangemessene Strafen einiger Lehrkräfte; sie hielt auch Beschwerden wie zu kurze Essenszeiten fest.
+8d811f46d3	die nötige Notfallausrüstung und Medikamente anschaffen und die Behandlung häufiger Erkrankungen der Schüler sichern
 09881ae6e2	Trotzig sagen, dass ich nicht umziehe, und die Tasche liegen lassen
 0851681d68	Los
 24179defdf	Flur · Aufsichtslehrkraft
@@ -1175,9 +1306,10 @@ c8263d6814	Mit der Gruppe aufteilen: Ich ordne, ihr ergänzt
 77cf1716b4	Mit der Gruppe eine Liste machen und gemeinsam fragen, was nachzuholen ist
 d7fa13f5d0	Der Lehrkraft sagen, dass ich immer panischer werde, und um ein Gespräch bitten
 d5a9ab5585	Rügen unterwegs
-bfb89dd6a4	Unterwegs hält dich die Aufsichtslehrkraft an und schickt dich zum Erklären ins Büro.
 3642a7f348	Sogar über die Größe werden Witze gemacht
 18ecffaa2e	Als du die Karte auflegen sollst, merkst du, dass du deine Essenskarte nicht dabeihast. Die Lehrkraft sagt, so groß und noch so schusselig; du stehst mit dem Tablett an der Ausgabe, und dein Magen knurrt schon.
+409d54e167	Ethik der Beratung
+5f3d42e1ba	Erst wenn du verlierst
 13b4bc1fa2	Hingehen und stehen, in der Hoffnung, danach an meinen Platz zu dürfen
 fc31a07600	Auf zu Tag {7}
 8befab0dd7	Zurück zum Start
@@ -1186,7 +1318,6 @@ c3cc62d33c	Zurück zur Startseite beendet die heutige Runde. Trotzdem verlassen?
 41408fd328	Diese Riesenkelle schaffe ich wirklich nicht
 c38b34a159	Heute bist du nicht sicher nach Hause gekommen.
 d7f71545c7	Du hast die Tafel voller Formeln erst zur Hälfte abgeschrieben. Die Lehrkraft greift zum Schwamm; dein Banknachbar hat auch nicht alles, und du traust dich nicht zu unterbrechen.
-3ea81584c0	Es ließ sich nicht sofort klären, und die Lehrkraft hat dich dabehalten.
 47a1043b5e	Das ist erst mal überstanden, aber dir geht es noch schlecht.
 8c70920a0e	Diese paar Minuten überstehen, die Aufgabe nach dem Unterricht verstehen.
 a7b18cd2b1	Diese Minuten sind so schwer; du willst nur, dass sie vorbei sind.
@@ -1208,6 +1339,8 @@ f23e6eff35	Laut Mitteilung zweifelte eine Lehrkraft namens Xiao an einer Mittels
 d06d894d97	Mitmachen und posieren; nach dem Foto weitersehen
 a89f842694	Wach und schon wieder an die Aufnahmeprüfung denken
 f17fc9b7f6	Neu starten
+6e3b095c57	Schüler je nach Alter, Nährstoffbedarf und örtlichen Gegebenheiten zu gesunder Ernährung anleiten.
+c3e21f2561	Hausaufgaben gezielt auf die einzelnen Schüler zuschneiden, Inhalte nach dem Lernstand sorgfältig auswählen und den Umfang vernünftig festlegen
 d6aca39587	Das Geld ist bezahlt, aber das Gefühl, zum Zusammenlegen gezwungen worden zu sein, bleibt.
 fe07ade35d	Es hat geklingelt, noch unterwegs
 7c6183c7ab	Es hat schon einmal geklingelt, und die Lehrkraft sagt: noch eine Aufgabe. Du hast weder Wasser geholt noch warst du auf dem Klo, und die anderen Klassen sind schon draußen.
@@ -1255,6 +1388,7 @@ f13e4dfdb2	Fragen, ob der Hausdienst es mit einer Hebebühne aufhängen kann
 a99417d431	Fragen, welche Aufgabenarten fehlen, dann ergänze ich sie
 f0c818af8f	Fragen, wie der richtige Ansatz ist, damit ich ihn notieren kann
 2cf6deb9d2	Das Problem hängt noch in der Luft, und du denkst ständig daran, wie du nach Hause kommst.
+dc08c61d24	Ohne gesetzlichen Grund dürfen Briefe, Tagebücher, E-Mails oder andere Online-Nachrichten der Schüler nicht eingesehen werden.
 8199b863ce	Irgendwas hinschreiben, damit sie aufhören zu drängeln
 e48f20c2c2	Irgendeine berühmte Uni hinschreiben, um da durchzukommen
 6be89b95bc	Eine Schüssel Suppe durch den Zaun
@@ -1289,9 +1423,20 @@ b6fa733910	Beim Gespräch über Studienwünsche sagt die Lehrkraft der 12. Klass
 00d1edf1f8	Der Plan der 12. Klasse ist ganz rot
 bc0df32161	12. Klasse und noch bei einer Aufführung mitmachen?
 3d8bc3738b	In der 12. Klasse lief es zuletzt schlecht, und in der Mittagsruhe musst du plötzlich weinen. Die Aufsicht fragt, ob du dich anstellst; dein Banknachbar schiebt dir leise ein Taschentuch hin.
+57d2af63a6	Obere Mittelstufe
 63d66c4c83	Der Gaokao-Countdown hängt gleich neben der Tafel. Die Lehrkraft sagt, wer jetzt nicht alles gibt, ist zu spät dran; du starrst auf die Zahl und bekommst vom Morgenlesen nichts mit.
 cef78d8bb7	Im Mai 2022 bestrafte eine Lehrkraft namens Ma an der Mittelschule Nr. 2 im Kreis Ludian einen Schüler im Unterricht körperlich.
 35ed73dd65	Die Tafel ist nicht lesbar
 00bc3efbc8	Die Tafel wird gewischt, bevor ich fertig abgeschrieben habe
+06bc8b215f	die Schüler ermutigen, Gefühle positiv zu erleben und auszudrücken und gut mit ihnen umzugehen
 c26e383aaf	Fünf Lehrkräfte der Longxi-Mittelschule erzogen Schüler mit groben, simplen Methoden und überzogenen Strafen, was Körperstrafe darstellte.
-da49534e24	, dann sieh dir den echten Fall dahinter an.
+3232976e65	(1) körperliche Bestrafung, die durch Schlagen, Stechen oder Ähnliches unmittelbar Schmerzen verursacht;
+98c46c53c8	(7) Schüler beauftragen, andere Schüler zu bestrafen;
+617695bf4e	(3) Eigentum anderer rauben, abpressen oder absichtlich beschädigen;
+5f936c71f8	(3) Schüler zu bezahlter Nachhilfe außerhalb der Schule anhalten oder verpflichten oder mit externen Anbietern oder Personen andere bezahlte Leistungen für Schüler anbieten;
+d843571699	(3) Schüler beschimpfen oder ihre Würde durch diskriminierende oder beleidigende Worte und Taten verletzen;
+ec5fb5e4b4	(2) aus Gewinnstreben Schülern bestimmte Lernhilfen, Übungshefte oder andere Waren und Leistungen verkaufen oder deren Kauf verlangen oder vorschreiben;
+ae4b9db1d7	(2) versteckte körperliche Bestrafung, die Körper oder Seele mittelbar schadet, etwa übermäßig langes Stehen, wiederholtes Abschreiben, erzwungene unangenehme Bewegungen oder Haltungen und absichtliches Ausgrenzen;
+4a3aa55957	(5) Schüler wegen ihrer schulischen Leistungen bestrafen;
+443097c0ae	(4) alle Schüler für Regelverstöße Einzelner oder weniger bestrafen;
+5f67a4c55e	, siehst du Grundlage und Quelle.

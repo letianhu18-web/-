@@ -9,7 +9,8 @@
 //   - then known pieces inside a longer text, longest first (for strings glued together with +);
 //   - leftover Chinese punctuation becomes Latin punctuation.
 // Anything still Chinese is recorded in KoscherI18n.missing (the site check fails on it).
-// <… data-i18n-skip> keeps a subtree as it is (players' names, the 真理部 document).
+// <… data-i18n-skip> keeps a subtree as it is (players' names, the 真理部 document); on a <canvas>, the text drawn on it
+// (shop signs in a 3D street).
 (function (root) {
   "use strict";
   const LANGS = ["zh", "de", "en"];
@@ -175,7 +176,7 @@
     const C = win.CanvasRenderingContext2D && win.CanvasRenderingContext2D.prototype;
     if (C) for (const fn of ["fillText", "strokeText", "measureText"]) {
       const orig = C[fn];
-      C[fn] = function (text, ...rest) { return orig.call(this, tr.translate(text), ...rest); };
+      C[fn] = function (text, ...rest) { return orig.call(this, this.canvas && this.canvas.hasAttribute && this.canvas.hasAttribute("data-i18n-skip") ? text : tr.translate(text), ...rest); };
     }
     for (const fn of ["alert", "confirm", "prompt"]) {
       const orig = win[fn];

@@ -1,6 +1,7 @@
 437b4c38b6	07:30 durchs Schultor
 2a9cf85d9c	122 Schulsituationen, nach öffentlichen Fällen, Bildungsdokumenten und Presseberichten.
 8aa7f90144	Im Juli 2021 beteiligten sich eine Lehrkraft namens Li von der Huhaitang-Mittelschule in Jinhua und zwei Lehrkräfte der Mittelschule Nr. 4 in Jinhua an verbotener bezahlter Nachhilfe.
+96d9551ecc	Die fünf Lehrkräfte erhielten Verweise oder Verwarnungen; Schulleitung und Verantwortliche des Bildungsamts wurden abgesetzt, förmlich ermahnt oder öffentlich gerügt.
 db079885ec	Esc / P pausiert, 1–3 wählt eine Option, Enter geht weiter.
 0d72b6a956	{0} läuft
 87229fdc30	{0} Schüler · {1} · {2}
@@ -19,7 +20,7 @@ d9a298b957	Immer wieder abschreiben, die anderen Hausaufgaben heute Abend
 133ff119f3	Drei Spalten für jede falsche Aufgabe
 6a5b806055	Auch vor sieben gilt als zu spät
 46d17b19f0	Drei Aufgaben in zwanzig Minuten
-8dc10fc1b8	Die Mittelschule Nr. 1 in Sanming bestätigte, dass der Leiter ihrer Unterstufe sich Schülern gegenüber unangemessen geäußert hatte.
+385c605f2d	Das Bildungsamt von Sanming bestätigte, dass der Leiter der Unterstufe der Mittelschule Nr. 1 in Sanming sich Schülern gegenüber unangemessen geäußert hatte.
 f8dd464c5b	Alle drei hetzen und von jedem ein bisschen machen
 14f4569aeb	Unterricht
 a47cc777a0	Im Unterricht dringend aufs Klo müssen
@@ -58,6 +59,7 @@ c1b227a4ce	Eine Mittagsruhe von fünfundzwanzig Minuten
 a582733933	Nach zwanzig Minuten ist alles nur zur Hälfte fertig.
 413a569cce	Abgeben, bloß kein Ärger schon am Morgen
 5c450bd622	Du bist zurück in der Klasse, aber am Nachmittag etwas wacklig.
+5a9fd27e45	People’s Daily Online · Mitteilung des Bildungsministeriums zur Lehrkraft im Kreis Yilan, die Geschenke forderte und Schüler beschimpfte
 0af9fa28fe	Du bist noch nicht mal zu Hause und hast dich schon den ganzen Weg verrückt gemacht.
 52e3a6c5c4	Wie erstarrt dastehen und warten, bis er aufhört
 6d34e44ca3	Auch heute:
@@ -601,9 +603,9 @@ d33375c152	An der Wand sieht es hübsch aus, aber du bist dir selbst noch unsich
 c222630bd2	Ton aus
 54320afd67	Ton an
 949668e84f	In einer Wiederholungsstunde sagt die Lehrkraft, euer Jahrgang werde bei den Wahlfächern „garantiert benachteiligt“, und rät einigen, die ganze Zeit in Chinesisch, Mathe und Englisch zu stecken. Dabei ist dein Wahlfach ausgerechnet dein stabilstes.
-da3dfb4cb2	CCTV News · Mitteilung über unangemessene Äußerungen des Leiters der Unterstufe der Mittelschule Nr. 1 in Sanming
-31d8e0abef	CCTV News · Untersuchungsbericht zu Körperstrafen an der Yuying-Mittelschule in Jinan
-40bdd6ab89	CCTV News · Untersuchungsbericht zur Taocheng-Mittelschule in Hengshui
+490a9dcdaf	CCTV.com · Mitteilung des Bildungsamts Sanming über unangemessene Äußerungen einer Lehrkraft gegenüber Schülern
+751653e668	CCTV.com · Mitteilung des Bezirks Shizhong in Jinan zu Körperstrafen durch eine Lehrkraft der Yuying-Mittelschule
+569baf557b	CCTV.com · Untersuchungsbericht zu Problemen an der Taocheng-Mittelschule in Hengshui
 897b5e85b7	Kopf runter, warten, bis er mit dem Abschnitt fertig ist
 ed1cf8c2db	Kopf runter, hoffen, dass das Schimpfen bald vorbei ist
 3c4072695a	Schwindelig und trotzdem aufs Klingeln warten
@@ -614,9 +616,8 @@ ddf00980d9	Ehrlich sagen, dass zu Hause keiner Zeit hat, und andere Wege der Rü
 4b80a383eb	Die Schrift ist jetzt sauber, und du kommst eine halbe Sportstunde zu spät.
 353551a091	Abgeschrieben ist es, aber bei welchem Schritt sie sind, hast du immer noch nicht mitbekommen.
 99f3028f45	Übers Lernen rede ich; anderes nächstes Mal mit der Familie
-a95d0a8f7a	Die Schule suspendierte ihn für eine Untersuchung und verpflichtete ihn, sich bei Schülern und Eltern aufrichtig zu entschuldigen.
 4a3460f715	Die Schule rügte die Lehrkraft scharf und ordnete eine persönliche Entschuldigung an. Eine Entlassung wurde in der Mitteilung nicht verkündet.
-8d69d0b1dd	Die Schule wurde verwarnt, zur Nachbesserung verpflichtet und durfte in dem Jahr keine Unterstufenschüler aufnehmen; die regelwidrigen Prüfungen und Ranglisten wurden abgeschafft. Probleme mit der Lebensmittelqualität oder -sicherheit wurden laut Mitteilung nicht festgestellt.
+9faa44a71d	Der Schulvorstand wurde verwarnt und zur Nachbesserung verpflichtet; die Schule durfte 2022 keine Unterstufenschüler aufnehmen und musste Wochen- und Monatstests sowie Ranglisten abschaffen. Probleme mit der Lebensmittelqualität oder -sicherheit wurden laut Mitteilung nicht festgestellt.
 38965296cf	Die Schule teilte mit, dass eine Lehrkraft bei gewellten und gefärbten Haaren von Schülern zu erzwungenen Haarschnitten gegriffen hatte und dass diese Methode unangemessen war.
 45a9b48f44	Ein paar ruhige Minuten lassen dich langsam entspannen.
 a324975712	Die Laborgeräte scheinen kaputt zu sein
@@ -638,6 +639,7 @@ f8045afa7e	Sicher nach Hause
 09d6e52d86	Als die Durchsage endet, bleiben nur gut zehn Minuten Mittagsruhe.
 cdd4f3a611	Eure Plätze haben sich geändert, aber ihr habt einen Weg behalten, euch zu helfen.
 cf0ed3dfd2	Vor dem Test sagen, dass es etwas laut ist, und fragen, ob man das ändern kann
+1ea8b4d746	Die Person wurde für eine Untersuchung suspendiert und verpflichtet, sich bei Schülern und Eltern zu entschuldigen.
 c465757116	Aktueller Stress
 24d9c37443	Beratungsraum
 b22990fbf9	Nichts sagen; ich habe Angst, noch mehr beobachtet zu werden
@@ -718,10 +720,9 @@ e427c1af35	Der Lehrkraft wurde Leistungsgeld gestrichen, sie darf drei Jahre lan
 dcc3b218cd	Bildungsministerium · Vorschriften zum strikten Verbot, dass Lehrkräfte unzulässig Geschenke und Geld von Schülern und Eltern annehmen
 9c6c533bb2	Bildungsministerium · Leitlinien zur psychischen Gesundheitserziehung an Grund- und Mittelschulen (Fassung 2012)
 424d6987c7	Bildungsministerium · Regeln zu Erziehungsmaßnahmen an Grund- und Mittelschulen (Probefassung)
-1be76e76b9	Bildungsministerium · Mitteilung zum Fall an der Oberschule des Kreises Yilan
-8ff07afd1b	Bildungsministerium · sechs typische Fälle von Verstößen gegen die zehn Berufsregeln für Lehrkräfte
-46c1a52140	Bildungsministerium · Warnende Fälle zur Lehrerethik (II)
-8716e73417	Bildungsministerium · Warnende Fälle zur Lehrerethik (II): bezahlte Nachhilfe
+6f21ab3fc5	Bildungsministerium · acht typische Fälle von Verstößen gegen die zehn Berufsregeln für Lehrkräfte
+68e542ded3	Bildungsministerium · Warnende Fälle zur Lehrerethik (II) (Originalseite offline; Kopie im Webarchiv)
+c7074485f0	Bildungsministerium · Warnende Fälle zur Lehrerethik (II): bezahlte Nachhilfe (Originalseite offline; Kopie im Webarchiv)
 19bec7a243	Bildungsministerium · Zehn Berufsregeln für Lehrkräfte an Grund- und Mittelschulen in der neuen Ära
 a9cf1332d1	Bildungsministerium · Bestimmungen zum Schutz Minderjähriger in der Schule
 4eb0032de1	Bildungsministerium · neunte Reihe typischer Fälle von Verstößen gegen die zehn Berufsregeln für Lehrkräfte
@@ -745,7 +746,7 @@ e67405cb47	Das Dokument fordert weniger Alltagsprüfungen, bessere Prüfung der 
 1f92e955f0	Das Dokument betont Freiwilligkeit, Information und Vertraulichkeit sowie die Ausnahmen von der Vertraulichkeit und das Vorgehen bei Sicherheitsrisiken.
 48fbb468c3	Das Dokument sieht täglich 9 Stunden Schlaf für Unterstufen- und 8 für Oberstufenschüler vor, betont einen vernünftigen Tagesablauf und verlangt, dass Hausaufgaben und Nachhilfe den Schlaf nicht verdrängen.
 5d97dcd872	Das Dokument behandelt Sportunterricht, Bewegung, Fitnesskontrollen und Augengesundheit.
-55c89c4e78	Das Dokument behandelt die Rechte von Schülern auf Würde, Privatsphäre, Gleichheit, körperliche und seelische Gesundheit, Erholung und Beschwerde sowie die Schutzpflicht der Schule.
+0a9a18d501	Das Dokument behandelt die Rechte von Schülern auf Würde, Privatsphäre, Gleichheit, körperliche und seelische Gesundheit, Erholung und Beschwerde sowie die Schutzpflicht der Schule.
 ca74161ad2	Das Dokument regelt gemeinsame Mahlzeiten: Lebensmittelsicherheit, Ernährung, Mitessen von Lehrkräften und Rückmeldungen.
 fba90e6c8f	Das Dokument verbietet, Geschenke oder Geld anzunehmen, Einladungen anzunehmen, die die Fairness beeinträchtigen könnten, und Eltern Ausgaben von Lehrkräften bezahlen oder erstatten zu lassen.
 cfb3ba8721	Das Dokument verlangt, Schüler fürsorglich und fair zu behandeln, und verbietet Beleidigung, Diskriminierung, Körperstrafen, bezahlte Nachhilfe sowie das Fordern oder Annehmen von Geld und Sachen.
@@ -813,8 +814,8 @@ d20a956f4a	Du hast die Suppe, aber dein Mitschüler wird vom Pförtner ausgefrag
 692fc36518	Du hast die Suppe, kommst ein paar Minuten zu spät und wirst notiert.
 9b94c41446	Du wirst durch den Flur geführt; ziehen oder Pfeiltasten zum Übernehmen.
 c88ef5d01a	Der Test ist fertig, aber die schwere Aufgabe hängt immer noch.
-e6d88b876f	Das Bildungs- und Sportamt des Bezirks Shizhong in Jinan teilte mit, dass eine Lehrkraft der 7. Klasse namens Tian an der Yuying-Mittelschule einen Schüler namens Lin körperlich bestraft hatte.
-9b9de1525d	Die Lehrkraft erhielt einen Verweis und wurde aus dem Unterricht versetzt, der Parteisekretär der Schule wurde förmlich ermahnt, und die Lehrkraft musste sich bei Schüler und Eltern entschuldigen.
+f87df14ee6	Das Bildungs- und Sportamt des Bezirks Shizhong in Jinan teilte mit, dass Tian, Klassenlehrkraft einer 7. Klasse an der Yuying-Mittelschule, einen Schüler namens Lin körperlich bestraft und sich bei der Klassenführung unangemessen verhalten hatte.
+eb3458cc8e	Die Lehrkraft erhielt einen Verweis und wurde versetzt; der Parteisekretär der Schule wurde förmlich ermahnt und verpflichtet, sich bei Schüler und Eltern zu entschuldigen.
 332beb1de2	Nach dem Ausscheiden
 7ea7494f7d	Im Spiel auszuscheiden heißt nicht, dass deine Entscheidung im echten Leben falsch wäre.
 2e199a62fc	Die Flamme flackert, bevor sie ausgeht, und dein Herz rast noch lange.
@@ -838,8 +839,8 @@ bf2c99a7b3	Nach dem Grundsatz, dass nicht die ganze Klasse oder Gruppe für das 
 5dee3744b5	Nach der Vorgabe, Schüler nicht wegen ihrer Noten zu bestrafen.
 f31c8267e4	Nach der Regel, dass Schüler nicht wegen ihrer Noten bestraft werden dürfen.
 46eca77055	Nach der Regel, dass Schüler nicht beauftragt werden dürfen, andere zu bestrafen.
+6572294869	Nach der Berufsregel, dass Schüler nicht diskriminiert oder beleidigt werden dürfen.
 1803fc2a9a	Nach der Regel, dass Eltern keine Hausaufgaben der Schulpflicht korrigieren müssen.
-62183ee8f7	Nach der Berufsregel, dass Schüler nicht verspottet oder beleidigt werden dürfen.
 46ca61b370	Nach der Regel, keine Hausaufgaben per Handy zu stellen oder zu verlangen.
 a705600f3d	Nach Berichten über Bewegung und Entspannung von Mittelschülern in den Pausen.
 7e12875d9f	Nach einer Mitteilung über die Diskriminierung und Beleidigung eines Schülers wegen des Einkommens der Eltern.
@@ -853,7 +854,6 @@ a7edae8c3a	Zum Thema, dass Hausaufgaben nicht den Schlaf verdrängen sollen; das
 0450db9d65	Nach Berichten zum Schutz von Pausen und Bewegung; es entspricht keiner bestimmten Meldung über überzogene Stunden.
 b531d523fb	Nach Fällen verbotener bezahlter Nachhilfe in Ferien und an Wochenenden.
 a1a00da0fe	Zum Thema faire Behandlung von Schülern und gerechte Entscheidungen.
-24948e07ed	Zum Thema faire Behandlung von Schülern und vernünftige Verteilung von Schularbeiten.
 4522206ed8	Zum Thema, dass Bilder von Schülern nur mit Erlaubnis veröffentlicht werden, und zum Schutz von Würde und Privatsphäre.
 82cf05f6f5	Zum Thema fairer Klärung der Lage von Schülern und angemessener Erziehungsmaßnahmen.
 cd4a7daa16	Zum Thema faire Strafen und Vermeidung von Kollektivstrafen.
@@ -884,8 +884,8 @@ ac51196a04	Zum Thema Schulverpflegung und Ernährung; das Strafstehen beim Essen
 1d869105a3	Zum Thema Schutz der Erholung sowie der körperlichen und seelischen Gesundheit; die Zusatzstunde ist erfunden.
 fba8a6df89	Zum Thema Schutz der Erholung und körperlichen Gesundheit; das Heften der Bögen ist erfunden.
 d643593640	Zum Thema Bildrechte von Schülern, Erholung und Schutz der Würde.
+c10756e4d6	Zum Thema Schutz der körperlichen und seelischen Gesundheit von Schülern; die Toilettenszene ist erfunden.
 e981ae4233	Zum Thema Gesundheitsschutz und angemessene Lernumgebung; die Kontrollregel ist erfunden.
-4057e098d9	Zum Thema Schutz der körperlichen und seelischen Gesundheit und der Grundbedürfnisse von Schülern.
 240e772b78	Zum Thema Schutz von Privatsphäre, Eigentum und Würde der Schüler.
 f790d3e361	Zum Thema Privatsphäre von Schülern und Kommunikation zwischen Schule und Elternhaus; kein eigener Nachrichtenfall.
 56b37acfc4	Zum Thema Kommunikation zwischen Schule und Elternhaus, Mitsprache und Information der Schüler.
@@ -896,6 +896,8 @@ d62f6602d7	Zu den Themen Würde der Schüler, Gleichbehandlung und Schullaufbahn
 98ab34d6af	Zum Thema Respekt vor Unterschieden zwischen Schülern und gleichberechtigte Teilhabe.
 ff326d6418	Zu den Themen Respekt vor dem Willen der Schüler, Austausch zwischen Elternhaus und Schule und weniger Prüfungsdruck; die Verpflichtung ist erfunden.
 6afeae1a53	Zu den Themen Gleichbehandlung und Vermeidung von Druck durch öffentliche Ranglisten; die Klasseneinteilung ist erfunden.
+caa69bd2e0	Zum Thema Gleichbehandlung von Schülern; der Putzplan ist erfunden.
+36661a29e8	Nach einem Bericht über längere Pausen zwischen den Stunden; die Schlange am Wasserspender ist erfunden.
 f1e029ba15	Nach der Vorgabe, alle Sportstunden zu erteilen und Bewegung sicherzustellen.
 95615e81c2	Zum Thema psychologische Beratung und Respekt vor den Gefühlen der Schüler.
 a54c18c8dd	Nach den Beratungsgrundsätzen Information, Freiwilligkeit, Vertraulichkeit und Ausnahme bei Gefahr.
@@ -927,9 +929,8 @@ bf68eb6cf1	Zum Thema vernünftiges Training und Fitnessmanagement; die Zahl der 
 c5c72f79d4	Nach der Vorgabe, die Gesamtmenge der Hausaufgaben zu steuern und zwischen den Fächern abzustimmen.
 97ab873186	Zum Thema Ernährung und Rückmeldung zum Essen; die Strafe für Reste ist erfunden.
 5518f8097f	Zum Thema Augengesundheit; Sitzordnung nach Noten ist erfunden.
-a566df983f	Zum Thema Augengesundheit und Schutz der Zeit für Augenübungen.
+1d0bb824b9	Zum Thema Augengesundheit; dass die Augenübungen durch einen Test ersetzt werden, ist erfunden.
 4a2df14d1d	Nach einer Mitteilung über Körperstrafe gegen einen Schüler im Unterricht.
-6b2d458c5d	Zum Thema Pausen und grundlegende Alltagsbedürfnisse.
 fc60b98226	Nach einer Untersuchung, die übermäßige Bestellungen von Zusatzmaterial feststellte.
 79f05895b8	Nach einer Untersuchung, die unangemessene Strafen wie Strafstehen durch einige Lehrkräfte feststellte; die Kollektivstrafe für die Klasse ist erfunden.
 a1536abf76	Nach in einer Untersuchung festgehaltenen Beschwerden wie kurzen Essenszeiten und langen Schlangen.
@@ -1202,7 +1203,6 @@ fd9d04770a	Dieses Gericht darf ich wirklich nicht essen
 3073ba1010	Abgerutscht? Verpflichtung schreiben
 44e1334366	Wer zurückfällt, soll eine Lektion lernen
 0441268f35	Schüler wählen
-e777f11ec6	Laut Mitteilung verstieß das Verhalten gegen die Berufsregeln für Lehrkräfte; die Maßnahmen sind dort festgehalten.
 901b436059	Die Mitteilung nennt Maßnahmen wie Entlassung und Entzug der Lehrbefähigung.
 f23e6eff35	Laut Mitteilung zweifelte eine Lehrkraft namens Xiao an einer Mittelschule wegen des Einkommens der Eltern am Charakter eines Schülers und diskriminierte und beleidigte ihn.
 8bc12940d5	Alles zahlen; es ist das letzte Mal, nicht kleinlich wirken

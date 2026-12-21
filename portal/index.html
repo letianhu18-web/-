@@ -209,7 +209,8 @@
         <li>真理部办公室 3D：<a href="https://minitrue-topaz.vercel.app/">原网站</a>前端的归档副本（去掉了打赏和投稿入口）；使用 three.js（MIT）和 html2canvas（MIT）。</li>
         <li>超级马里奥 · 真人主角版：改编自 <a href="https://github.com/reruns/mario">reruns/mario</a>（MIT）；原版图像和音效归任天堂及相应权利人所有。</li>
         <li>今天也要平安放学：案例改编依据和出处在游戏结束页中逐条列出。</li>
-        <li>合成大默茨、合成不可说、十里山路、奶蛙奶茶铺、平安下班、平安放学、真人主角版和真理部的封面图，以及首页的背景图，由 AI（OpenAI Codex 图像生成）绘制。</li>
+        <li>云间四方：原创游戏；使用 three.js（MIT）和 three-mesh-bvh（MIT）。街区布局参考 OpenStreetMap（© OpenStreetMap 贡献者，ODbL）。</li>
+        <li>合成大默茨、合成不可说、十里山路、奶蛙奶茶铺、平安下班、平安放学、真人主角版、真理部和云间四方的封面图，以及首页的背景图，由 AI（OpenAI Codex 图像生成）绘制。</li>
       </ul>
     </details>
   </footer>
@@ -219,6 +220,12 @@
 // 新增游戏时，只需在这里加一项。photo 可选：彩蛋按键会把封面换成这张原图。
 // href 以 ./ 开头的是本网站内的游戏；以 https:// 开头的会在新标签页打开。
 const ITEMS = [
+  {
+    title: "云间四方 · Skies Between",
+    desc: "在四谷、涩谷、玄武湖、新街口和 Bad Sachsa 的夜色里漫步，寻找 30 张云笺。",
+    href: "./skies-between/", img: "./covers/skies-between.webp", emoji: "🌕", bg: "linear-gradient(135deg,#2a2766,#d98a5a)",
+    type: "game", tags: ["漫步", "3D"]
+  },
   {
     title: "合成大默茨 · MERZVERSE",
     desc: "11 个等级的梗图合成游戏，含图鉴、落点预览和单步撤销。",

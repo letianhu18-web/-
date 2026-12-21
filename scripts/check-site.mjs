@@ -73,7 +73,10 @@ const server = http.createServer(async (req, res) => {
 });
 await new Promise((r) => server.listen(0, "localhost", r));
 const origin = `http://localhost:${server.address().port}`;
-const browser = await chromium.launch();
+// The server sees the simulated address above, but WebRTC would ask a real STUN server and report this machine's
+// own public address, which the region check rightly reads as a tunnel (lib/region.js, "webrtc"). Keep the check
+// independent of the network it runs on: the browser does not reveal its address over WebRTC, as many browsers do.
+const browser = await chromium.launch({ args: ["--force-webrtc-ip-handling-policy=disable_non_proxied_udp"] });
 
 function watch(page) {
   const errs = [];

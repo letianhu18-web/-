@@ -49,11 +49,13 @@ e648601cce	The graphics memory ran out. Please reload the page.
 c63f79e636	Sources
 9ab1cccbc1	Ultra
 901f0dc0b0	Plane trees and towers
+5f92f5b5f2	Loading…
 4e487d3889	Too deep, back to the shore
 ea6ffb8c40	Glow
 eb66a7a8b9	Fast
 54d29772c3	Shibuya
 b8febdae0f	Shibuya building data
+1a126301a7	The game could not load. Check your connection and try again.
 cc250efc76	Hot lemon tea, just right for cold hands
 4939211411	Xuanwu Lake
 9146f8a838	Ambient occlusion
@@ -62,6 +64,7 @@ d0f2422e89	Too far out, row closer to shore
 591f3aa55f	Move
 816bea701d	Space
 785e7f2497	Canned corn soup, surprisingly good
+2a75c81708	The connection is unstable, so this place could not load.
 7082456207	Menu
 ddee835a6d	Menu and travel
 a08560892b	People
@@ -73,7 +76,9 @@ c3f432acd0	View
 78720fe78b	Stand up
 cb55b56b42	Jump
 f2cc64df3b	Cars
-f6eb899919	This place failed to load: 
+f18e09864f	This place could not load; the device may be low on memory. Close other pages and try again.
+69ef13886e	3D (WebGL) is off in this browser. Please open the game in Safari or Chrome.
+0a12f2ebe0	Reload
 3b131bde95	The bell fades. Look up again after dark
 31ee349a1f	The bell fades, and shooting stars answer
 9ad88e0e8c	Mirror night

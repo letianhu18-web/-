@@ -49,11 +49,13 @@ e648601cce	Zu wenig Grafikspeicher. Bitte lade die Seite neu.
 c63f79e636	Quellen
 9ab1cccbc1	Ultra
 901f0dc0b0	Platanen und Hochhäuser
+5f92f5b5f2	Wird geladen …
 4e487d3889	Zu tief, zurück ans Ufer
 ea6ffb8c40	Lichtschein
 eb66a7a8b9	Schnell
 54d29772c3	Shibuya
 b8febdae0f	Gebäudedaten Shibuya
+1a126301a7	Das Spiel konnte nicht geladen werden. Bitte prüfe die Verbindung und versuche es noch einmal.
 cc250efc76	Heißer Zitronentee, wärmt die Hände
 4939211411	Xuanwu-See
 9146f8a838	Umgebungsverdeckung
@@ -62,6 +64,7 @@ d0f2422e89	Zu weit vom Ufer, rudere näher heran
 591f3aa55f	Laufen
 816bea701d	Leertaste
 785e7f2497	Maissuppe aus der Dose, erstaunlich gut
+2a75c81708	Die Verbindung ist instabil, dieser Ort konnte nicht geladen werden.
 7082456207	Menü
 ddee835a6d	Menü und Reisen
 a08560892b	Passanten
@@ -73,7 +76,9 @@ c3f432acd0	Ansicht
 78720fe78b	Aufstehen
 cb55b56b42	Springen
 f2cc64df3b	Autos
-f6eb899919	Dieser Ort konnte nicht geladen werden: 
+f18e09864f	Dieser Ort konnte nicht geladen werden, vielleicht reicht der Speicher nicht. Schließe andere Seiten und versuche es noch einmal.
+69ef13886e	In diesem Browser ist 3D (WebGL) nicht aktiv. Bitte öffne das Spiel in Safari oder Chrome.
+0a12f2ebe0	Neu laden
 3b131bde95	Der Klang verhallt. Schau nach Einbruch der Nacht noch einmal hoch
 31ee349a1f	Der Klang verhallt, und Sternschnuppen antworten
 9ad88e0e8c	Spiegelnacht

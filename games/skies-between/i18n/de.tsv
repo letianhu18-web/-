@@ -8,6 +8,7 @@ aad981206a	„Die Wolken sehen heute aus wie ein Brief“
 f0033d73c3	„Der Wind kommt von weit her“
 bf132759b3	Eine eigene 3D-Welt zum freien Spazieren: Yotsuya, Shibuya, Xuanwu-See, Xinjiekou und Bad Sachsa.
 098254e678	Hoch/runter umkehren
+7306c2beee	Beim letzten Mal ist das Bild plötzlich abgebrochen, wahrscheinlich war der Speicher knapp. Diesmal läuft das Spiel mit sparsamerer Grafik.
 bbc3ccee86	Aussteigen
 f0f8fb13bc	Briefe {0} / {1} · gesamt {2} / {3}
 5a680a2358	Skies Between
@@ -37,8 +38,9 @@ ab9ff81dac	Ton
 6e5d624b48	Es ist Tag
 6055fe4b90	Wetter
 90d5845e4c	Rennen
-da326aede1	Links ziehen zum Gehen, ganz durchdrücken zum Laufen. Rechts wischen zum Umsehen, doppelt tippen zum Zentrieren, mit zwei Fingern zoomen. Benutzbares kannst du direkt antippen.
+75493c4cf0	Links ziehen zum Gehen, ganz durchdrücken zum Laufen. Rechts wischen zum Umsehen, mit zwei Fingern zoomen. Siehst du einen Ring, tippe darauf.
 473c17bb61	Leicht gesüßter Kaffee, weiter geht’s
+1ee21ad2eb	Standardeinstellungen wiederherstellen
 91d2401625	Alle Himmelsbriefe gefunden. Heute Nacht regnet es überall Sternschnuppen.
 f3ea6d345e	Steuerung
 e3c5ef6958	Xinjiekou
@@ -48,13 +50,11 @@ e3c5ef6958	Xinjiekou
 3b7048f8f7	Die Zeit steht still
 1468b46a5a	Die Zeit läuft
 ccf481cddd	Zeit läuft
-e648601cce	Zu wenig Grafikspeicher. Bitte lade die Seite neu.
 0d05046a43	Klar
 696f63f99a	Belichtung
 c63f79e636	Quellen
 9ab1cccbc1	Ultra
 901f0dc0b0	Platanen und Hochhäuser
-5f92f5b5f2	Wird geladen …
 4e487d3889	Zu tief, zurück ans Ufer
 ea6ffb8c40	Lichtschein
 eb66a7a8b9	Schnell
@@ -65,6 +65,7 @@ cc250efc76	Heißer Zitronentee, wärmt die Hände
 4939211411	Xuanwu-See
 9146f8a838	Umgebungsverdeckung
 bfffd007bc	Grafik
+d65bdb61fa	Das Bild ist abgebrochen, wahrscheinlich war der Speicher knapp. Nach dem Neuladen geht es an diesem Ort mit sparsamerer Grafik weiter.
 d0f2422e89	Zu weit vom Ufer, rudere näher heran
 591f3aa55f	Laufen
 b569e74cd1	Mit der Maus umsehen. Umschalt halten oder W doppelt drücken zum Laufen, Esc gibt die Maus frei.
@@ -72,7 +73,6 @@ b569e74cd1	Mit der Maus umsehen. Umschalt halten oder W doppelt drücken zum Lau
 785e7f2497	Maissuppe aus der Dose, erstaunlich gut
 2a75c81708	Die Verbindung ist instabil, dieser Ort konnte nicht geladen werden.
 a28f81a482	Weitergehen
-e69f1a8058	Du gehst von selbst weiter. Stick bewegen oder noch einmal drücken zum Anhalten.
 628cdd12a5	Du gehst von selbst weiter, F hält an
 7082456207	Menü
 ddee835a6d	Menü und Reisen

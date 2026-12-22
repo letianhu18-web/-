@@ -8,6 +8,7 @@ aad981206a	“Today the clouds look like a letter”
 f0033d73c3	“The wind comes from far away”
 bf132759b3	An original 3D world to wander: Yotsuya, Shibuya, Xuanwu Lake, Xinjiekou and Bad Sachsa.
 098254e678	Invert up/down
+7306c2beee	The picture suddenly stopped last time, most likely because memory ran low. This time the game uses lighter graphics.
 bbc3ccee86	Leave the boat
 f0f8fb13bc	Letters {0} / {1} · total {2} / {3}
 5a680a2358	Skies Between
@@ -37,8 +38,9 @@ ab9ff81dac	Sound
 6e5d624b48	Daylight
 6055fe4b90	Weather
 90d5845e4c	Run
-da326aede1	Drag on the left to walk, push all the way to run. Swipe on the right to look around, double-tap to centre, pinch to zoom. Tap things to use them.
+75493c4cf0	Drag on the left to walk, push all the way to run. Swipe on the right to look around, pinch to zoom. When you see a ring, tap it.
 473c17bb61	Lightly sweet coffee, back on your feet
+1ee21ad2eb	Restore default settings
 91d2401625	Every sky letter found. Tonight there are meteor showers in every sky.
 f3ea6d345e	Controls
 e3c5ef6958	Xinjiekou
@@ -48,13 +50,11 @@ e3c5ef6958	Xinjiekou
 3b7048f8f7	Time stands still
 1468b46a5a	Time is moving
 ccf481cddd	Time flows
-e648601cce	The graphics memory ran out. Please reload the page.
 0d05046a43	Clear
 696f63f99a	Exposure
 c63f79e636	Sources
 9ab1cccbc1	Ultra
 901f0dc0b0	Plane trees and towers
-5f92f5b5f2	Loading…
 4e487d3889	Too deep, back to the shore
 ea6ffb8c40	Glow
 eb66a7a8b9	Fast
@@ -65,6 +65,7 @@ cc250efc76	Hot lemon tea, just right for cold hands
 4939211411	Xuanwu Lake
 9146f8a838	Ambient occlusion
 bfffd007bc	Graphics
+d65bdb61fa	The picture stopped, most likely because memory ran low. Reloading brings you back to this place with lighter graphics.
 d0f2422e89	Too far out, row closer to shore
 591f3aa55f	Move
 b569e74cd1	Move the mouse to look around. Hold Shift or double-tap W to run, Esc releases the mouse.
@@ -72,7 +73,6 @@ b569e74cd1	Move the mouse to look around. Hold Shift or double-tap W to run, Esc
 785e7f2497	Canned corn soup, surprisingly good
 2a75c81708	The connection is unstable, so this place could not load.
 a28f81a482	Keep walking
-e69f1a8058	You keep going. Move the stick or press again to stop.
 628cdd12a5	You keep going, F stops
 7082456207	Menu
 ddee835a6d	Menu and travel

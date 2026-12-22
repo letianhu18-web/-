@@ -1,3 +1,4 @@
+e0af7e1c50	VRoid samples
 7f45d2f4af	All sky letters in {0} found
 55e6fe87f1	“Take the next train to the sea”
 aad981206a	“Today the clouds look like a letter”
@@ -12,7 +13,10 @@ f0f8fb13bc	Letters {0} / {1} · total {2} / {3}
 4ba2a28682	Skies Between
 477f5f46af	Interact
 77aed4bb2d	Five real places under one shared sky. Pick a starting point, take your time, and look for the sky letters on street corners, under eaves and by the water.
+caacf3f4a0	Motion
+0780de94df	Base figures
 66259c732d	Light shafts and fog
+93c44f6b1b	Full screen
 6c14bd7f6f	Close
 6c0ffa8858	Heading to {0}
 6c93cec463	The big crossing
@@ -28,6 +32,7 @@ ab9ff81dac	Sound
 6e5d624b48	Daylight
 6055fe4b90	Weather
 90d5845e4c	Run
+dc1da39b62	Drag on the left to walk, push to the rim to run. Swipe on the right to look around, pinch to zoom.
 473c17bb61	Lightly sweet coffee, back on your feet
 91d2401625	Every sky letter found. Tonight there are meteor showers in every sky.
 f3ea6d345e	Controls
@@ -38,14 +43,17 @@ e3c5ef6958	Xinjiekou
 3b7048f8f7	Time stands still
 1468b46a5a	Time is moving
 ccf481cddd	Time flows
+e648601cce	The graphics memory ran out. Please reload the page.
 0d05046a43	Clear
 696f63f99a	Exposure
+c63f79e636	Sources
 9ab1cccbc1	Ultra
 901f0dc0b0	Plane trees and towers
 4e487d3889	Too deep, back to the shore
 ea6ffb8c40	Glow
 eb66a7a8b9	Fast
 54d29772c3	Shibuya
+b8febdae0f	Shibuya building data
 cc250efc76	Hot lemon tea, just right for cold hands
 4939211411	Xuanwu Lake
 9146f8a838	Ambient occlusion
@@ -54,15 +62,15 @@ d0f2422e89	Too far out, row closer to shore
 591f3aa55f	Move
 816bea701d	Space
 785e7f2497	Canned corn soup, surprisingly good
+7082456207	Menu
 ddee835a6d	Menu and travel
 a08560892b	People
-f957088e21	People (P)
 ea0c22d635	On the street
 39e2fb9f79	People are back on the streets
 c3f432acd0	View
+13096e880f	Look sensitivity
 5048ccb7a8	Field of view
 78720fe78b	Stand up
-8449cf0cf4	Jump
 cb55b56b42	Jump
 f2cc64df3b	Cars
 f6eb899919	This place failed to load: 
@@ -75,4 +83,3 @@ ecc80ea507	Hide HUD
 079d9746cf	Storm
 2697ec1b7b	Fog
 b096b3f5ac	High
-dbc9d6bc5b	Mouse sensitivity

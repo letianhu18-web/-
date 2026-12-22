@@ -1,3 +1,4 @@
+e0af7e1c50	VRoid-Beispiele
 7f45d2f4af	Alle Himmelsbriefe in {0} gefunden
 55e6fe87f1	„Mit dem nächsten Zug ans Meer“
 aad981206a	„Die Wolken sehen heute aus wie ein Brief“
@@ -12,7 +13,10 @@ f0f8fb13bc	Briefe {0} / {1} · gesamt {2} / {3}
 4ba2a28682	Skies Between
 477f5f46af	Aktion
 77aed4bb2d	Fünf echte Orte unter einem gemeinsamen Himmel. Wähle einen Startpunkt, lass dir Zeit und suche die Himmelsbriefe an Straßenecken, unter Dächern und am Wasser.
+caacf3f4a0	Bewegungen
+0780de94df	Figurenbasis
 66259c732d	Lichtstrahlen und Nebel
+93c44f6b1b	Vollbild
 6c14bd7f6f	Schließen
 6c0ffa8858	Auf nach {0}
 6c93cec463	Die große Kreuzung
@@ -28,6 +32,7 @@ ab9ff81dac	Ton
 6e5d624b48	Es ist Tag
 6055fe4b90	Wetter
 90d5845e4c	Rennen
+dc1da39b62	Links ziehen zum Gehen, bis zum Rand zum Laufen. Rechts wischen, um dich umzusehen; mit zwei Fingern zoomen.
 473c17bb61	Leicht gesüßter Kaffee, weiter geht’s
 91d2401625	Alle Himmelsbriefe gefunden. Heute Nacht regnet es überall Sternschnuppen.
 f3ea6d345e	Steuerung
@@ -38,14 +43,17 @@ e3c5ef6958	Xinjiekou
 3b7048f8f7	Die Zeit steht still
 1468b46a5a	Die Zeit läuft
 ccf481cddd	Zeit läuft
+e648601cce	Zu wenig Grafikspeicher. Bitte lade die Seite neu.
 0d05046a43	Klar
 696f63f99a	Belichtung
+c63f79e636	Quellen
 9ab1cccbc1	Ultra
 901f0dc0b0	Platanen und Hochhäuser
 4e487d3889	Zu tief, zurück ans Ufer
 ea6ffb8c40	Lichtschein
 eb66a7a8b9	Schnell
 54d29772c3	Shibuya
+b8febdae0f	Gebäudedaten Shibuya
 cc250efc76	Heißer Zitronentee, wärmt die Hände
 4939211411	Xuanwu-See
 9146f8a838	Umgebungsverdeckung
@@ -54,15 +62,15 @@ d0f2422e89	Zu weit vom Ufer, rudere näher heran
 591f3aa55f	Laufen
 816bea701d	Leertaste
 785e7f2497	Maissuppe aus der Dose, erstaunlich gut
+7082456207	Menü
 ddee835a6d	Menü und Reisen
 a08560892b	Passanten
-f957088e21	Passanten (P)
 ea0c22d635	Auf der Straße
 39e2fb9f79	Die Straßen füllen sich
 c3f432acd0	Ansicht
+13096e880f	Blickempfindlichkeit
 5048ccb7a8	Sichtfeld
 78720fe78b	Aufstehen
-8449cf0cf4	Hopp
 cb55b56b42	Springen
 f2cc64df3b	Autos
 f6eb899919	Dieser Ort konnte nicht geladen werden: 
@@ -75,4 +83,3 @@ ecc80ea507	Anzeige aus
 079d9746cf	Gewitter
 2697ec1b7b	Nebel
 b096b3f5ac	Hoch
-dbc9d6bc5b	Mausempfindlichkeit

@@ -7,6 +7,7 @@ aad981206a	„Die Wolken sehen heute aus wie ein Brief“
 6442e3811d	„Wenn die Lichter angehen, denke ich an dich“
 f0033d73c3	„Der Wind kommt von weit her“
 bf132759b3	Eine eigene 3D-Welt zum freien Spazieren: Yotsuya, Shibuya, Xuanwu-See, Xinjiekou und Bad Sachsa.
+098254e678	Hoch/runter umkehren
 bbc3ccee86	Aussteigen
 f0f8fb13bc	Briefe {0} / {1} · gesamt {2} / {3}
 5a680a2358	Skies Between
@@ -16,13 +17,17 @@ f0f8fb13bc	Briefe {0} / {1} · gesamt {2} / {3}
 caacf3f4a0	Bewegungen
 0780de94df	Figurenbasis
 66259c732d	Lichtstrahlen und Nebel
+03d3e15398	Halt
 93c44f6b1b	Vollbild
 6c14bd7f6f	Schließen
+f8729f5704	Geh etwas näher heran: {0}
 6c0ffa8858	Auf nach {0}
 6c93cec463	Die große Kreuzung
+d1e2ed12f8	Festgesteckt? Zurück zum Start
 4cbcda35ef	Jetzt bist du allein
 79c4fc7222	Kleinstadt im Harz
 000d91404f	Yotsuya
+5e3fe52c4d	Zentrieren
 48bf601180	Mittel
 ab7f44a746	Hänge und Schrein
 c258406ed9	Stadtmauer und fünf Inseln
@@ -32,7 +37,7 @@ ab9ff81dac	Ton
 6e5d624b48	Es ist Tag
 6055fe4b90	Wetter
 90d5845e4c	Rennen
-dc1da39b62	Links ziehen zum Gehen, bis zum Rand zum Laufen. Rechts wischen, um dich umzusehen; mit zwei Fingern zoomen.
+da326aede1	Links ziehen zum Gehen, ganz durchdrücken zum Laufen. Rechts wischen zum Umsehen, doppelt tippen zum Zentrieren, mit zwei Fingern zoomen. Benutzbares kannst du direkt antippen.
 473c17bb61	Leicht gesüßter Kaffee, weiter geht’s
 91d2401625	Alle Himmelsbriefe gefunden. Heute Nacht regnet es überall Sternschnuppen.
 f3ea6d345e	Steuerung
@@ -62,9 +67,13 @@ cc250efc76	Heißer Zitronentee, wärmt die Hände
 bfffd007bc	Grafik
 d0f2422e89	Zu weit vom Ufer, rudere näher heran
 591f3aa55f	Laufen
+b569e74cd1	Mit der Maus umsehen. Umschalt halten oder W doppelt drücken zum Laufen, Esc gibt die Maus frei.
 816bea701d	Leertaste
 785e7f2497	Maissuppe aus der Dose, erstaunlich gut
 2a75c81708	Die Verbindung ist instabil, dieser Ort konnte nicht geladen werden.
+a28f81a482	Weitergehen
+e69f1a8058	Du gehst von selbst weiter. Stick bewegen oder noch einmal drücken zum Anhalten.
+628cdd12a5	Du gehst von selbst weiter, F hält an
 7082456207	Menü
 ddee835a6d	Menü und Reisen
 a08560892b	Passanten
@@ -81,6 +90,7 @@ f18e09864f	Dieser Ort konnte nicht geladen werden, vielleicht reicht der Speiche
 0a12f2ebe0	Neu laden
 3b131bde95	Der Klang verhallt. Schau nach Einbruch der Nacht noch einmal hoch
 31ee349a1f	Der Klang verhallt, und Sternschnuppen antworten
+fdccc9a28f	Kamera folgt
 9ad88e0e8c	Spiegelnacht
 ecc80ea507	Anzeige aus
 8995b89799	Regen

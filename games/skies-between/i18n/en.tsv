@@ -7,6 +7,7 @@ aad981206a	“Today the clouds look like a letter”
 6442e3811d	“When the lights come on, I think of you”
 f0033d73c3	“The wind comes from far away”
 bf132759b3	An original 3D world to wander: Yotsuya, Shibuya, Xuanwu Lake, Xinjiekou and Bad Sachsa.
+098254e678	Invert up/down
 bbc3ccee86	Leave the boat
 f0f8fb13bc	Letters {0} / {1} · total {2} / {3}
 5a680a2358	Skies Between
@@ -16,13 +17,17 @@ f0f8fb13bc	Letters {0} / {1} · total {2} / {3}
 caacf3f4a0	Motion
 0780de94df	Base figures
 66259c732d	Light shafts and fog
+03d3e15398	Stop
 93c44f6b1b	Full screen
 6c14bd7f6f	Close
+f8729f5704	Step a little closer: {0}
 6c0ffa8858	Heading to {0}
 6c93cec463	The big crossing
+d1e2ed12f8	Stuck? Back to the start
 4cbcda35ef	Now it is just you
 79c4fc7222	A town in the Harz
 000d91404f	Yotsuya
+5e3fe52c4d	Centre view
 48bf601180	Balanced
 ab7f44a746	Slopes and a shrine
 c258406ed9	City wall and five isles
@@ -32,7 +37,7 @@ ab9ff81dac	Sound
 6e5d624b48	Daylight
 6055fe4b90	Weather
 90d5845e4c	Run
-dc1da39b62	Drag on the left to walk, push to the rim to run. Swipe on the right to look around, pinch to zoom.
+da326aede1	Drag on the left to walk, push all the way to run. Swipe on the right to look around, double-tap to centre, pinch to zoom. Tap things to use them.
 473c17bb61	Lightly sweet coffee, back on your feet
 91d2401625	Every sky letter found. Tonight there are meteor showers in every sky.
 f3ea6d345e	Controls
@@ -62,9 +67,13 @@ cc250efc76	Hot lemon tea, just right for cold hands
 bfffd007bc	Graphics
 d0f2422e89	Too far out, row closer to shore
 591f3aa55f	Move
+b569e74cd1	Move the mouse to look around. Hold Shift or double-tap W to run, Esc releases the mouse.
 816bea701d	Space
 785e7f2497	Canned corn soup, surprisingly good
 2a75c81708	The connection is unstable, so this place could not load.
+a28f81a482	Keep walking
+e69f1a8058	You keep going. Move the stick or press again to stop.
+628cdd12a5	You keep going, F stops
 7082456207	Menu
 ddee835a6d	Menu and travel
 a08560892b	People
@@ -81,6 +90,7 @@ f18e09864f	This place could not load; the device may be low on memory. Close oth
 0a12f2ebe0	Reload
 3b131bde95	The bell fades. Look up again after dark
 31ee349a1f	The bell fades, and shooting stars answer
+fdccc9a28f	Camera follows
 9ad88e0e8c	Mirror night
 ecc80ea507	Hide HUD
 8995b89799	Rain

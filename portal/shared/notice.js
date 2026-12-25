@@ -1,6 +1,8 @@
-// The two notices of Koscher游戏集合, shared by the hall and every game page:
+// The notices of Koscher游戏集合, shared by the hall and every game page:
 //   "disclaimer" — shown once per browser session; "我知道了" closes it.
 //   "region"     — the site is not offered here; it cannot be closed and nothing behind it is playable.
+//                  With { retry: true } it adds what someone elsewhere can do about it.
+//   "cookies"    — the browser does not keep the pass, so no game would open (hall only).
 export const DISCLAIMER_KEY = "koscher-disclaimer-accepted";
 
 // The notices in the three languages of the site; the language comes from /_shared/i18n.js (KoscherI18n.lang).
@@ -21,6 +23,13 @@ const NOTICES = {
       kicker: "访问须知",
       title: "暂未在你所在的地区开放",
       text: ["Koscher游戏集合暂未在中国大陆、香港和澳门地区开放。", "Koscher Games is not available in your region."],
+      retry: "如果你不在上述地区：这可能是 VPN 或代理造成的，关闭后约 15 分钟再打开本站。",
+      action: null
+    },
+    cookies: {
+      kicker: "访问须知",
+      title: "请允许 Cookie",
+      text: ["浏览器没有保存本站的 Cookie，所以游戏打不开。", "请允许本站使用 Cookie，然后刷新页面。"],
       action: null
     }
   },
@@ -40,6 +49,13 @@ const NOTICES = {
       kicker: "Zugang",
       title: "In deiner Region nicht verfügbar",
       text: ["Koscher Spiele ist in Festlandchina, Hongkong und Macau nicht verfügbar.", "Koscher Games is not available in your region."],
+      retry: "Wenn du woanders bist, kann ein VPN oder Proxy der Grund sein: Schalte es aus und öffne die Seite in etwa 15 Minuten noch einmal.",
+      action: null
+    },
+    cookies: {
+      kicker: "Zugang",
+      title: "Bitte Cookies erlauben",
+      text: ["Der Browser hat das Cookie dieser Seite nicht gespeichert, deshalb lassen sich die Spiele nicht öffnen.", "Erlaube dieser Seite Cookies und lade sie neu."],
       action: null
     }
   },
@@ -59,6 +75,13 @@ const NOTICES = {
       kicker: "Access",
       title: "Not available in your region",
       text: ["Koscher Games is not available in mainland China, Hong Kong or Macau.", "Koscher Spiele ist in deiner Region nicht verfügbar."],
+      retry: "If you are somewhere else, a VPN or proxy may be the cause: turn it off and open the site again in about 15 minutes.",
+      action: null
+    },
+    cookies: {
+      kicker: "Access",
+      title: "Please allow cookies",
+      text: ["Your browser did not keep this site's cookie, so the games cannot open.", "Allow cookies for this site and reload the page."],
       action: null
     }
   }
@@ -80,8 +103,8 @@ function ensureStyles(doc) {
   doc.head.append(link);
 }
 
-/** Shows a notice. Resolves when the disclaimer is accepted; the region notice never resolves. */
-export function showNotice(kind, { doc = document, win = window } = {}) {
+/** Shows a notice. Resolves when the disclaimer is accepted; the others never resolve. */
+export function showNotice(kind, { doc = document, win = window, retry = false } = {}) {
   ensureStyles(doc);
   doc.getElementById("koscher-notice")?.remove();
   const lang = langOf(win);
@@ -103,13 +126,13 @@ export function showNotice(kind, { doc = document, win = window } = {}) {
     </form>`;
   dialog.querySelector("h2").textContent = notice.title;
   const body = dialog.querySelector(".koscher-notice-body");
-  for (const line of notice.text) {
+  for (const line of retry && notice.retry ? [...notice.text, notice.retry] : notice.text) {
     const p = doc.createElement("p");
     p.className = "koscher-notice-text";
     p.textContent = line;
     body.append(p);
   }
-  // Esc closes neither notice: the disclaimer needs an answer, the region notice has none.
+  // Esc closes no notice: the disclaimer needs an answer, the others have none.
   dialog.addEventListener("cancel", (event) => event.preventDefault());
   doc.body.append(dialog);
   if (!notice.action) {

@@ -338,16 +338,20 @@ for (const b of document.querySelectorAll(".egg")) b.onclick = () => {
 // Opening the site: the disclaimer (once per browser session) and the region check run side by side.
 // The games unlock only when the server has issued a pass (api/region.js) and the disclaimer is accepted.
 // A game link opened without a pass arrives here as /?go=/game/ (middleware.js) and is forwarded afterwards.
-import { checkRegion } from "/_shared/region-check.js";
+import { checkRegion, mayForward } from "/_shared/region-check.js";
 import { disclaimerAccepted, showNotice } from "/_shared/notice.js";
 
 const status = document.getElementById("status");
 const region = checkRegion(window);
 const accepted = disclaimerAccepted() ? Promise.resolve() : showNotice("disclaimer");
-const { restricted } = await region;
+const { restricted, retry, state } = await region;
 if (restricted) {
   status.textContent = "Koscher游戏集合暂未在你所在的地区开放。";
-  showNotice("region");
+  showNotice("region", { retry });
+} else if (state === "no-cookie") {
+  // The pass was not kept: every game would lead straight back here.
+  status.textContent = "";
+  showNotice("cookies");
 } else {
   await accepted;
   document.body.classList.add("ready");
@@ -355,7 +359,7 @@ if (restricted) {
   for (const img of document.querySelectorAll("img[data-src]")) img.src = img.dataset.src;
   const go = new URLSearchParams(location.search).get("go");
   // Only paths on this site, never another origin.
-  if (go && /^\/[^/\\]/.test(go)) location.replace(go);
+  if (go && /^\/[^/\\]/.test(go) && mayForward(go)) location.replace(go);
 }
 </script>
 </body>

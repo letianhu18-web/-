@@ -30,9 +30,9 @@
 
   // ---- texts (the hall's translation engine skips this UI; it carries its own three languages) ----
   var T = {
-    zh: { btn: "☁ 云存档", title: "云存档", intro: "不用注册账号：生成一个存档码，在别的设备上输入同一个码，就能接着玩自己的进度。奶蛙奶茶铺的进度、各游戏的最高分和设置都会同步。", create: "生成我的存档码", have: "我已有存档码", use: "使用", placeholder: "例如 K7QM-3XPA-9TRB-W4HD", your: "你的存档码", keep: "请抄下或截图保存：存档码就是你的钥匙，丢了就找不回存档，也别给别人看。", copy: "复制", copied: "已复制", leave: "这台设备停用云存档", close: "关闭", bad: "存档码不对，请检查后再试。", down: "云存档暂时不可用，稍后再试。", slow: "试得太频繁了，请一分钟后再试。", conflictTitle: "云端和这台设备都有新进度", conflictText: "要用哪一份？另一份会被替换。", useCloud: "用云端的", useLocal: "用这台设备的", cloud: "云端", local: "这台设备", loaded: "☁ 已读取云端存档", on: "已开启" },
-    de: { btn: "☁ Cloud-Speicher", title: "Cloud-Speicher", intro: "Ohne Konto: Erzeuge einen Speichercode und gib ihn auf einem anderen Gerät ein, um mit deinem Spielstand weiterzuspielen. Synchronisiert werden der Fortschritt im Milchfrosch-Teeladen sowie Bestwerte und Einstellungen der Spiele.", create: "Meinen Speichercode erzeugen", have: "Ich habe schon einen Code", use: "Verwenden", placeholder: "z. B. K7QM-3XPA-9TRB-W4HD", your: "Dein Speichercode", keep: "Schreib ihn auf oder mach einen Screenshot: Der Code ist dein Schlüssel. Ohne ihn ist der Spielstand verloren – zeig ihn niemandem.", copy: "Kopieren", copied: "Kopiert", leave: "Cloud-Speicher auf diesem Gerät beenden", close: "Schließen", bad: "Dieser Code stimmt nicht. Bitte prüfen.", down: "Der Cloud-Speicher ist gerade nicht erreichbar. Bitte später erneut versuchen.", slow: "Zu viele Versuche. Bitte in einer Minute erneut versuchen.", conflictTitle: "Neuer Fortschritt in der Cloud und auf diesem Gerät", conflictText: "Welchen willst du behalten? Der andere wird ersetzt.", useCloud: "Cloud verwenden", useLocal: "Dieses Gerät verwenden", cloud: "Cloud", local: "Dieses Gerät", loaded: "☁ Spielstand aus der Cloud geladen", on: "Aktiv" },
-    en: { btn: "☁ Cloud save", title: "Cloud save", intro: "No account needed: create a save code and enter the same code on another device to keep playing your own progress. Milk Frog Tea Shop progress and every game's best scores and settings are synced.", create: "Create my save code", have: "I already have a code", use: "Use", placeholder: "e.g. K7QM-3XPA-9TRB-W4HD", your: "Your save code", keep: "Write it down or take a screenshot: the code is your key. Lose it and the save is gone – and don't show it to anyone.", copy: "Copy", copied: "Copied", leave: "Stop cloud saving on this device", close: "Close", bad: "That code is not right. Please check it.", down: "Cloud save is unavailable right now. Please try again later.", slow: "Too many tries. Please wait a minute.", conflictTitle: "New progress in the cloud and on this device", conflictText: "Which one do you want to keep? The other one will be replaced.", useCloud: "Use the cloud", useLocal: "Use this device", cloud: "Cloud", local: "This device", loaded: "☁ Loaded your cloud save", on: "On" }
+    zh: { btn: "☁ 云存档", title: "云存档", intro: "不用注册账号：生成一个存档码，在别的设备上输入同一个码，就能接着玩自己的进度。奶蛙奶茶铺的进度、各游戏的最高分和设置都会同步。", create: "生成我的存档码", have: "我已有存档码", use: "使用", placeholder: "例如 K7QM-3XPA-9TRB-W4HD", your: "你的存档码", keep: "请抄下或截图保存：存档码就是你的钥匙，丢了就找不回存档，也别给别人看。", copy: "复制", copied: "已复制", leave: "这台设备停用云存档", close: "关闭", bad: "存档码不对，请检查后再试。", down: "云存档暂时不可用，稍后再试。", slow: "试得太频繁了，请过几分钟再试。", gate: "访问确认已过期，请刷新首页后再试。", conflictTitle: "云端和这台设备都有新进度", conflictText: "要用哪一份？另一份会被替换。", useCloud: "用云端的", useLocal: "用这台设备的", cloud: "云端", local: "这台设备", loaded: "☁ 已读取云端存档", on: "已开启" },
+    de: { btn: "☁ Cloud-Speicher", title: "Cloud-Speicher", intro: "Ohne Konto: Erzeuge einen Speichercode und gib ihn auf einem anderen Gerät ein, um mit deinem Spielstand weiterzuspielen. Synchronisiert werden der Fortschritt im Milchfrosch-Teeladen sowie Bestwerte und Einstellungen der Spiele.", create: "Meinen Speichercode erzeugen", have: "Ich habe schon einen Code", use: "Verwenden", placeholder: "z. B. K7QM-3XPA-9TRB-W4HD", your: "Dein Speichercode", keep: "Schreib ihn auf oder mach einen Screenshot: Der Code ist dein Schlüssel. Ohne ihn ist der Spielstand verloren – zeig ihn niemandem.", copy: "Kopieren", copied: "Kopiert", leave: "Cloud-Speicher auf diesem Gerät beenden", close: "Schließen", bad: "Dieser Code stimmt nicht. Bitte prüfen.", down: "Der Cloud-Speicher ist gerade nicht erreichbar. Bitte später erneut versuchen.", slow: "Zu viele Versuche. Bitte in ein paar Minuten erneut versuchen.", gate: "Die Zugangsprüfung ist abgelaufen. Bitte lade die Startseite neu und versuche es noch einmal.", conflictTitle: "Neuer Fortschritt in der Cloud und auf diesem Gerät", conflictText: "Welchen willst du behalten? Der andere wird ersetzt.", useCloud: "Cloud verwenden", useLocal: "Dieses Gerät verwenden", cloud: "Cloud", local: "Dieses Gerät", loaded: "☁ Spielstand aus der Cloud geladen", on: "Aktiv" },
+    en: { btn: "☁ Cloud save", title: "Cloud save", intro: "No account needed: create a save code and enter the same code on another device to keep playing your own progress. Milk Frog Tea Shop progress and every game's best scores and settings are synced.", create: "Create my save code", have: "I already have a code", use: "Use", placeholder: "e.g. K7QM-3XPA-9TRB-W4HD", your: "Your save code", keep: "Write it down or take a screenshot: the code is your key. Lose it and the save is gone – and don't show it to anyone.", copy: "Copy", copied: "Copied", leave: "Stop cloud saving on this device", close: "Close", bad: "That code is not right. Please check it.", down: "Cloud save is unavailable right now. Please try again later.", slow: "Too many tries. Please wait a few minutes.", gate: "Your access check has expired. Please reload the home page and try again.", conflictTitle: "New progress in the cloud and on this device", conflictText: "Which one do you want to keep? The other one will be replaced.", useCloud: "Use the cloud", useLocal: "Use this device", cloud: "Cloud", local: "This device", loaded: "☁ Loaded your cloud save", on: "On" }
   };
   var lang = function () { var l = (window.KoscherI18n && window.KoscherI18n.lang) || get("koscher-lang") || "zh"; return T[l] ? l : "zh"; };
   var t = function (k) { return T[lang()][k]; };
@@ -54,7 +54,7 @@
     var headers = { "content-type": "application/json" }, code = get(CODE_KEY);
     if (code) headers["x-save-code"] = code;
     return fetch("/api/cloud" + (query || ""), { method: method, headers: headers, body: body ? JSON.stringify(body) : undefined, credentials: "same-origin", keepalive: method === "PUT" })
-      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (b) { b.status = r.status; return b; }); });
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (b) { b.status = r.status; b.retryAfter = Number(r.headers.get("retry-after")) || 0; return b; }); });
   }
 
   // ---- applying a cloud save ----
@@ -98,6 +98,9 @@
       busy = false;
       if (r.ok) { writeState(r.rev, hash); if (hashOf(snapshot()) !== hash) schedule(); }
       else if (r.status === 409 && !final) resolve(r, data);
+      // Too many saves at once (perhaps others on the same network): this one goes up when the server is ready again,
+      // a little apart from the others waiting for the same moment. Until then new writes only join it.
+      else if (r.status === 429) { clearTimeout(timer); timer = setTimeout(upload, (Math.min(r.retryAfter || 60, 600) + Math.random() * 5) * 1000); }
     }, function () { busy = false; });
   }
   function schedule() { if (!timer) timer = setTimeout(upload, 3000); }
@@ -197,7 +200,7 @@
   }
 
   // ---- the hall's panel ----
-  function errorText(r) { return r.status === 429 ? t("slow") : r.status === 503 || r.status === 502 || !r.status ? t("down") : t("bad"); }
+  function errorText(r) { return r.status === 429 ? t("slow") : r.status === 403 ? t("gate") : r.status === 503 || r.status === 502 || !r.status ? t("down") : t("bad"); }
   function openPanel() {
     dialog(function (d) {
       var code = get(CODE_KEY), err = el("p", { class: "kc-err", role: "alert" });
